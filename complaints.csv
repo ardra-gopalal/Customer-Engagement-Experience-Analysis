@@ -1,0 +1,1201 @@
+complaint_id,customer_id,complaint_date,complaint_type,resolution_days,complaint_status,customer_satisfaction_score
+Q00001,C00128,2026-09-07,Failed transaction,4,Resolved,3
+Q00002,C00918,2026-01-01,Account query,11,Resolved,1
+Q00003,C00880,2026-09-06,Account query,5,Resolved,2
+Q00004,C00634,2026-09-12,Account query,10,Escalated,5
+Q00005,C00381,2026-02-04,Card issue,12,Resolved,1
+Q00006,C00779,2026-09-04,Charges dispute,7,Resolved,1
+Q00007,C00120,2026-10-28,Failed transaction,14,Open,3
+Q00008,C00646,2026-09-02,App login issue,11,Resolved,2
+Q00009,C00764,2026-09-02,App login issue,8,Resolved,1
+Q00010,C00811,2026-07-07,Failed transaction,7,Escalated,3
+Q00011,C00431,2026-08-24,Service delay,11,Resolved,5
+Q00012,C00351,2026-05-15,Charges dispute,9,Resolved,2
+Q00013,C00450,2026-02-09,Service delay,10,Resolved,2
+Q00014,C00828,2026-05-23,Card issue,9,Resolved,2
+Q00015,C00986,2026-04-14,Charges dispute,15,Resolved,5
+Q00016,C00857,2025-11-11,Charges dispute,2,Resolved,4
+Q00017,C00579,2026-08-24,Charges dispute,2,Resolved,5
+Q00018,C00959,2026-04-05,Account query,4,Resolved,4
+Q00019,C00811,2026-03-05,Service delay,3,Open,5
+Q00020,C00048,2025-11-19,Account query,0,Resolved,1
+Q00021,C00252,2026-03-06,Charges dispute,4,Resolved,1
+Q00022,C00637,2026-07-17,Account query,5,Resolved,2
+Q00023,C00388,2026-04-02,Failed transaction,12,Resolved,2
+Q00024,C00698,2026-04-17,Service delay,15,Open,2
+Q00025,C00705,2026-09-20,App login issue,8,Resolved,2
+Q00026,C00048,2025-11-14,Charges dispute,0,Open,1
+Q00027,C00627,2026-09-24,Card issue,12,Resolved,5
+Q00028,C00365,2026-06-06,App login issue,13,Open,1
+Q00029,C00510,2026-05-05,Account query,11,Escalated,5
+Q00030,C00699,2026-10-23,Service delay,9,Open,1
+Q00031,C00695,2026-05-01,Account query,0,Open,5
+Q00032,C00494,2026-01-31,Charges dispute,13,Resolved,2
+Q00033,C00188,2026-08-28,App login issue,11,Resolved,2
+Q00034,C00520,2026-07-03,Account query,7,Resolved,2
+Q00035,C00155,2026-01-22,Charges dispute,0,Resolved,2
+Q00036,C00544,2026-04-26,Failed transaction,6,Open,2
+Q00037,C00539,2026-02-16,Account query,14,Open,2
+Q00038,C00226,2026-02-10,Account query,4,Resolved,1
+Q00039,C00636,2025-11-07,Service delay,11,Resolved,5
+Q00040,C00860,2026-02-04,Account query,9,Resolved,3
+Q00041,C00232,2026-05-26,Service delay,9,Open,5
+Q00042,C00106,2026-05-22,Failed transaction,2,Resolved,4
+Q00043,C00474,2026-01-16,Account query,4,Resolved,3
+Q00044,C00989,2025-11-30,Card issue,10,Resolved,3
+Q00045,C00888,2026-08-05,App login issue,13,Open,1
+Q00046,C00679,2026-02-07,Account query,2,Resolved,1
+Q00047,C00549,2026-07-11,App login issue,9,Resolved,5
+Q00048,C00009,2026-01-03,Account query,4,Resolved,4
+Q00049,C00478,2026-02-04,Card issue,5,Resolved,2
+Q00050,C00091,2026-02-22,Failed transaction,8,Escalated,2
+Q00051,C00138,2025-11-09,Card issue,11,Resolved,4
+Q00052,C00863,2026-03-17,App login issue,14,Open,1
+Q00053,C00101,2026-09-10,Card issue,8,Resolved,3
+Q00054,C00075,2026-02-18,Charges dispute,8,Resolved,2
+Q00055,C00366,2026-01-23,Card issue,7,Resolved,4
+Q00056,C00624,2026-10-06,Service delay,1,Resolved,5
+Q00057,C00297,2026-05-28,Charges dispute,12,Resolved,5
+Q00058,C00217,2026-05-29,Failed transaction,13,Resolved,2
+Q00059,C00616,2026-04-29,Failed transaction,13,Open,5
+Q00060,C00088,2026-07-12,Service delay,9,Resolved,1
+Q00061,C00651,2026-07-07,Card issue,0,Resolved,2
+Q00062,C00983,2026-06-03,Service delay,10,Resolved,1
+Q00063,C00760,2026-03-20,Charges dispute,0,Resolved,3
+Q00064,C00485,2026-06-16,Service delay,4,Escalated,4
+Q00065,C00983,2026-02-03,Charges dispute,14,Resolved,5
+Q00066,C00294,2026-10-23,Account query,2,Resolved,3
+Q00067,C00866,2026-04-10,Charges dispute,6,Resolved,2
+Q00068,C00269,2026-07-11,Charges dispute,13,Open,1
+Q00069,C00952,2026-07-14,Failed transaction,9,Resolved,1
+Q00070,C00372,2025-11-22,Card issue,2,Resolved,1
+Q00071,C00507,2026-03-14,App login issue,0,Resolved,1
+Q00072,C00196,2026-06-22,Charges dispute,6,Open,1
+Q00073,C00563,2025-12-10,Service delay,11,Resolved,1
+Q00074,C00569,2025-12-03,Charges dispute,3,Resolved,3
+Q00075,C00115,2025-11-09,Service delay,9,Open,3
+Q00076,C00547,2026-08-19,Service delay,5,Resolved,1
+Q00077,C00490,2026-02-08,Account query,7,Resolved,1
+Q00078,C00362,2026-09-28,Failed transaction,0,Resolved,1
+Q00079,C00339,2026-04-24,App login issue,12,Resolved,4
+Q00080,C00574,2026-03-16,Card issue,12,Resolved,3
+Q00081,C00751,2026-04-26,Charges dispute,8,Open,1
+Q00082,C00904,2026-08-21,Failed transaction,0,Resolved,5
+Q00083,C00142,2025-12-19,Service delay,1,Resolved,2
+Q00084,C00559,2026-04-15,Card issue,14,Resolved,4
+Q00085,C00848,2025-12-01,Failed transaction,7,Resolved,4
+Q00086,C00519,2026-02-19,Card issue,6,Resolved,1
+Q00087,C00238,2026-05-16,Service delay,8,Resolved,4
+Q00088,C00227,2026-09-12,Failed transaction,14,Resolved,5
+Q00089,C00529,2026-09-05,Account query,13,Escalated,2
+Q00090,C00509,2026-06-29,Card issue,11,Resolved,1
+Q00091,C00505,2026-01-12,App login issue,5,Resolved,5
+Q00092,C00388,2026-05-02,Service delay,15,Resolved,1
+Q00093,C00572,2025-12-25,Failed transaction,7,Resolved,5
+Q00094,C00035,2026-06-21,Service delay,3,Resolved,3
+Q00095,C00858,2026-06-02,Account query,13,Resolved,4
+Q00096,C00250,2025-11-28,Card issue,1,Resolved,3
+Q00097,C00890,2026-08-29,Account query,4,Resolved,3
+Q00098,C00769,2026-01-11,Account query,0,Resolved,4
+Q00099,C00209,2026-02-09,Account query,4,Open,1
+Q00100,C00546,2026-02-25,Service delay,13,Resolved,2
+Q00101,C00970,2026-07-03,Account query,1,Resolved,4
+Q00102,C00298,2026-02-21,Service delay,0,Resolved,1
+Q00103,C00191,2026-06-18,Account query,11,Resolved,1
+Q00104,C00656,2025-12-07,Service delay,9,Resolved,3
+Q00105,C00579,2026-09-15,Charges dispute,4,Resolved,4
+Q00106,C00765,2026-10-15,Account query,2,Resolved,5
+Q00107,C00350,2026-05-17,Failed transaction,1,Resolved,5
+Q00108,C00813,2026-02-27,App login issue,4,Resolved,3
+Q00109,C00423,2026-05-12,Card issue,4,Resolved,5
+Q00110,C00289,2026-08-30,Failed transaction,11,Resolved,4
+Q00111,C00195,2026-05-13,Failed transaction,13,Resolved,2
+Q00112,C00307,2025-11-18,Service delay,13,Resolved,5
+Q00113,C00810,2025-12-28,Failed transaction,12,Resolved,4
+Q00114,C00918,2026-04-22,Service delay,5,Resolved,3
+Q00115,C00088,2026-03-14,App login issue,3,Resolved,1
+Q00116,C00156,2026-05-09,Account query,1,Resolved,1
+Q00117,C00179,2026-08-03,App login issue,0,Resolved,2
+Q00118,C00151,2026-06-02,App login issue,2,Resolved,2
+Q00119,C00080,2026-09-13,Charges dispute,6,Resolved,5
+Q00120,C00957,2026-10-03,Account query,5,Resolved,2
+Q00121,C00944,2026-05-02,Failed transaction,12,Resolved,2
+Q00122,C00127,2026-02-20,App login issue,15,Open,1
+Q00123,C00584,2026-04-06,Service delay,10,Resolved,1
+Q00124,C00665,2026-01-09,Service delay,3,Resolved,2
+Q00125,C00961,2026-10-09,Failed transaction,12,Resolved,5
+Q00126,C00798,2026-08-29,Account query,13,Resolved,2
+Q00127,C00556,2026-09-01,App login issue,15,Resolved,3
+Q00128,C00809,2026-07-27,Charges dispute,12,Escalated,5
+Q00129,C00345,2026-04-25,Card issue,2,Resolved,2
+Q00130,C00278,2026-06-25,Account query,7,Resolved,1
+Q00131,C00964,2026-03-25,Account query,12,Resolved,4
+Q00132,C00591,2026-05-14,App login issue,3,Resolved,5
+Q00133,C00690,2026-01-14,Service delay,12,Resolved,1
+Q00134,C00869,2026-04-05,Account query,8,Resolved,5
+Q00135,C00318,2025-12-18,Charges dispute,11,Resolved,2
+Q00136,C00485,2026-06-22,App login issue,10,Open,1
+Q00137,C00443,2026-02-27,Failed transaction,3,Resolved,5
+Q00138,C00031,2026-08-12,Card issue,10,Open,3
+Q00139,C00727,2026-02-13,Account query,6,Resolved,2
+Q00140,C00356,2026-07-28,Failed transaction,10,Resolved,5
+Q00141,C00223,2026-08-01,Charges dispute,1,Resolved,3
+Q00142,C00342,2026-06-11,Charges dispute,9,Resolved,3
+Q00143,C00226,2026-07-10,App login issue,5,Resolved,1
+Q00144,C00596,2026-06-08,Charges dispute,13,Open,1
+Q00145,C00854,2025-12-08,Service delay,15,Resolved,1
+Q00146,C00653,2026-08-03,Card issue,14,Resolved,1
+Q00147,C00065,2026-04-04,App login issue,13,Resolved,4
+Q00148,C00513,2026-04-24,App login issue,0,Resolved,3
+Q00149,C00626,2026-09-09,Account query,13,Resolved,4
+Q00150,C00044,2025-12-21,Card issue,2,Open,3
+Q00151,C00323,2026-04-13,Failed transaction,11,Resolved,2
+Q00152,C00040,2026-08-04,Card issue,3,Resolved,4
+Q00153,C00956,2026-07-11,Card issue,10,Resolved,2
+Q00154,C00369,2026-05-05,Account query,10,Resolved,1
+Q00155,C00393,2026-07-22,Service delay,9,Resolved,2
+Q00156,C00179,2025-12-26,Account query,5,Resolved,5
+Q00157,C00376,2025-11-16,Service delay,3,Open,5
+Q00158,C00237,2026-02-23,Service delay,12,Resolved,2
+Q00159,C00406,2026-04-14,Card issue,14,Resolved,1
+Q00160,C00461,2026-08-03,Failed transaction,9,Resolved,1
+Q00161,C00126,2026-06-09,Card issue,11,Resolved,5
+Q00162,C00032,2026-05-27,Failed transaction,14,Resolved,3
+Q00163,C00346,2026-10-21,Card issue,4,Resolved,3
+Q00164,C00985,2026-04-05,Service delay,9,Resolved,3
+Q00165,C00006,2025-11-12,Charges dispute,7,Resolved,1
+Q00166,C00118,2026-09-10,Card issue,0,Resolved,2
+Q00167,C00973,2026-10-05,Card issue,12,Resolved,4
+Q00168,C00193,2026-05-22,Account query,7,Resolved,1
+Q00169,C00772,2026-08-09,Failed transaction,9,Resolved,1
+Q00170,C00985,2026-08-16,Card issue,11,Resolved,3
+Q00171,C00940,2026-10-19,Charges dispute,2,Open,2
+Q00172,C00908,2025-12-19,Card issue,6,Resolved,4
+Q00173,C00171,2026-03-12,Account query,9,Resolved,2
+Q00174,C00791,2026-09-14,Charges dispute,15,Resolved,4
+Q00175,C00477,2026-08-05,Charges dispute,12,Resolved,4
+Q00176,C00346,2025-12-29,Account query,14,Resolved,2
+Q00177,C00635,2025-12-31,App login issue,0,Resolved,3
+Q00178,C00933,2025-12-31,App login issue,2,Resolved,3
+Q00179,C00015,2026-07-06,Failed transaction,14,Resolved,2
+Q00180,C00773,2026-10-20,App login issue,5,Resolved,1
+Q00181,C00439,2025-12-29,Service delay,3,Resolved,4
+Q00182,C00319,2026-07-21,Account query,5,Resolved,4
+Q00183,C00514,2026-08-15,Card issue,5,Resolved,2
+Q00184,C00850,2026-10-11,Card issue,13,Resolved,1
+Q00185,C00068,2026-01-20,Service delay,1,Resolved,4
+Q00186,C00964,2026-04-25,Service delay,3,Escalated,5
+Q00187,C00460,2026-07-18,App login issue,3,Resolved,4
+Q00188,C00179,2026-04-24,Account query,15,Resolved,4
+Q00189,C00384,2026-01-24,Account query,10,Resolved,1
+Q00190,C00934,2026-03-15,Failed transaction,2,Resolved,2
+Q00191,C00736,2025-11-23,Service delay,9,Resolved,4
+Q00192,C00369,2026-07-16,App login issue,9,Resolved,4
+Q00193,C00698,2026-01-09,Service delay,10,Open,1
+Q00194,C00740,2026-07-16,Account query,5,Resolved,2
+Q00195,C00398,2026-02-09,Service delay,13,Resolved,4
+Q00196,C00681,2026-06-02,Service delay,14,Resolved,3
+Q00197,C00961,2026-07-13,Charges dispute,0,Resolved,3
+Q00198,C00899,2026-02-22,Service delay,4,Resolved,4
+Q00199,C00709,2026-06-16,Charges dispute,3,Open,3
+Q00200,C00970,2026-10-18,Account query,8,Escalated,3
+Q00201,C00406,2026-01-26,App login issue,14,Resolved,2
+Q00202,C00676,2026-01-04,App login issue,9,Resolved,3
+Q00203,C00533,2026-09-04,Service delay,6,Resolved,3
+Q00204,C00795,2026-08-17,Card issue,11,Open,3
+Q00205,C00923,2026-07-19,App login issue,9,Open,4
+Q00206,C00286,2026-02-24,Failed transaction,13,Resolved,2
+Q00207,C00841,2026-08-25,Card issue,14,Resolved,5
+Q00208,C00070,2026-07-22,Charges dispute,3,Resolved,4
+Q00209,C00076,2026-06-03,Service delay,10,Resolved,4
+Q00210,C00721,2026-08-13,Failed transaction,9,Resolved,3
+Q00211,C00839,2025-12-16,Card issue,13,Resolved,1
+Q00212,C00306,2026-01-01,App login issue,7,Resolved,1
+Q00213,C00298,2026-10-09,Service delay,6,Open,1
+Q00214,C00022,2026-01-11,Card issue,12,Resolved,5
+Q00215,C00769,2026-07-22,Failed transaction,8,Resolved,1
+Q00216,C00570,2026-04-17,Account query,8,Open,1
+Q00217,C00001,2026-03-30,App login issue,12,Escalated,3
+Q00218,C00425,2026-08-13,App login issue,4,Resolved,4
+Q00219,C00103,2026-01-18,Account query,14,Resolved,2
+Q00220,C00685,2025-12-11,Failed transaction,1,Resolved,3
+Q00221,C00870,2026-07-15,Account query,3,Resolved,2
+Q00222,C00376,2025-11-26,Service delay,14,Resolved,1
+Q00223,C00570,2026-09-02,Failed transaction,9,Open,2
+Q00224,C00631,2026-04-21,Card issue,1,Resolved,4
+Q00225,C00523,2026-10-17,App login issue,5,Resolved,4
+Q00226,C00979,2026-10-29,Failed transaction,1,Resolved,1
+Q00227,C00670,2026-07-28,Account query,8,Resolved,5
+Q00228,C00894,2026-08-18,Failed transaction,15,Resolved,2
+Q00229,C00370,2026-10-01,Failed transaction,2,Resolved,1
+Q00230,C00457,2025-12-30,Failed transaction,13,Resolved,3
+Q00231,C00249,2026-06-03,Failed transaction,1,Escalated,2
+Q00232,C00932,2026-02-05,Service delay,8,Resolved,3
+Q00233,C00338,2026-02-17,Card issue,9,Open,3
+Q00234,C00484,2026-02-11,Charges dispute,7,Resolved,2
+Q00235,C00613,2026-03-26,App login issue,3,Resolved,1
+Q00236,C00381,2026-08-20,Charges dispute,4,Escalated,2
+Q00237,C00089,2026-04-02,Card issue,8,Escalated,2
+Q00238,C00890,2026-06-30,Service delay,0,Resolved,1
+Q00239,C00426,2025-12-18,Charges dispute,9,Resolved,2
+Q00240,C00245,2026-09-25,Failed transaction,4,Resolved,1
+Q00241,C00098,2026-10-05,Charges dispute,4,Resolved,5
+Q00242,C00321,2026-07-05,Charges dispute,6,Resolved,3
+Q00243,C00130,2025-12-25,App login issue,7,Resolved,1
+Q00244,C00146,2026-06-20,Failed transaction,0,Resolved,5
+Q00245,C00994,2026-01-11,App login issue,13,Resolved,2
+Q00246,C00141,2026-06-20,Account query,9,Resolved,2
+Q00247,C00636,2026-03-25,App login issue,0,Resolved,4
+Q00248,C00186,2026-09-09,Account query,8,Resolved,4
+Q00249,C00825,2026-09-13,Charges dispute,5,Resolved,4
+Q00250,C00027,2026-03-22,App login issue,11,Resolved,2
+Q00251,C00568,2026-03-22,App login issue,0,Open,5
+Q00252,C00947,2025-11-26,Charges dispute,5,Resolved,4
+Q00253,C00691,2025-12-14,Service delay,11,Resolved,4
+Q00254,C00296,2026-06-11,Failed transaction,8,Resolved,3
+Q00255,C00820,2026-07-26,Account query,5,Resolved,5
+Q00256,C00514,2026-02-26,Account query,15,Open,5
+Q00257,C00038,2025-11-03,Account query,0,Open,3
+Q00258,C00855,2025-12-24,Card issue,11,Escalated,4
+Q00259,C00900,2026-02-07,App login issue,6,Open,1
+Q00260,C00463,2026-01-18,Card issue,12,Resolved,2
+Q00261,C00742,2026-01-25,App login issue,3,Escalated,2
+Q00262,C00874,2026-07-03,Failed transaction,8,Resolved,5
+Q00263,C00526,2026-02-14,Failed transaction,3,Resolved,4
+Q00264,C00608,2026-04-29,Card issue,9,Open,4
+Q00265,C00405,2026-09-02,Failed transaction,8,Resolved,1
+Q00266,C00413,2026-07-15,Account query,15,Open,1
+Q00267,C00436,2026-01-13,Charges dispute,6,Resolved,1
+Q00268,C00385,2026-06-13,Charges dispute,5,Resolved,3
+Q00269,C00339,2026-09-12,Service delay,2,Resolved,1
+Q00270,C00373,2026-04-22,Card issue,9,Open,5
+Q00271,C00179,2026-04-03,Service delay,10,Resolved,5
+Q00272,C00470,2026-03-01,App login issue,12,Resolved,2
+Q00273,C00950,2026-10-16,Service delay,6,Resolved,1
+Q00274,C00144,2026-05-21,Service delay,5,Resolved,3
+Q00275,C00134,2026-05-23,Service delay,5,Resolved,3
+Q00276,C00661,2026-07-02,Service delay,4,Resolved,3
+Q00277,C00087,2026-10-18,Charges dispute,12,Resolved,2
+Q00278,C00825,2026-03-21,App login issue,7,Resolved,5
+Q00279,C00308,2026-10-15,Service delay,4,Resolved,3
+Q00280,C00513,2025-11-30,Account query,6,Resolved,1
+Q00281,C00951,2026-08-08,Card issue,1,Resolved,3
+Q00282,C00345,2026-05-17,Card issue,1,Resolved,1
+Q00283,C00302,2026-10-28,Account query,15,Resolved,1
+Q00284,C00055,2026-02-07,Card issue,7,Resolved,2
+Q00285,C00287,2026-05-04,Account query,15,Open,4
+Q00286,C00019,2026-09-22,Service delay,11,Resolved,5
+Q00287,C00364,2025-11-16,Charges dispute,4,Resolved,1
+Q00288,C00718,2026-05-18,Failed transaction,5,Resolved,5
+Q00289,C00007,2026-04-09,Charges dispute,3,Resolved,2
+Q00290,C00413,2026-03-08,Failed transaction,12,Resolved,3
+Q00291,C00653,2026-01-13,Failed transaction,14,Open,3
+Q00292,C00917,2026-05-31,Failed transaction,4,Resolved,3
+Q00293,C00916,2026-06-02,Card issue,14,Open,3
+Q00294,C00523,2026-08-01,App login issue,2,Resolved,3
+Q00295,C00612,2026-02-12,Card issue,11,Resolved,4
+Q00296,C00961,2026-03-09,Charges dispute,12,Resolved,5
+Q00297,C00861,2026-05-17,Service delay,11,Resolved,5
+Q00298,C00594,2026-01-11,Account query,6,Resolved,4
+Q00299,C00019,2025-12-30,Card issue,2,Resolved,2
+Q00300,C00242,2026-05-16,Service delay,2,Resolved,1
+Q00301,C00280,2025-11-27,Service delay,15,Open,2
+Q00302,C00755,2026-03-11,Account query,1,Resolved,4
+Q00303,C00647,2026-01-01,Service delay,2,Open,3
+Q00304,C00246,2026-05-20,Failed transaction,0,Resolved,5
+Q00305,C00518,2026-04-10,Card issue,2,Resolved,2
+Q00306,C00414,2025-11-04,App login issue,10,Resolved,3
+Q00307,C00755,2026-07-09,App login issue,7,Resolved,4
+Q00308,C00633,2025-11-19,Charges dispute,10,Open,5
+Q00309,C00320,2026-01-19,App login issue,3,Resolved,1
+Q00310,C00805,2026-01-26,Charges dispute,2,Resolved,1
+Q00311,C00951,2026-06-14,Service delay,4,Resolved,3
+Q00312,C00261,2026-06-11,Account query,0,Open,3
+Q00313,C00698,2026-10-09,App login issue,5,Open,3
+Q00314,C00865,2026-09-23,Failed transaction,5,Resolved,2
+Q00315,C00564,2026-03-11,Account query,5,Open,4
+Q00316,C00477,2026-06-15,App login issue,13,Escalated,4
+Q00317,C00110,2026-08-26,Failed transaction,4,Resolved,4
+Q00318,C00831,2026-08-24,Failed transaction,6,Resolved,4
+Q00319,C00234,2026-08-06,Account query,6,Resolved,1
+Q00320,C00301,2026-05-17,Charges dispute,0,Open,3
+Q00321,C00111,2026-04-06,Charges dispute,2,Resolved,5
+Q00322,C00844,2026-08-14,Service delay,10,Resolved,4
+Q00323,C00319,2025-11-07,App login issue,0,Resolved,1
+Q00324,C00505,2025-11-24,Account query,3,Resolved,4
+Q00325,C00955,2026-09-29,Card issue,6,Resolved,3
+Q00326,C00521,2026-02-25,Card issue,14,Resolved,1
+Q00327,C00395,2026-03-04,Account query,10,Resolved,5
+Q00328,C00955,2026-07-04,Failed transaction,8,Resolved,5
+Q00329,C00378,2026-07-18,Service delay,1,Resolved,5
+Q00330,C00989,2026-10-22,Card issue,6,Resolved,3
+Q00331,C00051,2026-04-16,App login issue,14,Resolved,3
+Q00332,C00398,2026-09-16,Service delay,7,Resolved,1
+Q00333,C00555,2026-09-15,Failed transaction,12,Open,4
+Q00334,C00212,2026-02-04,Service delay,9,Resolved,5
+Q00335,C00716,2026-04-15,Card issue,8,Open,4
+Q00336,C00157,2026-05-18,Charges dispute,5,Resolved,4
+Q00337,C00547,2026-02-13,Service delay,13,Resolved,5
+Q00338,C00320,2025-11-16,Card issue,11,Resolved,2
+Q00339,C00781,2026-02-08,App login issue,9,Resolved,3
+Q00340,C00131,2026-02-12,Account query,6,Resolved,1
+Q00341,C00936,2026-10-17,App login issue,14,Resolved,3
+Q00342,C00375,2025-11-17,Account query,10,Resolved,4
+Q00343,C00355,2026-03-28,Service delay,12,Open,2
+Q00344,C00283,2026-03-07,Service delay,3,Resolved,3
+Q00345,C00908,2026-02-22,Charges dispute,0,Resolved,1
+Q00346,C00753,2026-02-19,Failed transaction,4,Resolved,4
+Q00347,C00186,2026-05-27,Failed transaction,4,Resolved,3
+Q00348,C00517,2026-03-16,Account query,10,Resolved,4
+Q00349,C00925,2026-01-20,Service delay,11,Resolved,3
+Q00350,C00434,2025-11-04,Card issue,3,Resolved,2
+Q00351,C00092,2026-06-20,Failed transaction,11,Resolved,2
+Q00352,C00458,2026-01-25,Charges dispute,1,Open,3
+Q00353,C00623,2026-03-04,Account query,7,Resolved,2
+Q00354,C00103,2026-10-30,Account query,14,Open,2
+Q00355,C00994,2026-03-02,Service delay,3,Resolved,3
+Q00356,C00345,2026-05-09,Service delay,2,Resolved,3
+Q00357,C00879,2026-01-09,Charges dispute,14,Resolved,4
+Q00358,C00331,2026-10-02,Service delay,1,Resolved,3
+Q00359,C00406,2026-06-28,Account query,3,Resolved,2
+Q00360,C00513,2026-03-11,Charges dispute,1,Resolved,4
+Q00361,C00479,2026-05-04,Account query,4,Resolved,1
+Q00362,C00008,2026-06-08,Charges dispute,14,Resolved,5
+Q00363,C00788,2026-09-13,Card issue,11,Resolved,4
+Q00364,C00672,2025-12-15,Service delay,6,Resolved,5
+Q00365,C00135,2025-11-13,Card issue,14,Resolved,1
+Q00366,C00958,2026-06-03,Service delay,15,Resolved,2
+Q00367,C00040,2025-12-05,Account query,11,Resolved,3
+Q00368,C00706,2026-10-12,Card issue,3,Resolved,2
+Q00369,C00192,2026-07-07,Card issue,7,Resolved,5
+Q00370,C00102,2026-08-21,Charges dispute,2,Resolved,4
+Q00371,C00985,2026-09-21,App login issue,7,Open,1
+Q00372,C00282,2026-02-04,Charges dispute,8,Resolved,1
+Q00373,C00637,2026-03-07,Charges dispute,12,Resolved,2
+Q00374,C00898,2026-08-07,Account query,6,Resolved,5
+Q00375,C00681,2025-12-15,Charges dispute,6,Resolved,3
+Q00376,C00375,2026-08-12,Failed transaction,11,Resolved,1
+Q00377,C00729,2026-08-27,Card issue,2,Resolved,5
+Q00378,C00843,2026-02-14,Card issue,15,Escalated,1
+Q00379,C00761,2026-08-15,Account query,12,Escalated,4
+Q00380,C00572,2026-09-25,Account query,9,Resolved,2
+Q00381,C00421,2026-09-25,Card issue,6,Escalated,5
+Q00382,C00823,2025-11-16,App login issue,12,Resolved,1
+Q00383,C00084,2026-10-16,Service delay,15,Resolved,3
+Q00384,C00968,2026-09-10,Account query,7,Resolved,5
+Q00385,C00663,2026-06-17,Charges dispute,13,Resolved,2
+Q00386,C00650,2026-05-23,Charges dispute,0,Resolved,2
+Q00387,C00895,2026-03-21,Charges dispute,0,Resolved,2
+Q00388,C00534,2026-06-15,Account query,5,Open,1
+Q00389,C00814,2026-08-17,App login issue,13,Resolved,3
+Q00390,C00081,2026-05-31,Account query,6,Resolved,2
+Q00391,C00468,2025-12-31,Account query,15,Escalated,2
+Q00392,C00750,2026-08-13,Account query,6,Resolved,5
+Q00393,C00206,2026-03-06,Card issue,11,Resolved,3
+Q00394,C00689,2026-03-07,App login issue,1,Resolved,5
+Q00395,C00267,2026-07-17,Card issue,11,Resolved,3
+Q00396,C00904,2026-03-21,Service delay,9,Resolved,1
+Q00397,C00231,2026-02-04,Service delay,9,Escalated,5
+Q00398,C00606,2026-05-28,App login issue,14,Resolved,4
+Q00399,C00053,2025-11-11,App login issue,7,Open,5
+Q00400,C00354,2026-03-25,Charges dispute,8,Open,1
+Q00401,C00569,2026-02-13,Service delay,5,Resolved,2
+Q00402,C00133,2026-01-12,Failed transaction,9,Escalated,5
+Q00403,C00136,2025-12-01,Failed transaction,13,Resolved,1
+Q00404,C00471,2026-06-27,Charges dispute,0,Resolved,1
+Q00405,C00640,2026-05-04,Service delay,0,Resolved,2
+Q00406,C00933,2026-05-11,Service delay,10,Resolved,5
+Q00407,C00023,2026-01-19,Card issue,12,Resolved,5
+Q00408,C00742,2025-12-23,Failed transaction,8,Escalated,1
+Q00409,C00325,2026-02-19,Service delay,5,Resolved,5
+Q00410,C00045,2026-06-12,App login issue,9,Resolved,5
+Q00411,C00058,2026-10-05,Failed transaction,15,Resolved,2
+Q00412,C00533,2026-10-16,Service delay,3,Open,3
+Q00413,C00817,2026-03-08,Failed transaction,2,Resolved,5
+Q00414,C00792,2026-08-27,Failed transaction,5,Open,2
+Q00415,C00031,2026-08-26,Account query,2,Resolved,4
+Q00416,C00012,2026-02-22,Failed transaction,11,Escalated,4
+Q00417,C00946,2026-08-28,Account query,3,Resolved,3
+Q00418,C00200,2026-08-24,Account query,2,Resolved,3
+Q00419,C00214,2026-06-16,App login issue,3,Open,5
+Q00420,C00097,2026-04-27,Failed transaction,9,Resolved,3
+Q00421,C00448,2026-05-03,Card issue,9,Resolved,3
+Q00422,C00888,2025-11-16,Account query,5,Resolved,4
+Q00423,C00858,2026-10-25,Service delay,5,Resolved,2
+Q00424,C00302,2026-08-12,Charges dispute,14,Resolved,1
+Q00425,C00413,2026-03-10,Card issue,15,Open,2
+Q00426,C00495,2026-10-17,Charges dispute,15,Escalated,1
+Q00427,C00053,2026-02-25,Charges dispute,6,Resolved,4
+Q00428,C00024,2026-07-30,Account query,11,Resolved,3
+Q00429,C00041,2026-04-06,Account query,10,Resolved,3
+Q00430,C00425,2026-07-03,Service delay,5,Resolved,5
+Q00431,C00591,2025-12-25,Account query,0,Resolved,2
+Q00432,C00120,2025-12-06,App login issue,6,Resolved,4
+Q00433,C00424,2026-10-08,Failed transaction,7,Resolved,3
+Q00434,C00910,2026-02-11,Charges dispute,7,Resolved,1
+Q00435,C00368,2026-05-26,Failed transaction,15,Resolved,5
+Q00436,C00026,2026-02-04,Card issue,10,Resolved,5
+Q00437,C00371,2026-10-27,Charges dispute,15,Resolved,4
+Q00438,C00625,2026-04-11,Card issue,5,Resolved,2
+Q00439,C00524,2026-10-25,Card issue,5,Resolved,3
+Q00440,C00727,2025-12-27,Card issue,1,Resolved,1
+Q00441,C00802,2026-05-05,Card issue,2,Resolved,5
+Q00442,C00242,2026-07-07,Service delay,3,Open,3
+Q00443,C00771,2025-12-27,Account query,0,Open,5
+Q00444,C00661,2026-06-21,Card issue,0,Resolved,3
+Q00445,C00021,2025-12-21,Charges dispute,11,Resolved,4
+Q00446,C00250,2026-01-22,Account query,7,Resolved,2
+Q00447,C00858,2026-09-14,Account query,6,Resolved,4
+Q00448,C00439,2026-10-15,App login issue,7,Resolved,2
+Q00449,C00992,2026-07-10,Failed transaction,6,Resolved,4
+Q00450,C00891,2026-09-24,Card issue,8,Resolved,3
+Q00451,C00034,2025-12-26,App login issue,3,Resolved,3
+Q00452,C00202,2026-03-19,Service delay,14,Resolved,2
+Q00453,C00732,2026-10-25,Card issue,5,Resolved,5
+Q00454,C00840,2026-07-30,Card issue,2,Resolved,4
+Q00455,C00284,2025-11-21,Card issue,6,Resolved,5
+Q00456,C00442,2026-08-12,Account query,9,Resolved,1
+Q00457,C00709,2025-11-14,Charges dispute,8,Open,4
+Q00458,C00853,2026-10-24,Card issue,7,Resolved,1
+Q00459,C00625,2026-09-19,App login issue,15,Open,3
+Q00460,C00959,2026-02-03,Account query,1,Escalated,1
+Q00461,C00563,2026-06-16,App login issue,3,Resolved,3
+Q00462,C00256,2026-09-16,Charges dispute,5,Resolved,1
+Q00463,C00433,2026-02-07,Failed transaction,11,Resolved,4
+Q00464,C00394,2026-06-11,App login issue,9,Resolved,5
+Q00465,C00728,2026-05-11,Charges dispute,0,Resolved,5
+Q00466,C00219,2026-03-02,Charges dispute,11,Resolved,1
+Q00467,C00226,2026-07-21,Charges dispute,4,Resolved,5
+Q00468,C00734,2026-05-18,Charges dispute,6,Resolved,1
+Q00469,C00368,2026-07-11,Service delay,9,Resolved,2
+Q00470,C00884,2025-11-30,Card issue,4,Resolved,1
+Q00471,C00213,2026-08-20,Failed transaction,15,Resolved,2
+Q00472,C00840,2026-07-27,App login issue,14,Resolved,5
+Q00473,C00563,2025-12-05,Failed transaction,11,Open,2
+Q00474,C00830,2026-10-30,Failed transaction,3,Resolved,2
+Q00475,C00214,2026-07-06,Charges dispute,8,Resolved,4
+Q00476,C00420,2026-05-28,Failed transaction,1,Resolved,4
+Q00477,C00868,2026-04-06,App login issue,10,Resolved,4
+Q00478,C00913,2026-08-21,Service delay,2,Resolved,3
+Q00479,C00572,2026-09-10,Service delay,7,Resolved,4
+Q00480,C00790,2026-01-01,Failed transaction,1,Open,5
+Q00481,C00450,2025-12-10,Account query,10,Resolved,2
+Q00482,C00653,2026-10-30,Service delay,3,Resolved,2
+Q00483,C00244,2026-03-03,Failed transaction,9,Open,5
+Q00484,C00418,2025-12-10,Charges dispute,15,Resolved,4
+Q00485,C00707,2026-01-31,Failed transaction,14,Resolved,5
+Q00486,C00655,2025-11-25,App login issue,11,Open,1
+Q00487,C00763,2025-12-24,Service delay,12,Resolved,1
+Q00488,C00848,2026-04-03,Account query,4,Resolved,3
+Q00489,C00770,2026-01-12,App login issue,6,Escalated,5
+Q00490,C00719,2026-06-09,Failed transaction,8,Resolved,2
+Q00491,C00085,2026-05-27,Charges dispute,2,Resolved,2
+Q00492,C00128,2026-07-08,App login issue,13,Resolved,1
+Q00493,C00022,2026-09-21,Failed transaction,5,Resolved,2
+Q00494,C00618,2026-09-30,Account query,9,Resolved,4
+Q00495,C00129,2026-03-08,Account query,4,Resolved,3
+Q00496,C00366,2026-03-09,Card issue,1,Resolved,5
+Q00497,C00257,2026-05-20,Account query,7,Resolved,3
+Q00498,C00879,2026-03-16,Account query,3,Resolved,3
+Q00499,C00478,2026-01-30,Service delay,12,Resolved,4
+Q00500,C00098,2025-12-06,Service delay,1,Resolved,4
+Q00501,C00723,2026-09-28,Service delay,14,Open,5
+Q00502,C00892,2026-02-04,Service delay,11,Escalated,1
+Q00503,C00706,2026-10-20,Failed transaction,13,Resolved,1
+Q00504,C00296,2026-09-16,Card issue,8,Resolved,4
+Q00505,C00158,2026-08-23,Failed transaction,8,Resolved,1
+Q00506,C00413,2025-11-06,Card issue,6,Resolved,3
+Q00507,C00718,2026-08-09,Charges dispute,0,Resolved,4
+Q00508,C00071,2026-05-18,Charges dispute,3,Resolved,4
+Q00509,C00100,2026-05-31,Service delay,0,Open,4
+Q00510,C00450,2026-06-16,Service delay,9,Open,1
+Q00511,C00355,2026-01-26,Charges dispute,15,Resolved,2
+Q00512,C00306,2026-09-02,Charges dispute,12,Escalated,2
+Q00513,C00233,2026-03-28,Failed transaction,0,Resolved,1
+Q00514,C00080,2026-07-26,Charges dispute,3,Resolved,4
+Q00515,C00103,2026-05-06,Failed transaction,1,Resolved,4
+Q00516,C00610,2026-06-12,Failed transaction,6,Resolved,3
+Q00517,C00785,2026-07-14,Account query,7,Resolved,4
+Q00518,C00109,2026-05-21,Service delay,4,Resolved,4
+Q00519,C00245,2025-12-11,Service delay,9,Resolved,4
+Q00520,C00388,2026-02-15,Card issue,15,Resolved,1
+Q00521,C00528,2026-03-24,Card issue,6,Resolved,4
+Q00522,C00581,2026-02-24,App login issue,1,Open,4
+Q00523,C00304,2025-11-17,Charges dispute,7,Resolved,2
+Q00524,C00976,2026-02-08,Service delay,1,Resolved,4
+Q00525,C00740,2025-11-12,Charges dispute,11,Resolved,3
+Q00526,C00384,2026-09-25,Service delay,13,Resolved,3
+Q00527,C00857,2026-03-26,Failed transaction,4,Resolved,3
+Q00528,C00050,2026-01-09,Account query,5,Resolved,5
+Q00529,C00657,2026-09-12,Account query,10,Resolved,5
+Q00530,C00334,2026-03-06,Service delay,7,Open,2
+Q00531,C00149,2026-04-29,Failed transaction,4,Resolved,4
+Q00532,C00375,2026-07-18,Account query,9,Resolved,5
+Q00533,C00185,2026-09-12,Service delay,9,Resolved,4
+Q00534,C00180,2026-06-27,Failed transaction,12,Open,3
+Q00535,C00945,2025-11-09,Card issue,11,Open,3
+Q00536,C00883,2026-07-08,Account query,1,Open,3
+Q00537,C00231,2026-03-12,Card issue,4,Resolved,2
+Q00538,C00990,2026-10-26,Service delay,13,Resolved,3
+Q00539,C00553,2026-09-23,Card issue,2,Resolved,2
+Q00540,C00445,2026-06-02,App login issue,9,Resolved,5
+Q00541,C00527,2026-01-16,Card issue,3,Open,2
+Q00542,C00597,2026-09-02,App login issue,3,Resolved,3
+Q00543,C00648,2026-08-08,Failed transaction,13,Resolved,1
+Q00544,C00936,2026-01-01,Card issue,0,Resolved,3
+Q00545,C00214,2026-09-28,Service delay,4,Resolved,5
+Q00546,C00381,2026-09-27,Failed transaction,2,Open,3
+Q00547,C00113,2026-02-03,Charges dispute,4,Resolved,2
+Q00548,C00471,2026-03-31,Card issue,13,Resolved,1
+Q00549,C00228,2025-12-22,Card issue,13,Open,5
+Q00550,C00404,2026-06-15,App login issue,2,Open,1
+Q00551,C00082,2026-03-18,Service delay,10,Resolved,5
+Q00552,C00708,2026-09-16,App login issue,0,Resolved,1
+Q00553,C00883,2026-10-24,App login issue,13,Resolved,2
+Q00554,C00288,2026-01-04,Failed transaction,10,Resolved,2
+Q00555,C00221,2026-07-07,Account query,13,Resolved,5
+Q00556,C00810,2026-04-21,Account query,6,Resolved,3
+Q00557,C00385,2025-12-16,App login issue,6,Resolved,1
+Q00558,C00670,2025-11-14,Failed transaction,7,Resolved,1
+Q00559,C00636,2026-10-02,Failed transaction,13,Escalated,2
+Q00560,C00099,2025-11-18,Charges dispute,15,Resolved,4
+Q00561,C00346,2026-04-05,Charges dispute,4,Resolved,4
+Q00562,C00754,2026-08-27,Service delay,6,Open,5
+Q00563,C00885,2026-09-21,App login issue,15,Resolved,3
+Q00564,C00864,2026-01-17,Account query,8,Resolved,2
+Q00565,C00201,2026-08-30,App login issue,4,Resolved,3
+Q00566,C00890,2026-06-11,Service delay,9,Resolved,1
+Q00567,C00865,2026-09-14,Failed transaction,13,Resolved,3
+Q00568,C00605,2025-12-13,App login issue,11,Resolved,3
+Q00569,C00371,2026-02-07,App login issue,10,Resolved,2
+Q00570,C00454,2026-08-27,App login issue,1,Resolved,1
+Q00571,C00254,2026-01-06,Account query,4,Resolved,1
+Q00572,C00251,2026-06-20,Failed transaction,3,Resolved,4
+Q00573,C00957,2026-04-24,Failed transaction,11,Open,2
+Q00574,C00295,2026-04-22,Service delay,15,Resolved,3
+Q00575,C00248,2025-11-24,Failed transaction,15,Open,1
+Q00576,C00303,2026-10-05,Card issue,1,Resolved,5
+Q00577,C00611,2026-05-17,App login issue,4,Resolved,4
+Q00578,C00065,2026-07-25,Card issue,15,Resolved,5
+Q00579,C00844,2026-04-11,Failed transaction,14,Resolved,3
+Q00580,C00616,2026-10-19,Card issue,13,Resolved,3
+Q00581,C00865,2026-04-13,Failed transaction,6,Resolved,2
+Q00582,C00787,2026-07-11,Failed transaction,15,Resolved,2
+Q00583,C00815,2026-04-12,Charges dispute,13,Resolved,4
+Q00584,C00326,2026-01-08,Service delay,13,Resolved,2
+Q00585,C00712,2026-08-12,Card issue,5,Resolved,3
+Q00586,C00598,2026-09-05,Charges dispute,9,Resolved,3
+Q00587,C00928,2026-08-19,Charges dispute,7,Resolved,1
+Q00588,C00007,2026-01-12,Charges dispute,9,Resolved,3
+Q00589,C00058,2025-12-12,Charges dispute,12,Resolved,3
+Q00590,C00765,2026-06-01,Failed transaction,6,Resolved,5
+Q00591,C00287,2026-01-16,Service delay,14,Escalated,1
+Q00592,C00227,2026-07-13,Card issue,15,Resolved,3
+Q00593,C00832,2026-01-31,Failed transaction,14,Resolved,5
+Q00594,C00259,2026-01-27,Charges dispute,15,Resolved,4
+Q00595,C00354,2026-03-21,App login issue,3,Resolved,4
+Q00596,C00298,2026-03-18,Charges dispute,5,Escalated,3
+Q00597,C00961,2026-02-19,Charges dispute,7,Resolved,2
+Q00598,C00961,2026-06-06,Failed transaction,12,Resolved,3
+Q00599,C00928,2026-04-24,Card issue,5,Open,2
+Q00600,C00660,2026-06-27,Account query,1,Resolved,3
+Q00601,C00931,2026-05-04,Charges dispute,1,Open,1
+Q00602,C00438,2026-01-15,Card issue,14,Resolved,1
+Q00603,C00229,2026-05-17,Account query,7,Escalated,3
+Q00604,C00366,2026-04-17,Account query,12,Resolved,5
+Q00605,C00143,2026-03-20,App login issue,13,Open,5
+Q00606,C00797,2026-10-06,Account query,14,Escalated,2
+Q00607,C00134,2026-04-18,App login issue,4,Resolved,3
+Q00608,C00761,2026-06-11,App login issue,0,Escalated,4
+Q00609,C00300,2026-05-26,Charges dispute,14,Resolved,2
+Q00610,C00338,2026-05-28,Charges dispute,6,Resolved,2
+Q00611,C00360,2025-12-07,Card issue,2,Resolved,2
+Q00612,C00916,2026-02-10,Service delay,13,Resolved,5
+Q00613,C00833,2025-11-18,Card issue,13,Resolved,3
+Q00614,C00907,2026-09-13,Failed transaction,7,Resolved,2
+Q00615,C00218,2025-12-21,Failed transaction,10,Resolved,1
+Q00616,C00977,2026-04-10,Account query,10,Resolved,3
+Q00617,C00167,2026-06-21,Charges dispute,5,Resolved,4
+Q00618,C00037,2025-12-22,Service delay,10,Resolved,3
+Q00619,C00833,2026-02-22,Service delay,10,Open,2
+Q00620,C00836,2026-09-03,App login issue,5,Resolved,2
+Q00621,C00364,2026-05-04,Card issue,13,Resolved,1
+Q00622,C00618,2026-02-18,Account query,11,Resolved,3
+Q00623,C00821,2026-05-22,Account query,8,Resolved,3
+Q00624,C00737,2025-12-10,Charges dispute,14,Resolved,1
+Q00625,C00522,2026-09-21,Account query,6,Resolved,5
+Q00626,C00910,2026-01-05,Service delay,3,Resolved,3
+Q00627,C00974,2026-06-27,Account query,10,Resolved,1
+Q00628,C00230,2026-02-07,App login issue,13,Open,1
+Q00629,C00852,2026-08-20,Account query,4,Resolved,1
+Q00630,C00979,2026-08-14,Service delay,3,Escalated,3
+Q00631,C00992,2026-06-15,Charges dispute,6,Resolved,1
+Q00632,C00094,2026-02-16,App login issue,12,Escalated,4
+Q00633,C00419,2026-10-05,Card issue,5,Resolved,1
+Q00634,C00526,2026-09-21,Card issue,12,Open,4
+Q00635,C00810,2025-12-20,Charges dispute,13,Escalated,2
+Q00636,C00187,2025-11-25,App login issue,11,Resolved,2
+Q00637,C00578,2026-05-05,Failed transaction,9,Resolved,1
+Q00638,C00717,2025-11-25,Account query,12,Resolved,1
+Q00639,C00320,2026-04-29,Service delay,15,Resolved,3
+Q00640,C00176,2026-08-11,Service delay,7,Resolved,5
+Q00641,C00689,2026-04-26,Card issue,14,Resolved,5
+Q00642,C00339,2026-07-06,App login issue,5,Resolved,1
+Q00643,C00016,2026-03-04,Service delay,3,Escalated,1
+Q00644,C00942,2026-05-04,Charges dispute,6,Resolved,4
+Q00645,C00891,2026-09-28,Failed transaction,14,Resolved,3
+Q00646,C00561,2025-11-30,Failed transaction,3,Resolved,1
+Q00647,C00834,2026-01-12,Card issue,13,Resolved,5
+Q00648,C00782,2026-10-01,Failed transaction,12,Resolved,1
+Q00649,C00151,2025-12-30,Charges dispute,14,Resolved,4
+Q00650,C00832,2025-11-11,App login issue,2,Resolved,1
+Q00651,C00478,2025-12-08,Service delay,3,Open,2
+Q00652,C00031,2026-03-03,Account query,0,Resolved,2
+Q00653,C00836,2026-05-13,Service delay,1,Escalated,5
+Q00654,C00143,2026-05-21,Charges dispute,6,Resolved,2
+Q00655,C00415,2026-09-02,Failed transaction,12,Resolved,5
+Q00656,C00664,2026-08-30,Service delay,14,Open,2
+Q00657,C00176,2026-01-23,Failed transaction,9,Resolved,1
+Q00658,C00990,2026-06-24,Failed transaction,3,Resolved,4
+Q00659,C00084,2026-06-13,Charges dispute,7,Resolved,1
+Q00660,C00078,2025-12-11,App login issue,10,Resolved,2
+Q00661,C00800,2026-07-18,Failed transaction,10,Resolved,5
+Q00662,C00328,2026-05-23,Account query,15,Escalated,5
+Q00663,C00683,2026-06-13,Charges dispute,10,Resolved,2
+Q00664,C00676,2026-10-30,Card issue,14,Escalated,2
+Q00665,C00258,2026-05-22,Service delay,14,Resolved,4
+Q00666,C00652,2026-08-21,Service delay,13,Open,3
+Q00667,C00264,2026-06-03,App login issue,3,Resolved,2
+Q00668,C00253,2026-03-14,App login issue,0,Resolved,3
+Q00669,C00075,2026-10-08,App login issue,11,Resolved,2
+Q00670,C00861,2026-01-06,Charges dispute,7,Resolved,5
+Q00671,C00009,2026-05-18,Account query,10,Resolved,5
+Q00672,C00113,2026-02-09,Charges dispute,12,Resolved,4
+Q00673,C00995,2026-06-10,Charges dispute,9,Resolved,5
+Q00674,C00144,2026-09-14,App login issue,11,Resolved,2
+Q00675,C00470,2026-08-10,Service delay,0,Resolved,4
+Q00676,C00246,2025-12-07,App login issue,8,Resolved,4
+Q00677,C00697,2025-11-17,App login issue,15,Open,2
+Q00678,C00887,2026-03-11,Charges dispute,7,Resolved,3
+Q00679,C00326,2026-03-17,Charges dispute,6,Resolved,4
+Q00680,C00366,2026-03-30,Service delay,12,Resolved,1
+Q00681,C00283,2026-03-30,Failed transaction,15,Resolved,1
+Q00682,C00227,2026-02-08,Service delay,3,Resolved,4
+Q00683,C00508,2026-02-21,Card issue,3,Resolved,5
+Q00684,C00553,2026-04-13,Charges dispute,7,Open,2
+Q00685,C00997,2025-11-01,Charges dispute,12,Resolved,2
+Q00686,C00170,2026-03-06,App login issue,10,Resolved,3
+Q00687,C00961,2026-06-09,Service delay,2,Escalated,5
+Q00688,C00350,2026-03-29,Failed transaction,14,Resolved,3
+Q00689,C00603,2026-02-10,Failed transaction,2,Resolved,1
+Q00690,C00846,2026-02-17,App login issue,11,Resolved,4
+Q00691,C00630,2025-11-12,Failed transaction,8,Resolved,4
+Q00692,C00254,2025-11-27,Charges dispute,5,Open,4
+Q00693,C00436,2026-10-17,Charges dispute,7,Resolved,1
+Q00694,C00631,2026-04-04,Card issue,1,Resolved,3
+Q00695,C00929,2026-01-28,Charges dispute,14,Resolved,2
+Q00696,C00514,2026-05-11,Failed transaction,4,Escalated,1
+Q00697,C00519,2026-04-18,Service delay,0,Resolved,2
+Q00698,C00317,2025-12-26,Card issue,8,Resolved,3
+Q00699,C00457,2026-08-03,Failed transaction,5,Resolved,4
+Q00700,C00222,2026-06-02,Card issue,2,Resolved,4
+Q00701,C00445,2026-04-08,Account query,8,Resolved,4
+Q00702,C00551,2026-03-13,Service delay,10,Resolved,2
+Q00703,C00018,2026-08-21,Failed transaction,0,Resolved,5
+Q00704,C00693,2026-09-25,Charges dispute,8,Resolved,3
+Q00705,C00159,2025-11-24,App login issue,12,Resolved,3
+Q00706,C00788,2026-04-27,App login issue,0,Resolved,3
+Q00707,C00596,2026-04-24,Failed transaction,0,Escalated,1
+Q00708,C00420,2026-08-29,Failed transaction,15,Resolved,3
+Q00709,C00891,2026-07-07,Card issue,1,Resolved,5
+Q00710,C00203,2026-08-30,Account query,12,Resolved,2
+Q00711,C00275,2026-09-08,Account query,6,Resolved,4
+Q00712,C00057,2026-03-02,App login issue,10,Resolved,4
+Q00713,C00873,2025-12-21,App login issue,10,Escalated,4
+Q00714,C00449,2026-10-08,Failed transaction,13,Resolved,2
+Q00715,C00163,2026-02-23,Service delay,2,Resolved,5
+Q00716,C00672,2026-07-25,App login issue,15,Resolved,4
+Q00717,C00032,2025-12-29,Service delay,6,Resolved,2
+Q00718,C00377,2026-09-03,Charges dispute,4,Resolved,4
+Q00719,C00644,2026-06-22,Account query,2,Escalated,3
+Q00720,C00349,2026-01-31,Charges dispute,9,Open,2
+Q00721,C00300,2026-03-30,Card issue,0,Resolved,4
+Q00722,C00365,2026-06-28,Card issue,10,Resolved,1
+Q00723,C00320,2026-10-14,App login issue,10,Open,3
+Q00724,C00661,2026-07-01,Charges dispute,9,Open,5
+Q00725,C00986,2026-01-05,Account query,5,Resolved,5
+Q00726,C00301,2026-05-08,Failed transaction,7,Resolved,4
+Q00727,C00414,2025-11-19,Service delay,6,Resolved,4
+Q00728,C00486,2026-09-16,Charges dispute,11,Resolved,5
+Q00729,C00440,2026-09-29,Card issue,13,Resolved,4
+Q00730,C00313,2026-08-02,Charges dispute,3,Resolved,4
+Q00731,C00680,2026-07-25,App login issue,6,Resolved,2
+Q00732,C00936,2026-04-11,Card issue,1,Resolved,2
+Q00733,C00507,2026-03-10,Charges dispute,2,Resolved,2
+Q00734,C00292,2026-01-24,App login issue,9,Resolved,2
+Q00735,C00736,2026-07-26,Account query,13,Resolved,2
+Q00736,C00317,2025-12-06,Charges dispute,13,Resolved,2
+Q00737,C00293,2026-01-24,Service delay,8,Resolved,4
+Q00738,C00316,2026-09-24,Failed transaction,3,Resolved,3
+Q00739,C00180,2026-06-23,Account query,12,Open,4
+Q00740,C00280,2026-06-12,Failed transaction,11,Resolved,4
+Q00741,C00013,2026-10-28,Failed transaction,7,Resolved,3
+Q00742,C00926,2026-04-18,Charges dispute,4,Resolved,3
+Q00743,C00151,2026-07-04,Card issue,5,Resolved,1
+Q00744,C00913,2025-11-09,App login issue,11,Resolved,3
+Q00745,C00901,2026-09-15,Account query,8,Resolved,3
+Q00746,C00116,2026-09-20,Card issue,14,Resolved,1
+Q00747,C00241,2026-04-11,Card issue,3,Resolved,2
+Q00748,C00937,2026-10-05,Charges dispute,3,Resolved,4
+Q00749,C00634,2025-11-09,Account query,0,Open,2
+Q00750,C00797,2026-02-10,Service delay,0,Resolved,5
+Q00751,C00144,2026-05-31,App login issue,11,Open,5
+Q00752,C00866,2026-09-20,Failed transaction,1,Resolved,2
+Q00753,C00525,2026-09-24,App login issue,14,Resolved,2
+Q00754,C00617,2026-08-31,Card issue,3,Open,5
+Q00755,C00819,2026-06-27,Charges dispute,4,Open,5
+Q00756,C00882,2025-11-05,Charges dispute,0,Open,1
+Q00757,C00534,2026-02-12,App login issue,9,Escalated,3
+Q00758,C00668,2026-08-01,App login issue,12,Resolved,1
+Q00759,C00963,2026-09-12,Service delay,2,Resolved,5
+Q00760,C00119,2026-09-04,Card issue,6,Resolved,2
+Q00761,C00941,2025-11-05,Card issue,10,Open,2
+Q00762,C00032,2026-01-30,Card issue,9,Escalated,2
+Q00763,C00398,2026-08-20,Card issue,12,Resolved,2
+Q00764,C00648,2026-01-26,Failed transaction,6,Resolved,4
+Q00765,C00178,2026-02-03,Charges dispute,7,Resolved,4
+Q00766,C00164,2026-03-10,App login issue,7,Resolved,1
+Q00767,C00569,2026-09-20,Card issue,4,Resolved,4
+Q00768,C00821,2026-03-05,Account query,7,Resolved,1
+Q00769,C00682,2026-05-12,App login issue,4,Resolved,5
+Q00770,C00263,2025-12-23,Card issue,9,Resolved,1
+Q00771,C00444,2026-04-09,Charges dispute,11,Resolved,3
+Q00772,C00381,2026-03-05,Service delay,1,Resolved,2
+Q00773,C00770,2026-06-28,Failed transaction,12,Escalated,3
+Q00774,C00655,2026-10-20,App login issue,12,Resolved,1
+Q00775,C00366,2026-05-04,Card issue,4,Resolved,3
+Q00776,C00048,2026-06-06,Failed transaction,9,Resolved,1
+Q00777,C00362,2026-04-03,Account query,12,Resolved,4
+Q00778,C00774,2026-02-12,Account query,4,Resolved,5
+Q00779,C00501,2025-11-24,Card issue,1,Resolved,4
+Q00780,C00292,2026-08-12,Failed transaction,0,Resolved,5
+Q00781,C00797,2026-04-28,Failed transaction,3,Resolved,1
+Q00782,C00119,2026-06-29,Failed transaction,11,Resolved,2
+Q00783,C00164,2026-10-06,App login issue,0,Resolved,4
+Q00784,C00357,2026-05-07,App login issue,6,Open,4
+Q00785,C00816,2026-06-17,Charges dispute,0,Resolved,4
+Q00786,C00516,2026-07-27,Charges dispute,4,Resolved,3
+Q00787,C00396,2026-04-17,App login issue,8,Open,2
+Q00788,C00397,2026-06-22,Service delay,14,Resolved,5
+Q00789,C00423,2026-02-21,Charges dispute,4,Resolved,1
+Q00790,C00343,2026-02-04,Account query,2,Resolved,2
+Q00791,C00041,2026-01-30,Card issue,5,Escalated,1
+Q00792,C00935,2026-05-06,Failed transaction,5,Resolved,5
+Q00793,C00919,2026-07-24,Card issue,2,Resolved,4
+Q00794,C00588,2026-05-18,Failed transaction,1,Resolved,2
+Q00795,C00740,2026-02-25,Charges dispute,7,Resolved,1
+Q00796,C00757,2026-02-02,Account query,0,Resolved,1
+Q00797,C00019,2026-05-21,Charges dispute,0,Open,3
+Q00798,C00543,2026-09-28,App login issue,12,Escalated,1
+Q00799,C00591,2025-11-24,Account query,4,Resolved,5
+Q00800,C00284,2026-05-05,Service delay,0,Resolved,3
+Q00801,C00182,2026-04-19,Card issue,14,Resolved,1
+Q00802,C00395,2025-12-13,Charges dispute,10,Open,2
+Q00803,C00137,2026-10-03,Card issue,10,Open,1
+Q00804,C00871,2026-03-31,Card issue,0,Resolved,5
+Q00805,C00414,2025-11-30,App login issue,2,Resolved,4
+Q00806,C00744,2025-12-29,Failed transaction,9,Resolved,4
+Q00807,C00706,2025-12-22,Account query,5,Resolved,4
+Q00808,C00893,2026-06-06,Card issue,15,Escalated,5
+Q00809,C00801,2026-08-26,Charges dispute,0,Resolved,1
+Q00810,C00679,2025-12-16,Service delay,4,Open,1
+Q00811,C00292,2026-07-20,Failed transaction,7,Resolved,1
+Q00812,C00779,2025-11-04,App login issue,6,Resolved,3
+Q00813,C00336,2026-07-13,Account query,2,Resolved,2
+Q00814,C00412,2026-01-17,Charges dispute,7,Resolved,2
+Q00815,C00875,2025-11-30,Failed transaction,4,Open,4
+Q00816,C00508,2026-01-24,Service delay,8,Resolved,1
+Q00817,C00148,2026-10-24,App login issue,14,Resolved,4
+Q00818,C00786,2026-04-15,Service delay,5,Resolved,3
+Q00819,C00372,2026-04-21,Service delay,6,Resolved,5
+Q00820,C00448,2026-02-12,Charges dispute,9,Resolved,3
+Q00821,C00611,2026-06-04,Account query,14,Resolved,4
+Q00822,C00522,2026-05-15,App login issue,13,Open,5
+Q00823,C00116,2026-07-02,App login issue,12,Resolved,3
+Q00824,C00444,2026-10-06,Charges dispute,8,Resolved,1
+Q00825,C00167,2026-03-05,Failed transaction,7,Open,1
+Q00826,C00444,2026-09-30,Failed transaction,8,Resolved,3
+Q00827,C00592,2026-01-02,Failed transaction,11,Resolved,2
+Q00828,C00470,2026-06-03,App login issue,11,Resolved,3
+Q00829,C00812,2026-04-26,Service delay,15,Resolved,2
+Q00830,C00838,2026-04-09,Account query,7,Resolved,5
+Q00831,C00937,2025-12-01,Account query,0,Resolved,1
+Q00832,C00495,2026-04-18,Account query,13,Resolved,5
+Q00833,C00865,2026-05-26,Failed transaction,4,Resolved,2
+Q00834,C00414,2026-07-29,Account query,7,Resolved,2
+Q00835,C00630,2026-01-16,Account query,3,Resolved,3
+Q00836,C00229,2026-09-26,Card issue,11,Resolved,4
+Q00837,C00339,2026-03-02,App login issue,11,Resolved,3
+Q00838,C00471,2026-02-03,Card issue,1,Resolved,3
+Q00839,C00173,2026-05-04,Card issue,7,Resolved,2
+Q00840,C00700,2026-06-14,Charges dispute,6,Resolved,3
+Q00841,C00554,2026-04-07,Account query,13,Resolved,1
+Q00842,C00702,2025-12-05,Charges dispute,10,Resolved,1
+Q00843,C00414,2025-12-28,Failed transaction,2,Resolved,5
+Q00844,C00394,2026-09-14,App login issue,0,Open,5
+Q00845,C00034,2026-08-17,Account query,10,Resolved,1
+Q00846,C00891,2026-08-08,Service delay,7,Resolved,2
+Q00847,C00737,2026-08-14,Account query,6,Resolved,1
+Q00848,C00400,2026-03-03,Card issue,9,Resolved,1
+Q00849,C00715,2026-09-29,App login issue,10,Resolved,4
+Q00850,C00418,2025-11-05,Charges dispute,13,Resolved,2
+Q00851,C00458,2026-07-18,Failed transaction,7,Resolved,5
+Q00852,C00679,2026-01-24,Service delay,15,Resolved,5
+Q00853,C00165,2026-06-12,Service delay,0,Resolved,3
+Q00854,C00488,2026-07-03,Card issue,14,Resolved,4
+Q00855,C00498,2025-12-04,Charges dispute,3,Resolved,2
+Q00856,C00376,2026-10-30,Failed transaction,12,Resolved,3
+Q00857,C00948,2026-09-10,Card issue,4,Escalated,1
+Q00858,C00550,2026-03-14,Failed transaction,9,Resolved,3
+Q00859,C00989,2026-06-06,Service delay,3,Resolved,2
+Q00860,C00891,2026-08-25,App login issue,9,Resolved,2
+Q00861,C00807,2026-01-08,App login issue,1,Resolved,3
+Q00862,C00814,2026-10-09,Charges dispute,4,Resolved,3
+Q00863,C00241,2026-10-08,Card issue,13,Resolved,1
+Q00864,C00765,2026-01-09,Charges dispute,2,Resolved,2
+Q00865,C00752,2026-06-23,Card issue,14,Resolved,5
+Q00866,C00439,2026-01-06,App login issue,13,Resolved,1
+Q00867,C00181,2025-11-07,Card issue,3,Resolved,3
+Q00868,C00391,2026-02-01,Account query,12,Resolved,1
+Q00869,C00592,2026-06-17,Account query,2,Open,1
+Q00870,C00978,2025-11-10,Card issue,12,Resolved,5
+Q00871,C00206,2026-08-04,App login issue,14,Resolved,2
+Q00872,C00724,2026-10-12,Charges dispute,5,Resolved,1
+Q00873,C00230,2026-05-19,Service delay,12,Resolved,5
+Q00874,C00608,2026-09-08,Charges dispute,12,Resolved,2
+Q00875,C00292,2026-04-03,Account query,1,Open,3
+Q00876,C00181,2025-12-02,Service delay,1,Resolved,4
+Q00877,C00427,2026-08-22,Charges dispute,12,Resolved,1
+Q00878,C00526,2026-02-23,Card issue,7,Resolved,1
+Q00879,C00909,2026-07-08,Card issue,6,Resolved,1
+Q00880,C00213,2025-11-23,Service delay,0,Resolved,1
+Q00881,C00561,2026-04-14,Account query,7,Open,2
+Q00882,C00608,2026-02-03,Failed transaction,10,Resolved,2
+Q00883,C00063,2025-12-23,Failed transaction,5,Resolved,2
+Q00884,C00175,2026-08-03,Card issue,8,Resolved,5
+Q00885,C00540,2026-05-26,Account query,11,Open,5
+Q00886,C00682,2026-02-03,Service delay,15,Resolved,5
+Q00887,C00667,2025-11-17,Failed transaction,13,Resolved,2
+Q00888,C00215,2025-12-07,Account query,9,Resolved,3
+Q00889,C00404,2026-09-11,Failed transaction,13,Resolved,2
+Q00890,C00410,2025-12-27,Account query,6,Open,4
+Q00891,C00153,2026-10-21,Charges dispute,10,Resolved,1
+Q00892,C00813,2025-12-20,Failed transaction,11,Resolved,4
+Q00893,C00777,2026-09-21,Failed transaction,1,Resolved,1
+Q00894,C00886,2026-02-17,Service delay,11,Resolved,5
+Q00895,C00007,2026-08-28,Failed transaction,3,Open,2
+Q00896,C00186,2026-07-07,Charges dispute,4,Resolved,1
+Q00897,C00162,2026-01-08,App login issue,0,Resolved,4
+Q00898,C00915,2026-04-28,Failed transaction,7,Open,1
+Q00899,C00780,2026-03-10,Card issue,7,Open,2
+Q00900,C00356,2025-12-17,Card issue,5,Resolved,4
+Q00901,C00216,2025-12-07,Failed transaction,4,Resolved,3
+Q00902,C00299,2025-11-23,Card issue,11,Resolved,3
+Q00903,C00661,2026-01-05,App login issue,4,Resolved,5
+Q00904,C00381,2026-09-24,Account query,11,Open,5
+Q00905,C00476,2026-06-26,Account query,6,Open,1
+Q00906,C00606,2025-12-24,Card issue,13,Escalated,3
+Q00907,C00443,2025-12-22,Card issue,0,Resolved,3
+Q00908,C00460,2025-12-16,Charges dispute,9,Resolved,1
+Q00909,C00979,2025-12-12,Card issue,12,Resolved,5
+Q00910,C00017,2025-11-23,Card issue,10,Escalated,4
+Q00911,C00881,2026-02-22,Charges dispute,2,Resolved,4
+Q00912,C00860,2026-07-09,Failed transaction,10,Resolved,1
+Q00913,C00212,2025-12-28,Account query,9,Resolved,3
+Q00914,C00743,2026-03-07,Charges dispute,6,Resolved,2
+Q00915,C00738,2026-06-11,App login issue,12,Resolved,2
+Q00916,C00893,2026-07-04,Account query,6,Open,5
+Q00917,C00886,2026-02-02,Card issue,0,Resolved,2
+Q00918,C00825,2026-02-21,Card issue,7,Escalated,5
+Q00919,C00692,2026-03-15,Service delay,13,Open,5
+Q00920,C00338,2026-07-04,Account query,7,Resolved,3
+Q00921,C00809,2026-05-30,Card issue,13,Resolved,5
+Q00922,C00029,2025-11-16,Service delay,1,Resolved,4
+Q00923,C00647,2026-01-31,Account query,15,Resolved,4
+Q00924,C00483,2026-08-22,Charges dispute,8,Resolved,4
+Q00925,C00838,2026-08-21,Account query,9,Resolved,5
+Q00926,C00391,2026-08-30,Account query,13,Resolved,5
+Q00927,C00989,2026-06-19,App login issue,13,Resolved,1
+Q00928,C00753,2026-09-21,Card issue,15,Resolved,2
+Q00929,C00037,2026-10-05,Charges dispute,9,Resolved,3
+Q00930,C00719,2025-11-10,App login issue,10,Open,2
+Q00931,C00965,2026-03-22,Account query,1,Open,5
+Q00932,C00043,2026-08-02,Failed transaction,4,Resolved,1
+Q00933,C00870,2026-08-09,App login issue,6,Resolved,2
+Q00934,C00287,2026-09-25,Charges dispute,3,Resolved,5
+Q00935,C00355,2025-11-26,Charges dispute,5,Resolved,5
+Q00936,C00110,2026-09-17,App login issue,11,Resolved,2
+Q00937,C00512,2026-08-20,Account query,6,Resolved,5
+Q00938,C00849,2026-04-27,Failed transaction,15,Resolved,2
+Q00939,C00371,2026-07-09,Failed transaction,13,Resolved,5
+Q00940,C00347,2026-05-05,Charges dispute,12,Resolved,1
+Q00941,C00132,2026-02-09,Charges dispute,9,Resolved,2
+Q00942,C00218,2025-12-09,Failed transaction,13,Resolved,1
+Q00943,C00197,2026-10-11,Account query,9,Open,1
+Q00944,C00578,2026-06-14,Charges dispute,9,Resolved,1
+Q00945,C00025,2026-07-03,Card issue,4,Resolved,4
+Q00946,C00091,2026-02-19,Account query,0,Resolved,4
+Q00947,C00670,2026-06-25,Charges dispute,4,Resolved,4
+Q00948,C00001,2026-02-11,Charges dispute,13,Resolved,1
+Q00949,C00863,2025-11-13,Charges dispute,7,Resolved,4
+Q00950,C00864,2026-02-21,Failed transaction,14,Resolved,5
+Q00951,C00594,2025-11-04,Service delay,4,Resolved,3
+Q00952,C00150,2025-12-03,Card issue,1,Resolved,2
+Q00953,C00883,2026-05-03,Card issue,0,Resolved,1
+Q00954,C00987,2026-10-19,Card issue,11,Resolved,5
+Q00955,C00783,2025-12-03,Service delay,10,Resolved,1
+Q00956,C00479,2026-03-16,Card issue,10,Resolved,2
+Q00957,C00286,2026-08-31,Account query,10,Resolved,1
+Q00958,C00606,2026-04-13,Card issue,9,Resolved,4
+Q00959,C00392,2026-09-27,Card issue,1,Resolved,2
+Q00960,C00825,2025-12-11,Failed transaction,0,Resolved,2
+Q00961,C00614,2026-04-19,Charges dispute,7,Resolved,3
+Q00962,C00174,2025-11-17,Service delay,5,Escalated,2
+Q00963,C00926,2026-10-13,App login issue,8,Escalated,5
+Q00964,C00521,2026-08-10,Card issue,11,Resolved,1
+Q00965,C00121,2026-08-03,Service delay,15,Resolved,5
+Q00966,C00457,2026-10-14,Charges dispute,1,Resolved,5
+Q00967,C00275,2025-11-06,Card issue,7,Resolved,5
+Q00968,C00676,2026-03-18,Failed transaction,1,Resolved,2
+Q00969,C00160,2026-07-17,Charges dispute,13,Resolved,3
+Q00970,C00683,2026-06-18,App login issue,13,Resolved,2
+Q00971,C00957,2026-10-16,Account query,12,Resolved,2
+Q00972,C00428,2025-12-02,App login issue,8,Resolved,3
+Q00973,C00002,2025-11-14,App login issue,3,Resolved,2
+Q00974,C00159,2025-12-05,Charges dispute,6,Escalated,3
+Q00975,C00917,2026-03-30,Account query,7,Open,5
+Q00976,C00623,2026-07-17,Charges dispute,2,Resolved,5
+Q00977,C00556,2026-02-26,Failed transaction,13,Resolved,4
+Q00978,C00561,2025-12-21,App login issue,8,Open,4
+Q00979,C00805,2026-10-23,App login issue,15,Resolved,1
+Q00980,C00283,2026-03-07,Account query,6,Resolved,3
+Q00981,C00200,2025-12-20,Account query,1,Resolved,2
+Q00982,C00249,2026-09-24,Charges dispute,9,Resolved,4
+Q00983,C00345,2026-02-26,Card issue,3,Resolved,4
+Q00984,C00531,2026-02-03,Service delay,4,Resolved,2
+Q00985,C00120,2025-11-22,Account query,12,Open,4
+Q00986,C00428,2026-07-10,Failed transaction,14,Open,4
+Q00987,C00864,2026-09-29,Account query,7,Resolved,4
+Q00988,C00659,2026-06-08,Service delay,10,Open,1
+Q00989,C00205,2026-02-27,App login issue,15,Open,1
+Q00990,C00186,2026-06-20,Account query,1,Resolved,5
+Q00991,C00716,2026-02-03,App login issue,6,Resolved,1
+Q00992,C00654,2026-10-06,Service delay,11,Resolved,1
+Q00993,C00922,2026-01-01,Account query,12,Resolved,3
+Q00994,C00158,2026-08-08,Charges dispute,6,Resolved,5
+Q00995,C00970,2026-10-09,Failed transaction,6,Open,3
+Q00996,C00136,2026-10-06,App login issue,1,Resolved,1
+Q00997,C00900,2026-02-13,Account query,0,Open,1
+Q00998,C00976,2025-12-13,Card issue,3,Resolved,2
+Q00999,C00827,2025-11-15,Service delay,14,Open,2
+Q01000,C00294,2025-12-24,Charges dispute,13,Resolved,5
+Q01001,C00111,2026-05-16,Card issue,10,Open,4
+Q01002,C00448,2026-02-08,Account query,11,Resolved,1
+Q01003,C00386,2026-04-22,Service delay,4,Resolved,2
+Q01004,C00192,2026-02-20,Charges dispute,2,Resolved,4
+Q01005,C00363,2025-11-29,Charges dispute,5,Resolved,1
+Q01006,C00302,2026-06-21,Failed transaction,2,Resolved,5
+Q01007,C00433,2026-08-15,Account query,2,Resolved,2
+Q01008,C00773,2026-04-09,Charges dispute,9,Resolved,4
+Q01009,C00470,2025-12-07,Card issue,4,Resolved,5
+Q01010,C00978,2025-12-27,Failed transaction,13,Resolved,2
+Q01011,C00229,2026-03-16,Charges dispute,9,Resolved,1
+Q01012,C00194,2026-03-13,Card issue,10,Resolved,3
+Q01013,C00127,2026-03-06,Charges dispute,3,Resolved,5
+Q01014,C00086,2026-03-06,Charges dispute,13,Resolved,3
+Q01015,C00647,2025-11-16,Service delay,15,Resolved,3
+Q01016,C00638,2026-02-25,Service delay,3,Resolved,4
+Q01017,C00949,2026-07-07,Failed transaction,10,Resolved,5
+Q01018,C00925,2025-12-12,Failed transaction,6,Resolved,1
+Q01019,C00438,2026-02-28,Failed transaction,15,Escalated,2
+Q01020,C00473,2026-03-31,Account query,6,Resolved,3
+Q01021,C00674,2026-08-21,Service delay,5,Open,1
+Q01022,C00624,2025-11-08,App login issue,14,Open,1
+Q01023,C00064,2025-11-12,Account query,14,Resolved,5
+Q01024,C00908,2026-05-30,App login issue,15,Resolved,2
+Q01025,C00940,2025-11-06,App login issue,13,Resolved,5
+Q01026,C00905,2026-09-17,Account query,7,Resolved,4
+Q01027,C00811,2026-06-22,Card issue,9,Resolved,3
+Q01028,C00991,2026-06-11,Failed transaction,3,Resolved,4
+Q01029,C00756,2026-07-03,App login issue,12,Resolved,4
+Q01030,C00895,2026-10-24,Card issue,4,Resolved,2
+Q01031,C00990,2025-12-13,Card issue,11,Resolved,5
+Q01032,C00410,2026-02-14,Service delay,9,Resolved,1
+Q01033,C00860,2026-06-25,Account query,10,Resolved,4
+Q01034,C00774,2026-08-31,App login issue,4,Resolved,3
+Q01035,C00290,2025-11-06,Card issue,14,Resolved,1
+Q01036,C00895,2026-01-09,Service delay,10,Open,1
+Q01037,C00470,2026-07-08,Account query,2,Resolved,4
+Q01038,C00643,2026-08-11,Service delay,7,Open,1
+Q01039,C00795,2026-08-18,Account query,12,Resolved,4
+Q01040,C00372,2025-11-18,Charges dispute,10,Open,1
+Q01041,C00126,2026-10-04,Account query,3,Resolved,4
+Q01042,C00389,2026-09-18,App login issue,8,Resolved,5
+Q01043,C00864,2026-03-06,Charges dispute,5,Resolved,1
+Q01044,C00261,2026-01-07,App login issue,0,Resolved,5
+Q01045,C00434,2026-07-01,Service delay,4,Resolved,5
+Q01046,C00770,2026-04-28,Service delay,12,Resolved,4
+Q01047,C00673,2026-10-09,Failed transaction,4,Open,5
+Q01048,C00456,2025-12-01,Charges dispute,4,Resolved,2
+Q01049,C00812,2026-05-11,Failed transaction,7,Resolved,2
+Q01050,C00321,2026-10-06,Card issue,9,Resolved,2
+Q01051,C00781,2026-04-27,Card issue,9,Resolved,3
+Q01052,C00678,2026-08-01,Account query,14,Resolved,2
+Q01053,C00558,2026-02-07,App login issue,12,Resolved,1
+Q01054,C00131,2026-07-28,Charges dispute,4,Open,4
+Q01055,C00754,2026-01-15,Failed transaction,2,Resolved,2
+Q01056,C00322,2026-05-11,Failed transaction,4,Resolved,4
+Q01057,C00326,2025-12-26,Failed transaction,5,Resolved,5
+Q01058,C00728,2026-07-29,Charges dispute,6,Resolved,5
+Q01059,C00492,2026-08-29,Account query,3,Resolved,2
+Q01060,C00483,2026-06-15,Account query,14,Resolved,1
+Q01061,C00941,2026-03-10,App login issue,13,Resolved,4
+Q01062,C00773,2026-02-15,Service delay,7,Open,1
+Q01063,C00426,2026-07-27,Account query,15,Resolved,4
+Q01064,C00096,2025-11-07,Service delay,15,Resolved,4
+Q01065,C00997,2026-04-11,Account query,15,Resolved,3
+Q01066,C00353,2026-03-21,Failed transaction,12,Resolved,3
+Q01067,C00879,2025-12-01,Service delay,14,Open,2
+Q01068,C00987,2026-08-10,Failed transaction,11,Resolved,4
+Q01069,C00628,2026-03-04,Service delay,4,Resolved,5
+Q01070,C00427,2026-02-26,Service delay,1,Resolved,3
+Q01071,C00464,2026-04-12,Service delay,0,Resolved,3
+Q01072,C00911,2025-11-26,Service delay,5,Resolved,2
+Q01073,C00194,2026-08-13,App login issue,0,Resolved,1
+Q01074,C00748,2026-04-17,Account query,4,Resolved,2
+Q01075,C00608,2026-01-08,Failed transaction,7,Open,3
+Q01076,C00677,2026-04-10,Card issue,2,Resolved,4
+Q01077,C00378,2026-08-03,Card issue,12,Resolved,5
+Q01078,C00250,2025-11-14,Service delay,10,Resolved,5
+Q01079,C00413,2026-05-13,Account query,12,Resolved,1
+Q01080,C00466,2026-04-23,Charges dispute,14,Open,3
+Q01081,C00824,2026-02-20,App login issue,11,Resolved,4
+Q01082,C00329,2026-09-23,App login issue,9,Resolved,5
+Q01083,C00553,2025-11-20,Card issue,7,Resolved,3
+Q01084,C00785,2026-01-29,App login issue,3,Resolved,2
+Q01085,C00435,2025-11-08,App login issue,6,Escalated,5
+Q01086,C00086,2026-02-11,Service delay,8,Resolved,1
+Q01087,C00259,2026-08-28,Account query,15,Resolved,3
+Q01088,C00222,2026-03-14,Charges dispute,2,Resolved,1
+Q01089,C00363,2026-01-11,Service delay,12,Resolved,1
+Q01090,C00659,2026-07-13,Account query,15,Resolved,4
+Q01091,C00002,2026-05-01,Service delay,4,Resolved,4
+Q01092,C00810,2025-11-19,Charges dispute,3,Resolved,3
+Q01093,C00318,2025-11-25,App login issue,1,Resolved,1
+Q01094,C00986,2026-05-16,Account query,8,Resolved,4
+Q01095,C00679,2026-02-13,Card issue,10,Resolved,2
+Q01096,C00184,2026-08-23,Account query,9,Escalated,5
+Q01097,C00116,2026-04-08,Account query,2,Resolved,5
+Q01098,C00505,2026-10-16,App login issue,0,Resolved,4
+Q01099,C00864,2026-08-11,Card issue,12,Resolved,1
+Q01100,C00260,2026-03-04,App login issue,15,Resolved,1
+Q01101,C00413,2026-01-15,App login issue,7,Resolved,1
+Q01102,C00825,2026-01-02,Account query,10,Resolved,3
+Q01103,C00144,2026-09-20,App login issue,8,Resolved,4
+Q01104,C00963,2026-04-07,App login issue,11,Resolved,3
+Q01105,C00539,2026-01-09,Service delay,6,Resolved,3
+Q01106,C00510,2026-04-05,Charges dispute,9,Resolved,1
+Q01107,C00467,2026-08-09,Card issue,15,Resolved,3
+Q01108,C00863,2026-08-22,Failed transaction,3,Resolved,5
+Q01109,C00969,2026-07-10,App login issue,10,Resolved,1
+Q01110,C00177,2025-12-14,Service delay,14,Escalated,2
+Q01111,C00785,2026-03-01,Charges dispute,5,Resolved,2
+Q01112,C00337,2026-03-30,Service delay,14,Resolved,1
+Q01113,C00081,2026-05-07,Card issue,0,Open,1
+Q01114,C00269,2025-12-19,Service delay,5,Resolved,4
+Q01115,C00846,2026-07-30,Service delay,5,Resolved,3
+Q01116,C00133,2026-04-05,Account query,11,Resolved,5
+Q01117,C00467,2026-08-20,Service delay,2,Resolved,5
+Q01118,C00448,2026-02-17,App login issue,1,Resolved,4
+Q01119,C00541,2026-01-05,Account query,10,Resolved,1
+Q01120,C00047,2026-07-10,App login issue,8,Resolved,3
+Q01121,C00552,2026-07-30,App login issue,8,Resolved,2
+Q01122,C00885,2026-04-21,Card issue,3,Resolved,3
+Q01123,C00237,2026-10-02,Charges dispute,7,Resolved,4
+Q01124,C00140,2026-10-01,Service delay,0,Resolved,2
+Q01125,C00599,2026-09-03,Failed transaction,1,Resolved,1
+Q01126,C00484,2026-02-19,Account query,2,Resolved,2
+Q01127,C00944,2026-07-26,Account query,0,Resolved,5
+Q01128,C00658,2026-09-01,Service delay,6,Resolved,2
+Q01129,C00911,2025-12-19,Failed transaction,6,Resolved,5
+Q01130,C00611,2025-11-11,Charges dispute,1,Resolved,4
+Q01131,C00423,2026-05-11,Charges dispute,7,Escalated,2
+Q01132,C00218,2026-06-21,Card issue,13,Resolved,2
+Q01133,C00210,2026-07-06,Account query,9,Resolved,4
+Q01134,C00517,2025-12-01,Failed transaction,5,Resolved,4
+Q01135,C00670,2026-08-11,Card issue,2,Escalated,3
+Q01136,C00816,2025-11-10,Charges dispute,8,Resolved,2
+Q01137,C00033,2025-11-24,Charges dispute,12,Resolved,5
+Q01138,C00702,2026-02-20,Failed transaction,0,Resolved,1
+Q01139,C00587,2026-02-21,Charges dispute,1,Resolved,4
+Q01140,C00404,2026-07-29,Failed transaction,1,Resolved,1
+Q01141,C00715,2026-07-10,Service delay,5,Escalated,1
+Q01142,C00052,2026-06-26,Charges dispute,10,Resolved,5
+Q01143,C00844,2026-06-27,Service delay,15,Resolved,3
+Q01144,C00042,2026-10-13,Card issue,8,Open,1
+Q01145,C00731,2025-12-07,Failed transaction,3,Resolved,4
+Q01146,C00293,2026-06-12,Account query,1,Resolved,3
+Q01147,C00280,2026-06-28,Failed transaction,10,Resolved,2
+Q01148,C00570,2025-11-17,Service delay,10,Resolved,4
+Q01149,C00093,2026-01-13,Service delay,13,Resolved,4
+Q01150,C00288,2026-08-25,Account query,6,Resolved,1
+Q01151,C00276,2026-08-18,Failed transaction,6,Resolved,4
+Q01152,C00955,2026-06-14,Service delay,15,Open,5
+Q01153,C00847,2026-03-19,App login issue,6,Escalated,5
+Q01154,C00440,2025-12-24,App login issue,4,Resolved,3
+Q01155,C00245,2026-05-14,App login issue,12,Escalated,2
+Q01156,C00491,2026-04-24,Service delay,5,Resolved,5
+Q01157,C00142,2026-01-05,App login issue,12,Resolved,5
+Q01158,C00728,2026-10-08,App login issue,13,Resolved,3
+Q01159,C00244,2026-02-26,Failed transaction,8,Resolved,5
+Q01160,C00059,2026-01-08,Account query,9,Resolved,1
+Q01161,C00904,2025-12-08,Charges dispute,10,Resolved,4
+Q01162,C00701,2026-02-27,Failed transaction,15,Resolved,4
+Q01163,C00552,2026-03-13,Account query,0,Resolved,1
+Q01164,C00967,2026-06-07,Card issue,13,Resolved,1
+Q01165,C00032,2026-01-06,Charges dispute,14,Escalated,2
+Q01166,C00367,2026-05-13,Service delay,11,Resolved,3
+Q01167,C00488,2025-11-27,Card issue,6,Resolved,2
+Q01168,C00670,2026-03-30,Service delay,8,Resolved,3
+Q01169,C00820,2026-05-30,Failed transaction,1,Resolved,2
+Q01170,C00769,2025-11-07,App login issue,9,Resolved,4
+Q01171,C00243,2026-10-19,Charges dispute,1,Open,3
+Q01172,C00587,2026-07-01,Charges dispute,5,Open,5
+Q01173,C00512,2026-08-13,Charges dispute,2,Resolved,5
+Q01174,C00065,2026-01-28,Service delay,12,Open,1
+Q01175,C00696,2025-12-11,Account query,6,Resolved,4
+Q01176,C00448,2025-12-19,Card issue,6,Resolved,1
+Q01177,C00343,2026-06-13,App login issue,13,Resolved,5
+Q01178,C00808,2026-09-15,Account query,12,Resolved,3
+Q01179,C00268,2026-05-07,Failed transaction,3,Escalated,5
+Q01180,C00833,2026-09-10,App login issue,0,Resolved,2
+Q01181,C00825,2026-07-29,Card issue,12,Resolved,2
+Q01182,C00670,2026-01-18,Account query,14,Resolved,1
+Q01183,C00142,2026-07-18,App login issue,6,Resolved,3
+Q01184,C00110,2026-10-02,Charges dispute,8,Resolved,1
+Q01185,C00616,2025-12-07,App login issue,6,Resolved,4
+Q01186,C00300,2025-11-04,Failed transaction,2,Open,3
+Q01187,C00372,2025-12-19,Failed transaction,1,Resolved,4
+Q01188,C00173,2026-10-22,Card issue,3,Resolved,5
+Q01189,C00906,2026-10-29,Failed transaction,14,Resolved,3
+Q01190,C00238,2026-01-06,Card issue,6,Resolved,1
+Q01191,C00996,2026-07-02,Account query,10,Resolved,1
+Q01192,C00558,2025-11-30,Failed transaction,2,Resolved,5
+Q01193,C00015,2026-09-12,Charges dispute,10,Resolved,5
+Q01194,C00551,2026-02-05,Service delay,0,Resolved,4
+Q01195,C00981,2026-03-27,Account query,0,Resolved,3
+Q01196,C00518,2026-03-29,Account query,3,Resolved,1
+Q01197,C00950,2026-02-07,Account query,3,Resolved,3
+Q01198,C00067,2026-07-05,Card issue,11,Resolved,4
+Q01199,C00251,2025-12-24,Failed transaction,7,Resolved,5
+Q01200,C00327,2026-06-28,Account query,8,Resolved,1

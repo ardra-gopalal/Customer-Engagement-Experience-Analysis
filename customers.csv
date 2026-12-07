@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,age,city,state,occupation,income_band,customer_since,home_branch_id,preferred_channel,last_transaction_date,days_since_last_transaction,inactive_90d_flag,snapshot_date
+C00001,Sneha,Rao,31,Bengaluru,Karnataka,Student,10L-20L,2021-05-19,B017,Branch,2026-07-01 10:53:26,121,1,2026-10-31
+C00002,Ananya,Kumar,70,Kolkata,West Bengal,Student,Below 3L,2018-10-03,B008,Mobile App,2026-09-02 00:02:02,58,0,2026-10-31
+C00003,Divya,Reddy,19,Coimbatore,Tamil Nadu,Business owner,Below 3L,2022-03-14,B016,Branch,2026-10-23 08:43:23,7,0,2026-10-31
+C00004,Karthik,Kumar,66,Chennai,Tamil Nadu,Salaried,3L-6L,2023-04-26,B014,ATM,2026-01-15 04:02:36,288,1,2026-10-31
+C00005,Meera,Sharma,35,Mumbai,Maharashtra,Self-employed,6L-10L,2025-12-02,B009,Mobile App,2026-06-25 02:18:25,127,1,2026-10-31
+C00006,Aarav,Rao,35,Kolkata,West Bengal,Retired,3L-6L,2026-07-23,B017,Mobile App,2026-03-01 00:18:24,243,1,2026-10-31
+C00007,Vikram,Patel,44,Delhi,Delhi,Business owner,3L-6L,2022-06-12,B025,Mobile App,2026-06-20 06:11:46,132,1,2026-10-31
+C00008,Ananya,Menon,44,Pune,Maharashtra,Business owner,10L-20L,2019-05-07,B015,Branch,2026-10-28 13:11:49,2,0,2026-10-31
+C00009,Ananya,Menon,30,Kochi,Kerala,Business owner,10L-20L,2024-08-22,B007,Internet Banking,2026-03-03 22:28:28,241,1,2026-10-31
+C00010,Sneha,Nair,19,Chennai,Tamil Nadu,Salaried,3L-6L,2022-02-03,B009,Mobile App,2026-03-23 22:48:47,221,1,2026-10-31
+C00011,Karthik,Kumar,56,Chennai,Tamil Nadu,Student,3L-6L,2025-11-15,B015,Mobile App,2026-10-15 23:40:50,15,0,2026-10-31
+C00012,Divya,Kumar,43,Chennai,Tamil Nadu,Salaried,3L-6L,2022-05-22,B022,Mobile App,2026-08-13 17:25:34,78,0,2026-10-31
+C00013,Aarav,Rao,71,Mumbai,Maharashtra,Retired,6L-10L,2022-03-31,B012,Mobile App,2026-10-18 08:53:19,12,0,2026-10-31
+C00014,Meera,Sharma,72,Chennai,Tamil Nadu,Business owner,6L-10L,2019-05-18,B017,Branch,2026-10-30 02:55:02,0,0,2026-10-31
+C00015,Priya,Iyer,41,Delhi,Delhi,Business owner,10L-20L,2022-10-24,B010,Branch,2026-10-29 01:50:32,1,0,2026-10-31
+C00016,Divya,Reddy,65,Kolkata,West Bengal,Retired,Below 3L,2024-01-21,B011,Internet Banking,2026-10-30 14:42:23,0,0,2026-10-31
+C00017,Ananya,Das,42,Kochi,Kerala,Salaried,Below 3L,2020-12-31,B021,Branch,2026-05-13 20:38:48,170,1,2026-10-31
+C00018,Aarav,Rao,48,Hyderabad,Telangana,Salaried,6L-10L,2024-08-10,B012,Internet Banking,2026-02-16 16:24:37,256,1,2026-10-31
+C00019,Karthik,Reddy,61,Bengaluru,Karnataka,Business owner,6L-10L,2023-11-10,B001,ATM,2026-10-25 06:23:23,5,0,2026-10-31
+C00020,Meera,Nair,61,Hyderabad,Telangana,Student,6L-10L,2021-03-29,B005,Branch,2026-06-24 03:09:23,128,1,2026-10-31
+C00021,Divya,Patel,72,Chennai,Tamil Nadu,Student,6L-10L,2023-07-09,B007,Mobile App,2026-10-24 20:06:33,6,0,2026-10-31
+C00022,Aarav,Rao,69,Chennai,Tamil Nadu,Salaried,3L-6L,2020-02-03,B022,Internet Banking,2026-10-29 03:44:10,1,0,2026-10-31
+C00023,Arjun,Kumar,38,Delhi,Delhi,Retired,3L-6L,2019-01-02,B001,Branch,2026-05-02 14:11:16,181,1,2026-10-31
+C00024,Aarav,Das,55,Delhi,Delhi,Salaried,6L-10L,2024-11-26,B020,Branch,2026-05-01 06:14:16,182,1,2026-10-31
+C00025,Arjun,Rao,57,Hyderabad,Telangana,Self-employed,Above 20L,2021-12-07,B001,Internet Banking,2026-06-10 01:52:47,142,1,2026-10-31
+C00026,Rahul,Das,37,Hyderabad,Telangana,Salaried,Below 3L,2024-11-02,B016,Mobile App,2026-06-20 08:46:43,132,1,2026-10-31
+C00027,Aarav,Kumar,73,Kolkata,West Bengal,Salaried,Above 20L,2022-04-20,B016,Internet Banking,2026-10-28 14:31:47,2,0,2026-10-31
+C00028,Priya,Reddy,19,Pune,Maharashtra,Self-employed,Above 20L,2021-10-03,B014,Branch,2026-10-25 19:12:26,5,0,2026-10-31
+C00029,Ananya,Sharma,72,Pune,Maharashtra,Salaried,10L-20L,2019-07-23,B010,ATM,2026-10-28 01:54:12,2,0,2026-10-31
+C00030,Arjun,Rao,58,Delhi,Delhi,Business owner,Above 20L,2021-01-03,B017,Branch,2026-10-26 00:54:48,4,0,2026-10-31
+C00031,Priya,Iyer,54,Pune,Maharashtra,Self-employed,6L-10L,2024-11-03,B013,Mobile App,2026-10-29 15:37:19,1,0,2026-10-31
+C00032,Karthik,Iyer,21,Mumbai,Maharashtra,Retired,Above 20L,2025-12-09,B016,Branch,2026-10-28 01:33:37,2,0,2026-10-31
+C00033,Karthik,Nair,50,Hyderabad,Telangana,Business owner,Above 20L,2019-06-06,B018,ATM,2026-08-04 10:27:32,87,0,2026-10-31
+C00034,Aarav,Iyer,44,Chennai,Tamil Nadu,Student,Above 20L,2025-10-06,B015,Internet Banking,2026-10-22 03:06:12,8,0,2026-10-31
+C00035,Sneha,Reddy,59,Delhi,Delhi,Retired,10L-20L,2018-11-25,B008,Internet Banking,2026-05-15 12:05:52,168,1,2026-10-31
+C00036,Priya,Rao,42,Kolkata,West Bengal,Retired,Above 20L,2019-04-15,B002,Internet Banking,2026-10-19 05:22:21,11,0,2026-10-31
+C00037,Karthik,Kumar,69,Pune,Maharashtra,Business owner,3L-6L,2025-12-16,B009,Mobile App,2026-10-30 23:05:16,0,0,2026-10-31
+C00038,Meera,Sharma,72,Mumbai,Maharashtra,Retired,6L-10L,2020-03-25,B013,ATM,2026-10-28 09:37:12,2,0,2026-10-31
+C00039,Rahul,Iyer,37,Kochi,Kerala,Retired,Below 3L,2026-05-22,B024,Branch,2026-10-26 05:46:30,4,0,2026-10-31
+C00040,Vikram,Gupta,26,Coimbatore,Tamil Nadu,Self-employed,3L-6L,2021-10-18,B007,Mobile App,2026-09-14 14:46:09,46,0,2026-10-31
+C00041,Vikram,Iyer,70,Kochi,Kerala,Self-employed,3L-6L,2021-12-09,B012,Mobile App,2026-07-18 17:29:52,104,1,2026-10-31
+C00042,Priya,Kumar,29,Pune,Maharashtra,Salaried,3L-6L,2023-12-25,B005,Branch,2026-10-19 10:04:14,11,0,2026-10-31
+C00043,Ananya,Sharma,56,Hyderabad,Telangana,Self-employed,Below 3L,2024-11-13,B014,Branch,2026-10-25 17:48:37,5,0,2026-10-31
+C00044,Arjun,Rao,42,Coimbatore,Tamil Nadu,Self-employed,Below 3L,2023-08-27,B014,Mobile App,2026-04-08 13:26:23,205,1,2026-10-31
+C00045,Sneha,Kumar,47,Mumbai,Maharashtra,Self-employed,Above 20L,2024-06-09,B014,Mobile App,2026-02-08 02:43:59,264,1,2026-10-31
+C00046,Ananya,Iyer,26,Kolkata,West Bengal,Student,3L-6L,2019-10-22,B007,Internet Banking,2026-10-30 17:12:01,0,0,2026-10-31
+C00047,Arjun,Das,31,Hyderabad,Telangana,Retired,6L-10L,2023-06-23,B007,Branch,2026-10-03 12:25:21,27,0,2026-10-31
+C00048,Divya,Patel,57,Coimbatore,Tamil Nadu,Business owner,Below 3L,2023-02-13,B011,Mobile App,2026-08-16 14:32:37,75,0,2026-10-31
+C00049,Aarav,Reddy,30,Kochi,Kerala,Retired,Below 3L,2024-10-25,B018,ATM,2026-07-10 03:21:47,112,1,2026-10-31
+C00050,Arjun,Sharma,57,Kolkata,West Bengal,Salaried,3L-6L,2026-04-12,B008,ATM,2026-07-08 10:31:48,114,1,2026-10-31
+C00051,Arjun,Rao,48,Hyderabad,Telangana,Self-employed,10L-20L,2018-12-14,B007,Branch,2026-06-28 01:50:00,124,1,2026-10-31
+C00052,Karthik,Patel,55,Delhi,Delhi,Self-employed,Below 3L,2019-10-21,B018,Internet Banking,2026-10-17 23:52:35,13,0,2026-10-31
+C00053,Priya,Das,23,Coimbatore,Tamil Nadu,Salaried,Below 3L,2021-03-29,B002,ATM,2026-07-06 06:04:50,116,1,2026-10-31
+C00054,Rahul,Kumar,25,Chennai,Tamil Nadu,Retired,10L-20L,2021-10-15,B008,Mobile App,2026-10-30 01:29:32,0,0,2026-10-31
+C00055,Priya,Reddy,31,Mumbai,Maharashtra,Salaried,Below 3L,2019-01-04,B023,Internet Banking,2026-07-09 04:33:53,113,1,2026-10-31
+C00056,Karthik,Reddy,39,Bengaluru,Karnataka,Retired,Above 20L,2021-10-06,B021,ATM,2026-08-23 13:04:12,68,0,2026-10-31
+C00057,Divya,Nair,71,Delhi,Delhi,Business owner,6L-10L,2026-07-01,B002,Internet Banking,2026-10-28 18:05:29,2,0,2026-10-31
+C00058,Sneha,Reddy,37,Mumbai,Maharashtra,Student,Above 20L,2018-12-17,B017,Internet Banking,2026-10-17 17:16:11,13,0,2026-10-31
+C00059,Aarav,Nair,36,Kolkata,West Bengal,Business owner,6L-10L,2023-07-28,B014,Branch,2026-01-26 12:44:51,277,1,2026-10-31
+C00060,Meera,Rao,59,Pune,Maharashtra,Salaried,3L-6L,2020-01-14,B022,Internet Banking,2026-06-22 19:22:35,130,1,2026-10-31
+C00061,Ananya,Kumar,62,Hyderabad,Telangana,Retired,Below 3L,2020-04-21,B014,Mobile App,2026-10-30 17:49:53,0,0,2026-10-31
+C00062,Meera,Iyer,36,Kolkata,West Bengal,Self-employed,3L-6L,2025-04-07,B010,ATM,2026-10-12 13:03:40,18,0,2026-10-31
+C00063,Aarav,Das,39,Hyderabad,Telangana,Business owner,Above 20L,2023-12-30,B004,Internet Banking,2026-10-24 08:12:57,6,0,2026-10-31
+C00064,Vikram,Rao,21,Mumbai,Maharashtra,Retired,Below 3L,2021-08-31,B024,Internet Banking,2026-10-26 14:16:51,4,0,2026-10-31
+C00065,Karthik,Rao,72,Kochi,Kerala,Student,10L-20L,2025-11-28,B006,Internet Banking,2026-07-25 20:09:57,97,1,2026-10-31
+C00066,Priya,Menon,42,Kochi,Kerala,Business owner,6L-10L,2023-11-04,B018,Internet Banking,2026-01-14 00:54:58,289,1,2026-10-31
+C00067,Rahul,Kumar,75,Chennai,Tamil Nadu,Business owner,6L-10L,2020-09-11,B019,Mobile App,2026-10-11 17:31:01,19,0,2026-10-31
+C00068,Ananya,Menon,26,Chennai,Tamil Nadu,Student,3L-6L,2022-07-30,B008,Branch,2026-10-30 00:44:07,0,0,2026-10-31
+C00069,Vikram,Nair,62,Bengaluru,Karnataka,Self-employed,10L-20L,2021-12-04,B007,Internet Banking,2026-10-24 23:23:09,6,0,2026-10-31
+C00070,Priya,Patel,40,Pune,Maharashtra,Student,10L-20L,2020-08-24,B015,Mobile App,2026-10-28 14:07:57,2,0,2026-10-31
+C00071,Ananya,Rao,36,Pune,Maharashtra,Self-employed,6L-10L,2022-01-02,B001,ATM,2026-03-14 17:31:43,230,1,2026-10-31
+C00072,Karthik,Patel,38,Bengaluru,Karnataka,Student,6L-10L,2021-07-12,B007,Branch,2026-03-27 11:43:12,217,1,2026-10-31
+C00073,Rahul,Rao,43,Kochi,Kerala,Retired,3L-6L,2024-04-24,B003,Branch,2026-10-29 18:27:38,1,0,2026-10-31
+C00074,Sneha,Sharma,21,Chennai,Tamil Nadu,Student,Below 3L,2023-07-16,B019,Mobile App,2026-02-05 16:28:44,267,1,2026-10-31
+C00075,Divya,Rao,39,Coimbatore,Tamil Nadu,Student,3L-6L,2020-09-06,B017,Mobile App,2026-06-22 20:17:55,130,1,2026-10-31
+C00076,Arjun,Gupta,50,Chennai,Tamil Nadu,Self-employed,Below 3L,2022-10-01,B025,Internet Banking,2026-10-23 13:05:26,7,0,2026-10-31
+C00077,Sneha,Gupta,26,Coimbatore,Tamil Nadu,Salaried,10L-20L,2025-02-14,B021,Branch,2026-04-08 20:10:48,205,1,2026-10-31
+C00078,Vikram,Gupta,73,Bengaluru,Karnataka,Retired,3L-6L,2024-01-12,B003,Mobile App,2026-04-12 02:18:31,201,1,2026-10-31
+C00079,Priya,Gupta,24,Kochi,Kerala,Retired,6L-10L,2024-05-13,B016,Mobile App,2026-10-20 19:09:25,10,0,2026-10-31
+C00080,Karthik,Kumar,72,Pune,Maharashtra,Salaried,10L-20L,2019-01-04,B013,Internet Banking,2026-04-16 11:29:40,197,1,2026-10-31
+C00081,Meera,Nair,63,Kolkata,West Bengal,Salaried,Above 20L,2022-10-17,B001,ATM,2026-10-03 23:29:22,27,0,2026-10-31
+C00082,Rahul,Gupta,50,Coimbatore,Tamil Nadu,Salaried,Above 20L,2022-12-11,B003,Internet Banking,2026-02-24 21:59:55,248,1,2026-10-31
+C00083,Vikram,Iyer,19,Kolkata,West Bengal,Salaried,6L-10L,2023-08-03,B019,ATM,2026-10-23 07:35:34,7,0,2026-10-31
+C00084,Sneha,Menon,21,Mumbai,Maharashtra,Student,6L-10L,2019-03-03,B004,ATM,2026-10-30 14:15:03,0,0,2026-10-31
+C00085,Divya,Menon,69,Coimbatore,Tamil Nadu,Student,10L-20L,2020-08-25,B019,Mobile App,2026-10-29 04:14:35,1,0,2026-10-31
+C00086,Rahul,Rao,75,Bengaluru,Karnataka,Retired,Above 20L,2025-05-25,B012,Branch,2026-04-28 01:15:00,185,1,2026-10-31
+C00087,Divya,Rao,45,Delhi,Delhi,Retired,Below 3L,2022-06-14,B019,Branch,2026-04-04 10:48:43,209,1,2026-10-31
+C00088,Sneha,Gupta,22,Kolkata,West Bengal,Self-employed,6L-10L,2022-06-30,B013,Mobile App,2026-10-22 00:25:37,8,0,2026-10-31
+C00089,Aarav,Nair,24,Mumbai,Maharashtra,Student,10L-20L,2019-09-17,B017,Internet Banking,2026-10-30 17:25:05,0,0,2026-10-31
+C00090,Aarav,Reddy,55,Chennai,Tamil Nadu,Retired,Above 20L,2023-04-08,B012,ATM,2026-10-27 19:46:57,3,0,2026-10-31
+C00091,Divya,Kumar,41,Hyderabad,Telangana,Self-employed,Above 20L,2018-12-22,B013,Internet Banking,2026-10-14 21:32:03,16,0,2026-10-31
+C00092,Meera,Reddy,46,Delhi,Delhi,Retired,Above 20L,2026-02-28,B023,ATM,2026-10-28 20:30:00,2,0,2026-10-31
+C00093,Ananya,Iyer,46,Pune,Maharashtra,Self-employed,Above 20L,2024-11-08,B023,Internet Banking,2026-10-15 16:03:54,15,0,2026-10-31
+C00094,Rahul,Menon,24,Coimbatore,Tamil Nadu,Salaried,10L-20L,2024-03-25,B011,Internet Banking,2026-09-14 17:57:58,46,0,2026-10-31
+C00095,Priya,Sharma,67,Kochi,Kerala,Business owner,Below 3L,2019-03-26,B013,Mobile App,2026-05-05 07:08:34,178,1,2026-10-31
+C00096,Meera,Rao,67,Bengaluru,Karnataka,Student,Below 3L,2019-08-11,B001,ATM,2026-10-25 11:50:55,5,0,2026-10-31
+C00097,Karthik,Patel,50,Bengaluru,Karnataka,Self-employed,Below 3L,2026-03-27,B014,ATM,2026-10-27 17:36:51,3,0,2026-10-31
+C00098,Meera,Iyer,73,Hyderabad,Telangana,Self-employed,6L-10L,2025-12-18,B018,Mobile App,2026-07-03 22:00:20,119,1,2026-10-31
+C00099,Aarav,Iyer,66,Hyderabad,Telangana,Retired,Below 3L,2018-09-23,B022,Mobile App,2026-08-03 09:16:27,88,0,2026-10-31
+C00100,Meera,Nair,46,Mumbai,Maharashtra,Student,Below 3L,2022-12-25,B024,Mobile App,2026-10-29 03:38:17,1,0,2026-10-31
+C00101,Meera,Reddy,24,Bengaluru,Karnataka,Retired,10L-20L,2023-06-07,B012,ATM,2026-10-15 21:55:06,15,0,2026-10-31
+C00102,Aarav,Das,26,Bengaluru,Karnataka,Self-employed,6L-10L,2020-07-20,B015,Mobile App,2026-08-26 11:48:33,65,0,2026-10-31
+C00103,Divya,Menon,33,Mumbai,Maharashtra,Business owner,6L-10L,2022-09-30,B011,Mobile App,2026-10-26 19:50:40,4,0,2026-10-31
+C00104,Aarav,Patel,36,Delhi,Delhi,Salaried,Below 3L,2020-08-27,B016,Mobile App,2026-10-12 01:42:40,18,0,2026-10-31
+C00105,Sneha,Menon,20,Delhi,Delhi,Retired,10L-20L,2023-09-02,B020,ATM,2026-10-25 14:25:33,5,0,2026-10-31
+C00106,Sneha,Sharma,65,Kolkata,West Bengal,Self-employed,Above 20L,2024-12-25,B019,Internet Banking,2026-10-24 11:32:29,6,0,2026-10-31
+C00107,Meera,Das,45,Kochi,Kerala,Business owner,10L-20L,2019-03-10,B007,Internet Banking,2026-10-28 17:45:08,2,0,2026-10-31
+C00108,Sneha,Kumar,38,Hyderabad,Telangana,Business owner,10L-20L,2019-05-03,B007,Branch,2026-10-26 17:10:17,4,0,2026-10-31
+C00109,Karthik,Patel,42,Delhi,Delhi,Retired,10L-20L,2024-04-07,B020,ATM,2026-10-29 23:09:15,1,0,2026-10-31
+C00110,Priya,Iyer,54,Delhi,Delhi,Business owner,6L-10L,2020-05-06,B003,Branch,2026-04-15 15:28:27,198,1,2026-10-31
+C00111,Karthik,Gupta,72,Kochi,Kerala,Self-employed,Above 20L,2025-09-11,B005,Mobile App,2026-05-30 21:57:48,153,1,2026-10-31
+C00112,Arjun,Gupta,74,Kolkata,West Bengal,Self-employed,Below 3L,2023-11-18,B005,Mobile App,2026-10-29 23:39:03,1,0,2026-10-31
+C00113,Rahul,Reddy,71,Delhi,Delhi,Retired,Below 3L,2021-02-12,B024,ATM,2026-08-14 18:10:01,77,0,2026-10-31
+C00114,Divya,Sharma,41,Kochi,Kerala,Self-employed,Below 3L,2025-07-31,B004,Branch,2026-10-26 19:21:34,4,0,2026-10-31
+C00115,Sneha,Kumar,47,Kolkata,West Bengal,Self-employed,3L-6L,2018-08-25,B004,Mobile App,2026-08-02 02:18:57,89,0,2026-10-31
+C00116,Ananya,Reddy,29,Kochi,Kerala,Business owner,Below 3L,2020-10-10,B011,Branch,2026-10-25 05:30:54,5,0,2026-10-31
+C00117,Aarav,Das,30,Hyderabad,Telangana,Salaried,Below 3L,2025-04-19,B009,Branch,2026-10-23 18:26:05,7,0,2026-10-31
+C00118,Priya,Nair,65,Coimbatore,Tamil Nadu,Business owner,Below 3L,2020-02-09,B002,Mobile App,2026-10-30 21:12:15,0,0,2026-10-31
+C00119,Sneha,Reddy,49,Mumbai,Maharashtra,Student,Above 20L,2023-07-28,B021,ATM,2026-10-30 06:39:55,0,0,2026-10-31
+C00120,Rahul,Gupta,75,Chennai,Tamil Nadu,Self-employed,3L-6L,2024-12-01,B007,ATM,2026-04-05 13:27:20,208,1,2026-10-31
+C00121,Priya,Iyer,28,Bengaluru,Karnataka,Salaried,6L-10L,2020-06-29,B007,ATM,2026-10-28 22:32:09,2,0,2026-10-31
+C00122,Aarav,Sharma,31,Hyderabad,Telangana,Self-employed,10L-20L,2023-10-15,B008,Internet Banking,2026-05-25 14:49:50,158,1,2026-10-31
+C00123,Divya,Kumar,60,Chennai,Tamil Nadu,Retired,Above 20L,2025-03-24,B009,Branch,2026-03-03 12:36:32,241,1,2026-10-31
+C00124,Arjun,Patel,68,Kolkata,West Bengal,Retired,Below 3L,2023-03-22,B015,Mobile App,2026-04-22 09:45:45,191,1,2026-10-31
+C00125,Karthik,Rao,30,Coimbatore,Tamil Nadu,Salaried,10L-20L,2024-06-14,B005,ATM,2026-08-31 06:29:08,60,0,2026-10-31
+C00126,Vikram,Gupta,29,Delhi,Delhi,Student,6L-10L,2019-10-10,B016,Branch,2026-10-21 17:44:55,9,0,2026-10-31
+C00127,Sneha,Kumar,47,Bengaluru,Karnataka,Retired,10L-20L,2019-09-12,B012,Internet Banking,2026-02-26 00:45:10,246,1,2026-10-31
+C00128,Rahul,Reddy,64,Hyderabad,Telangana,Self-employed,Above 20L,2021-08-09,B021,ATM,2026-01-30 12:09:45,273,1,2026-10-31
+C00129,Meera,Reddy,72,Mumbai,Maharashtra,Business owner,3L-6L,2023-12-19,B019,Internet Banking,2026-07-29 14:41:41,93,1,2026-10-31
+C00130,Divya,Gupta,75,Chennai,Tamil Nadu,Self-employed,Below 3L,2018-12-16,B022,Branch,2026-06-09 09:02:36,143,1,2026-10-31
+C00131,Aarav,Patel,72,Hyderabad,Telangana,Retired,Above 20L,2023-11-14,B013,Internet Banking,2026-10-21 00:19:46,9,0,2026-10-31
+C00132,Arjun,Gupta,45,Hyderabad,Telangana,Retired,10L-20L,2026-02-16,B020,Branch,2026-03-19 12:23:49,225,1,2026-10-31
+C00133,Aarav,Rao,19,Mumbai,Maharashtra,Self-employed,Below 3L,2023-10-07,B012,Mobile App,2026-01-21 14:47:08,282,1,2026-10-31
+C00134,Priya,Iyer,55,Pune,Maharashtra,Business owner,3L-6L,2024-01-06,B021,Internet Banking,2026-10-28 13:42:48,2,0,2026-10-31
+C00135,Meera,Reddy,35,Chennai,Tamil Nadu,Salaried,10L-20L,2022-09-11,B012,Branch,2026-10-26 10:38:39,4,0,2026-10-31
+C00136,Divya,Das,69,Kochi,Kerala,Self-employed,3L-6L,2024-08-24,B009,Mobile App,2026-10-26 11:58:30,4,0,2026-10-31
+C00137,Meera,Patel,55,Delhi,Delhi,Business owner,10L-20L,2025-04-09,B014,Internet Banking,2026-10-25 17:27:22,5,0,2026-10-31
+C00138,Ananya,Sharma,44,Delhi,Delhi,Retired,Above 20L,2024-10-12,B013,Mobile App,2026-10-25 22:58:57,5,0,2026-10-31
+C00139,Priya,Sharma,62,Kochi,Kerala,Self-employed,3L-6L,2021-11-30,B014,ATM,2026-10-22 01:10:55,8,0,2026-10-31
+C00140,Divya,Menon,55,Mumbai,Maharashtra,Salaried,10L-20L,2020-03-20,B005,Internet Banking,2026-10-25 15:44:20,5,0,2026-10-31
+C00141,Aarav,Rao,51,Kochi,Kerala,Student,10L-20L,2025-04-11,B005,ATM,2026-10-28 14:08:09,2,0,2026-10-31
+C00142,Sneha,Nair,20,Kolkata,West Bengal,Business owner,3L-6L,2022-12-26,B009,Mobile App,2026-10-23 19:51:20,7,0,2026-10-31
+C00143,Karthik,Iyer,37,Kochi,Kerala,Business owner,Below 3L,2026-03-27,B009,Mobile App,2026-10-30 13:15:17,0,0,2026-10-31
+C00144,Meera,Reddy,43,Bengaluru,Karnataka,Self-employed,10L-20L,2024-07-03,B007,ATM,2026-09-23 00:58:27,37,0,2026-10-31
+C00145,Divya,Das,55,Chennai,Tamil Nadu,Self-employed,Below 3L,2020-01-04,B008,Branch,2026-09-20 06:29:38,40,0,2026-10-31
+C00146,Rahul,Das,65,Bengaluru,Karnataka,Retired,Above 20L,2022-03-12,B014,Branch,2026-10-19 18:27:04,11,0,2026-10-31
+C00147,Divya,Sharma,49,Delhi,Delhi,Business owner,Above 20L,2022-09-17,B003,Branch,2026-10-30 17:30:35,0,0,2026-10-31
+C00148,Vikram,Kumar,37,Mumbai,Maharashtra,Student,Above 20L,2024-02-28,B023,ATM,2026-08-06 04:52:06,85,0,2026-10-31
+C00149,Sneha,Menon,56,Mumbai,Maharashtra,Self-employed,3L-6L,2026-02-12,B025,ATM,2026-07-15 06:19:32,107,1,2026-10-31
+C00150,Rahul,Reddy,62,Bengaluru,Karnataka,Retired,3L-6L,2025-04-12,B004,Branch,2026-04-29 16:54:22,184,1,2026-10-31
+C00151,Arjun,Nair,57,Delhi,Delhi,Retired,Above 20L,2025-08-12,B008,Branch,2026-10-24 09:53:30,6,0,2026-10-31
+C00152,Divya,Menon,31,Hyderabad,Telangana,Self-employed,Below 3L,2019-04-19,B009,Internet Banking,2026-10-25 22:56:04,5,0,2026-10-31
+C00153,Karthik,Iyer,75,Pune,Maharashtra,Self-employed,3L-6L,2021-02-11,B013,Mobile App,2026-10-19 23:36:00,11,0,2026-10-31
+C00154,Meera,Menon,52,Kochi,Kerala,Salaried,Above 20L,2018-10-08,B021,Mobile App,2026-08-29 11:51:14,62,0,2026-10-31
+C00155,Sneha,Menon,34,Chennai,Tamil Nadu,Self-employed,10L-20L,2022-08-01,B002,Branch,2026-10-28 09:28:49,2,0,2026-10-31
+C00156,Meera,Sharma,51,Coimbatore,Tamil Nadu,Salaried,3L-6L,2022-12-02,B009,Branch,2026-06-28 02:14:07,124,1,2026-10-31
+C00157,Arjun,Iyer,39,Delhi,Delhi,Self-employed,10L-20L,2024-02-02,B020,Mobile App,2026-10-29 19:05:11,1,0,2026-10-31
+C00158,Ananya,Iyer,75,Kochi,Kerala,Business owner,3L-6L,2026-08-02,B003,ATM,2026-10-28 00:53:02,2,0,2026-10-31
+C00159,Vikram,Rao,66,Kochi,Kerala,Student,Below 3L,2025-12-17,B008,ATM,2026-03-05 16:35:59,239,1,2026-10-31
+C00160,Aarav,Iyer,34,Chennai,Tamil Nadu,Retired,6L-10L,2019-01-05,B007,Mobile App,2026-10-26 18:22:07,4,0,2026-10-31
+C00161,Ananya,Patel,46,Pune,Maharashtra,Business owner,10L-20L,2020-04-21,B017,Branch,2026-10-22 23:30:00,8,0,2026-10-31
+C00162,Arjun,Menon,36,Kolkata,West Bengal,Salaried,Below 3L,2021-03-09,B023,Branch,2026-10-26 23:21:19,4,0,2026-10-31
+C00163,Aarav,Iyer,64,Mumbai,Maharashtra,Self-employed,3L-6L,2024-05-22,B014,ATM,2026-07-27 22:14:12,95,1,2026-10-31
+C00164,Meera,Reddy,62,Chennai,Tamil Nadu,Salaried,Above 20L,2022-05-31,B023,Internet Banking,2026-10-27 14:27:56,3,0,2026-10-31
+C00165,Arjun,Patel,45,Pune,Maharashtra,Self-employed,6L-10L,2020-08-18,B001,Mobile App,2026-10-26 16:50:55,4,0,2026-10-31
+C00166,Rahul,Das,25,Chennai,Tamil Nadu,Retired,6L-10L,2019-12-25,B016,ATM,2026-10-25 02:28:54,5,0,2026-10-31
+C00167,Karthik,Reddy,68,Kolkata,West Bengal,Self-employed,6L-10L,2024-04-23,B014,Branch,2026-01-18 14:12:50,285,1,2026-10-31
+C00168,Priya,Das,20,Kochi,Kerala,Retired,Below 3L,2025-12-19,B005,Internet Banking,2026-06-24 20:18:56,128,1,2026-10-31
+C00169,Aarav,Gupta,70,Delhi,Delhi,Student,6L-10L,2022-11-15,B021,Branch,2026-07-02 22:50:52,120,1,2026-10-31
+C00170,Vikram,Reddy,56,Kochi,Kerala,Student,6L-10L,2021-12-15,B023,Mobile App,2026-06-17 23:32:20,135,1,2026-10-31
+C00171,Arjun,Reddy,66,Hyderabad,Telangana,Salaried,3L-6L,2024-01-17,B004,Mobile App,2026-08-01 00:51:29,90,1,2026-10-31
+C00172,Arjun,Gupta,26,Kochi,Kerala,Student,Below 3L,2022-12-28,B019,Internet Banking,2026-10-30 09:48:06,0,0,2026-10-31
+C00173,Vikram,Reddy,70,Kolkata,West Bengal,Student,3L-6L,2020-10-05,B007,Mobile App,2026-10-29 15:09:02,1,0,2026-10-31
+C00174,Priya,Gupta,58,Kochi,Kerala,Salaried,Above 20L,2024-05-25,B020,ATM,2026-05-19 02:32:07,164,1,2026-10-31
+C00175,Sneha,Patel,34,Kolkata,West Bengal,Salaried,10L-20L,2018-08-19,B013,Mobile App,2026-10-25 14:11:53,5,0,2026-10-31
+C00176,Priya,Iyer,20,Pune,Maharashtra,Retired,6L-10L,2022-01-04,B016,Internet Banking,2026-04-13 00:28:17,200,1,2026-10-31
+C00177,Sneha,Kumar,37,Delhi,Delhi,Business owner,10L-20L,2023-06-04,B023,Branch,2026-08-28 10:24:04,63,0,2026-10-31
+C00178,Arjun,Reddy,66,Chennai,Tamil Nadu,Self-employed,Below 3L,2021-01-02,B010,Mobile App,2026-08-17 23:55:39,74,0,2026-10-31
+C00179,Vikram,Reddy,53,Chennai,Tamil Nadu,Salaried,Above 20L,2023-12-18,B024,Branch,2026-09-22 00:46:36,38,0,2026-10-31
+C00180,Meera,Patel,46,Kochi,Kerala,Student,3L-6L,2022-10-20,B008,ATM,2026-05-05 11:40:21,178,1,2026-10-31
+C00181,Meera,Kumar,62,Chennai,Tamil Nadu,Self-employed,Above 20L,2021-04-01,B019,Mobile App,2026-10-30 08:20:20,0,0,2026-10-31
+C00182,Rahul,Reddy,19,Coimbatore,Tamil Nadu,Retired,10L-20L,2023-04-03,B019,Internet Banking,2026-10-19 08:15:33,11,0,2026-10-31
+C00183,Rahul,Menon,46,Kochi,Kerala,Self-employed,Above 20L,2025-03-28,B024,ATM,2026-10-19 14:46:22,11,0,2026-10-31
+C00184,Meera,Reddy,51,Mumbai,Maharashtra,Retired,Above 20L,2023-06-21,B025,Mobile App,2026-10-30 23:40:09,0,0,2026-10-31
+C00185,Karthik,Sharma,28,Pune,Maharashtra,Business owner,10L-20L,2026-02-02,B010,Mobile App,2026-06-27 08:33:41,125,1,2026-10-31
+C00186,Meera,Rao,56,Kochi,Kerala,Business owner,Above 20L,2023-09-16,B012,ATM,2026-10-30 07:52:50,0,0,2026-10-31
+C00187,Ananya,Reddy,58,Bengaluru,Karnataka,Business owner,Above 20L,2026-02-19,B005,ATM,2026-10-17 00:16:58,13,0,2026-10-31
+C00188,Arjun,Kumar,56,Kolkata,West Bengal,Salaried,10L-20L,2025-08-06,B011,Branch,2026-03-21 20:01:45,223,1,2026-10-31
+C00189,Arjun,Reddy,69,Delhi,Delhi,Retired,6L-10L,2020-08-07,B012,Mobile App,2026-06-03 09:59:34,149,1,2026-10-31
+C00190,Priya,Nair,46,Mumbai,Maharashtra,Self-employed,6L-10L,2025-06-29,B011,ATM,2026-07-26 02:25:09,96,1,2026-10-31
+C00191,Priya,Iyer,39,Coimbatore,Tamil Nadu,Business owner,10L-20L,2022-03-09,B013,ATM,2026-07-29 00:55:48,93,1,2026-10-31
+C00192,Rahul,Menon,31,Mumbai,Maharashtra,Salaried,10L-20L,2026-04-20,B021,ATM,2026-10-29 01:36:32,1,0,2026-10-31
+C00193,Ananya,Gupta,26,Chennai,Tamil Nadu,Business owner,3L-6L,2020-02-16,B005,Branch,2026-10-30 12:35:01,0,0,2026-10-31
+C00194,Sneha,Sharma,20,Hyderabad,Telangana,Business owner,3L-6L,2023-10-02,B008,Branch,2026-08-18 06:16:41,73,0,2026-10-31
+C00195,Vikram,Sharma,64,Coimbatore,Tamil Nadu,Self-employed,3L-6L,2026-01-19,B025,Internet Banking,2026-10-20 10:19:43,10,0,2026-10-31
+C00196,Ananya,Patel,31,Pune,Maharashtra,Self-employed,Above 20L,2022-04-04,B013,ATM,2026-07-13 11:45:43,109,1,2026-10-31
+C00197,Ananya,Iyer,21,Pune,Maharashtra,Salaried,Above 20L,2021-08-28,B012,Branch,2026-09-01 02:42:22,59,0,2026-10-31
+C00198,Vikram,Gupta,55,Pune,Maharashtra,Business owner,10L-20L,2024-04-21,B001,Internet Banking,2026-10-22 22:13:25,8,0,2026-10-31
+C00199,Divya,Rao,58,Pune,Maharashtra,Student,10L-20L,2025-11-18,B002,ATM,2026-10-30 20:22:09,0,0,2026-10-31
+C00200,Aarav,Menon,74,Hyderabad,Telangana,Retired,Above 20L,2025-03-03,B014,Mobile App,2026-10-17 16:39:33,13,0,2026-10-31
+C00201,Aarav,Iyer,30,Kolkata,West Bengal,Student,Above 20L,2019-08-01,B002,Internet Banking,2026-07-02 12:58:45,120,1,2026-10-31
+C00202,Arjun,Rao,48,Kolkata,West Bengal,Retired,10L-20L,2022-05-09,B010,Internet Banking,2026-06-11 10:10:14,141,1,2026-10-31
+C00203,Meera,Nair,28,Kochi,Kerala,Business owner,6L-10L,2020-02-26,B016,Internet Banking,2026-07-07 01:23:50,115,1,2026-10-31
+C00204,Ananya,Menon,47,Kolkata,West Bengal,Retired,6L-10L,2021-11-16,B008,Internet Banking,2026-10-30 17:31:26,0,0,2026-10-31
+C00205,Ananya,Nair,39,Coimbatore,Tamil Nadu,Student,3L-6L,2021-01-18,B012,ATM,2026-07-29 12:54:00,93,1,2026-10-31
+C00206,Rahul,Gupta,51,Kochi,Kerala,Salaried,Above 20L,2018-10-23,B015,ATM,2026-10-19 08:53:59,11,0,2026-10-31
+C00207,Vikram,Sharma,60,Chennai,Tamil Nadu,Retired,10L-20L,2025-03-10,B001,Internet Banking,2026-03-28 18:29:20,216,1,2026-10-31
+C00208,Sneha,Sharma,42,Coimbatore,Tamil Nadu,Salaried,3L-6L,2024-07-14,B023,Internet Banking,2026-10-20 15:01:44,10,0,2026-10-31
+C00209,Divya,Kumar,55,Kolkata,West Bengal,Retired,Above 20L,2023-12-29,B024,Mobile App,2026-10-30 00:24:49,0,0,2026-10-31
+C00210,Sneha,Kumar,75,Hyderabad,Telangana,Salaried,Below 3L,2021-06-13,B016,Branch,2026-07-27 09:13:32,95,1,2026-10-31
+C00211,Divya,Menon,65,Pune,Maharashtra,Student,Above 20L,2020-11-13,B020,ATM,2026-10-29 02:23:33,1,0,2026-10-31
+C00212,Priya,Iyer,74,Coimbatore,Tamil Nadu,Salaried,6L-10L,2024-12-24,B013,Mobile App,2026-09-12 03:00:33,48,0,2026-10-31
+C00213,Priya,Reddy,61,Bengaluru,Karnataka,Business owner,6L-10L,2022-07-31,B021,Mobile App,2026-10-19 19:45:06,11,0,2026-10-31
+C00214,Arjun,Iyer,57,Hyderabad,Telangana,Self-employed,6L-10L,2020-04-27,B008,Branch,2026-10-27 10:14:31,3,0,2026-10-31
+C00215,Vikram,Nair,42,Mumbai,Maharashtra,Student,6L-10L,2018-12-25,B013,Mobile App,2026-10-25 00:56:18,5,0,2026-10-31
+C00216,Arjun,Das,29,Pune,Maharashtra,Salaried,Above 20L,2025-03-21,B006,Branch,2026-04-30 18:09:42,183,1,2026-10-31
+C00217,Priya,Das,44,Chennai,Tamil Nadu,Retired,6L-10L,2025-06-28,B012,ATM,2026-06-20 17:03:30,132,1,2026-10-31
+C00218,Ananya,Menon,50,Kochi,Kerala,Self-employed,Above 20L,2018-11-07,B002,Internet Banking,2026-03-25 08:55:18,219,1,2026-10-31
+C00219,Arjun,Gupta,48,Delhi,Delhi,Self-employed,6L-10L,2019-10-20,B001,Internet Banking,2026-10-19 11:18:27,11,0,2026-10-31
+C00220,Vikram,Das,54,Delhi,Delhi,Business owner,3L-6L,2024-03-25,B020,Branch,2026-07-15 12:39:35,107,1,2026-10-31
+C00221,Vikram,Sharma,30,Kochi,Kerala,Retired,6L-10L,2021-08-01,B009,Mobile App,2026-07-29 10:42:11,93,1,2026-10-31
+C00222,Priya,Menon,48,Kolkata,West Bengal,Student,Above 20L,2020-03-05,B011,Internet Banking,2026-10-20 02:38:06,10,0,2026-10-31
+C00223,Priya,Kumar,24,Mumbai,Maharashtra,Self-employed,Below 3L,2018-09-07,B016,ATM,2026-06-22 00:56:02,130,1,2026-10-31
+C00224,Meera,Das,57,Coimbatore,Tamil Nadu,Salaried,Above 20L,2026-01-01,B020,ATM,2026-10-28 07:53:40,2,0,2026-10-31
+C00225,Meera,Nair,42,Bengaluru,Karnataka,Student,Above 20L,2022-09-09,B020,Branch,2026-09-22 21:27:30,38,0,2026-10-31
+C00226,Rahul,Patel,31,Hyderabad,Telangana,Business owner,Above 20L,2025-10-14,B005,Branch,2026-10-24 16:33:52,6,0,2026-10-31
+C00227,Karthik,Gupta,32,Delhi,Delhi,Self-employed,3L-6L,2026-02-28,B020,Branch,2026-10-25 01:17:35,5,0,2026-10-31
+C00228,Ananya,Das,26,Coimbatore,Tamil Nadu,Student,3L-6L,2025-11-17,B019,ATM,2026-10-27 20:11:49,3,0,2026-10-31
+C00229,Priya,Iyer,68,Coimbatore,Tamil Nadu,Student,3L-6L,2022-02-18,B004,Internet Banking,2026-10-29 13:36:45,1,0,2026-10-31
+C00230,Divya,Menon,40,Kochi,Kerala,Student,Above 20L,2023-11-18,B022,Internet Banking,2026-10-30 01:11:09,0,0,2026-10-31
+C00231,Sneha,Gupta,41,Delhi,Delhi,Business owner,10L-20L,2021-05-26,B021,Internet Banking,2026-05-26 08:21:49,157,1,2026-10-31
+C00232,Divya,Iyer,64,Mumbai,Maharashtra,Business owner,Above 20L,2022-06-24,B019,ATM,2026-10-19 17:36:10,11,0,2026-10-31
+C00233,Sneha,Kumar,49,Mumbai,Maharashtra,Salaried,6L-10L,2021-01-05,B012,Internet Banking,2026-10-22 14:28:04,8,0,2026-10-31
+C00234,Arjun,Nair,29,Hyderabad,Telangana,Student,10L-20L,2019-10-06,B020,ATM,2026-09-12 15:09:49,48,0,2026-10-31
+C00235,Ananya,Kumar,47,Coimbatore,Tamil Nadu,Retired,10L-20L,2021-03-17,B008,Branch,2026-10-30 00:16:14,0,0,2026-10-31
+C00236,Aarav,Iyer,32,Hyderabad,Telangana,Retired,6L-10L,2019-01-31,B006,Branch,2026-10-24 05:52:05,6,0,2026-10-31
+C00237,Ananya,Sharma,35,Kochi,Kerala,Self-employed,Above 20L,2023-06-07,B004,Internet Banking,2026-10-30 09:48:17,0,0,2026-10-31
+C00238,Meera,Rao,57,Bengaluru,Karnataka,Self-employed,6L-10L,2018-09-06,B008,Branch,2026-10-26 16:57:46,4,0,2026-10-31
+C00239,Sneha,Gupta,34,Delhi,Delhi,Student,6L-10L,2022-03-30,B020,ATM,2026-07-21 23:48:32,101,1,2026-10-31
+C00240,Karthik,Menon,75,Mumbai,Maharashtra,Retired,6L-10L,2023-03-10,B003,Branch,2026-10-12 02:58:16,18,0,2026-10-31
+C00241,Arjun,Sharma,74,Kochi,Kerala,Salaried,10L-20L,2022-03-03,B006,ATM,2026-10-25 06:29:28,5,0,2026-10-31
+C00242,Ananya,Reddy,40,Mumbai,Maharashtra,Student,3L-6L,2023-03-09,B007,Branch,2026-10-22 00:19:41,8,0,2026-10-31
+C00243,Vikram,Patel,37,Kolkata,West Bengal,Salaried,10L-20L,2019-06-26,B012,Internet Banking,2026-03-29 22:19:19,215,1,2026-10-31
+C00244,Ananya,Nair,54,Pune,Maharashtra,Business owner,10L-20L,2023-10-22,B024,ATM,2026-10-30 13:44:19,0,0,2026-10-31
+C00245,Sneha,Gupta,40,Bengaluru,Karnataka,Business owner,10L-20L,2018-10-24,B012,Internet Banking,2026-10-28 16:08:05,2,0,2026-10-31
+C00246,Arjun,Patel,75,Delhi,Delhi,Self-employed,10L-20L,2021-07-14,B002,Internet Banking,2026-02-02 21:47:27,270,1,2026-10-31
+C00247,Arjun,Reddy,46,Mumbai,Maharashtra,Business owner,3L-6L,2025-02-13,B020,Internet Banking,2026-06-25 03:37:47,127,1,2026-10-31
+C00248,Ananya,Nair,66,Hyderabad,Telangana,Business owner,6L-10L,2021-01-26,B022,Internet Banking,2026-10-27 20:01:16,3,0,2026-10-31
+C00249,Sneha,Kumar,32,Coimbatore,Tamil Nadu,Student,Below 3L,2023-01-14,B006,ATM,2026-10-29 03:59:19,1,0,2026-10-31
+C00250,Rahul,Nair,23,Delhi,Delhi,Salaried,6L-10L,2025-11-26,B002,ATM,2026-10-29 13:13:40,1,0,2026-10-31
+C00251,Vikram,Rao,27,Hyderabad,Telangana,Student,10L-20L,2022-06-13,B016,Branch,2026-10-18 05:26:36,12,0,2026-10-31
+C00252,Aarav,Kumar,45,Kochi,Kerala,Business owner,Below 3L,2023-01-05,B018,Branch,2026-09-20 16:10:27,40,0,2026-10-31
+C00253,Rahul,Kumar,40,Bengaluru,Karnataka,Salaried,Below 3L,2021-10-13,B002,Internet Banking,2026-07-07 01:08:43,115,1,2026-10-31
+C00254,Karthik,Iyer,56,Kolkata,West Bengal,Business owner,10L-20L,2025-02-02,B025,ATM,2026-10-08 04:15:55,22,0,2026-10-31
+C00255,Karthik,Sharma,48,Mumbai,Maharashtra,Student,Below 3L,2018-10-13,B004,ATM,2026-10-26 08:32:02,4,0,2026-10-31
+C00256,Vikram,Nair,26,Kolkata,West Bengal,Self-employed,3L-6L,2023-05-01,B020,Branch,2026-10-30 06:59:14,0,0,2026-10-31
+C00257,Vikram,Sharma,27,Delhi,Delhi,Student,Below 3L,2022-12-27,B015,Branch,2026-10-25 06:42:39,5,0,2026-10-31
+C00258,Priya,Gupta,41,Delhi,Delhi,Business owner,Below 3L,2023-07-28,B003,Mobile App,2026-10-22 07:40:38,8,0,2026-10-31
+C00259,Divya,Das,66,Bengaluru,Karnataka,Self-employed,6L-10L,2022-01-29,B015,Branch,2026-03-02 21:12:20,242,1,2026-10-31
+C00260,Priya,Gupta,27,Coimbatore,Tamil Nadu,Salaried,10L-20L,2019-09-24,B014,ATM,2026-08-14 06:06:32,77,0,2026-10-31
+C00261,Divya,Nair,22,Kolkata,West Bengal,Salaried,Below 3L,2025-05-06,B020,Mobile App,2026-10-21 23:15:46,9,0,2026-10-31
+C00262,Sneha,Gupta,49,Kochi,Kerala,Business owner,10L-20L,2022-06-10,B025,Internet Banking,2026-10-25 01:19:55,5,0,2026-10-31
+C00263,Sneha,Nair,27,Mumbai,Maharashtra,Salaried,6L-10L,2025-03-02,B016,Internet Banking,2026-10-30 12:03:58,0,0,2026-10-31
+C00264,Karthik,Iyer,48,Chennai,Tamil Nadu,Business owner,Below 3L,2022-03-23,B008,Internet Banking,2026-02-14 00:10:08,258,1,2026-10-31
+C00265,Meera,Rao,64,Mumbai,Maharashtra,Salaried,10L-20L,2025-01-28,B017,Internet Banking,2026-08-18 13:37:15,73,0,2026-10-31
+C00266,Karthik,Das,47,Chennai,Tamil Nadu,Salaried,Below 3L,2020-09-03,B006,ATM,2026-04-24 11:17:46,189,1,2026-10-31
+C00267,Arjun,Menon,56,Bengaluru,Karnataka,Retired,6L-10L,2020-08-05,B015,ATM,2026-10-25 11:05:45,5,0,2026-10-31
+C00268,Karthik,Kumar,19,Pune,Maharashtra,Self-employed,10L-20L,2025-08-25,B001,Internet Banking,2026-10-26 02:50:24,4,0,2026-10-31
+C00269,Karthik,Gupta,69,Kochi,Kerala,Salaried,3L-6L,2021-02-13,B003,Internet Banking,2026-10-26 17:00:15,4,0,2026-10-31
+C00270,Rahul,Sharma,51,Kochi,Kerala,Self-employed,3L-6L,2022-06-15,B017,Internet Banking,2026-10-24 19:09:22,6,0,2026-10-31
+C00271,Divya,Menon,62,Bengaluru,Karnataka,Self-employed,Below 3L,2018-08-15,B006,Branch,2026-10-30 17:37:09,0,0,2026-10-31
+C00272,Divya,Reddy,71,Pune,Maharashtra,Self-employed,Above 20L,2020-07-12,B014,Mobile App,2026-06-27 20:46:58,125,1,2026-10-31
+C00273,Meera,Menon,21,Pune,Maharashtra,Business owner,3L-6L,2025-08-26,B021,Mobile App,2026-09-25 21:50:37,35,0,2026-10-31
+C00274,Aarav,Nair,37,Mumbai,Maharashtra,Self-employed,Above 20L,2018-08-29,B010,ATM,2026-10-11 14:18:55,19,0,2026-10-31
+C00275,Meera,Kumar,57,Pune,Maharashtra,Student,3L-6L,2022-08-05,B014,ATM,2026-09-15 14:06:30,45,0,2026-10-31
+C00276,Rahul,Das,47,Kolkata,West Bengal,Self-employed,Above 20L,2026-01-19,B012,Internet Banking,2026-06-29 08:26:10,123,1,2026-10-31
+C00277,Aarav,Patel,71,Delhi,Delhi,Salaried,6L-10L,2019-04-18,B023,Mobile App,2026-07-30 19:29:00,92,1,2026-10-31
+C00278,Arjun,Rao,25,Kochi,Kerala,Salaried,3L-6L,2024-06-29,B024,Branch,2026-09-24 22:08:42,36,0,2026-10-31
+C00279,Ananya,Patel,42,Chennai,Tamil Nadu,Business owner,6L-10L,2019-04-30,B013,Mobile App,2026-10-25 07:32:23,5,0,2026-10-31
+C00280,Priya,Kumar,26,Delhi,Delhi,Business owner,6L-10L,2020-03-22,B006,ATM,2026-08-04 17:10:09,87,0,2026-10-31
+C00281,Vikram,Iyer,56,Mumbai,Maharashtra,Student,3L-6L,2024-05-06,B007,Mobile App,2026-10-25 15:57:20,5,0,2026-10-31
+C00282,Aarav,Rao,40,Delhi,Delhi,Salaried,6L-10L,2022-09-30,B014,Branch,2026-07-26 14:28:21,96,1,2026-10-31
+C00283,Meera,Patel,35,Chennai,Tamil Nadu,Self-employed,10L-20L,2018-10-07,B015,Internet Banking,2026-10-30 05:59:03,0,0,2026-10-31
+C00284,Priya,Iyer,29,Delhi,Delhi,Student,Below 3L,2019-05-26,B010,Mobile App,2026-10-17 23:57:31,13,0,2026-10-31
+C00285,Vikram,Rao,50,Delhi,Delhi,Retired,Below 3L,2021-03-13,B020,Internet Banking,2026-07-27 15:46:04,95,1,2026-10-31
+C00286,Priya,Iyer,23,Chennai,Tamil Nadu,Business owner,3L-6L,2022-07-12,B001,Mobile App,2026-07-03 13:53:23,119,1,2026-10-31
+C00287,Vikram,Nair,36,Bengaluru,Karnataka,Business owner,6L-10L,2023-05-06,B012,Mobile App,2026-01-20 19:02:08,283,1,2026-10-31
+C00288,Priya,Rao,37,Chennai,Tamil Nadu,Student,3L-6L,2023-03-31,B013,ATM,2026-10-27 21:46:00,3,0,2026-10-31
+C00289,Divya,Iyer,35,Kochi,Kerala,Retired,10L-20L,2024-07-13,B019,Internet Banking,2026-01-13 02:54:47,290,1,2026-10-31
+C00290,Sneha,Kumar,71,Mumbai,Maharashtra,Business owner,Below 3L,2020-10-05,B014,ATM,2026-10-30 09:36:54,0,0,2026-10-31
+C00291,Aarav,Nair,36,Kochi,Kerala,Self-employed,3L-6L,2022-11-01,B025,ATM,2026-03-25 11:06:33,219,1,2026-10-31
+C00292,Meera,Patel,74,Chennai,Tamil Nadu,Salaried,10L-20L,2026-03-07,B009,Internet Banking,2026-10-20 01:27:03,10,0,2026-10-31
+C00293,Arjun,Patel,49,Kolkata,West Bengal,Self-employed,Below 3L,2024-02-21,B022,Mobile App,2026-10-29 23:55:02,1,0,2026-10-31
+C00294,Karthik,Kumar,75,Kolkata,West Bengal,Retired,10L-20L,2021-12-07,B011,ATM,2026-06-12 16:38:19,140,1,2026-10-31
+C00295,Karthik,Reddy,49,Coimbatore,Tamil Nadu,Business owner,6L-10L,2026-04-06,B010,Internet Banking,2026-10-28 19:52:38,2,0,2026-10-31
+C00296,Aarav,Reddy,67,Kolkata,West Bengal,Business owner,6L-10L,2025-01-05,B022,Internet Banking,2026-10-26 07:04:02,4,0,2026-10-31
+C00297,Aarav,Das,65,Kolkata,West Bengal,Self-employed,6L-10L,2022-04-13,B010,Internet Banking,2026-04-07 15:48:51,206,1,2026-10-31
+C00298,Aarav,Nair,66,Coimbatore,Tamil Nadu,Student,6L-10L,2024-06-12,B009,Branch,2026-10-28 14:52:58,2,0,2026-10-31
+C00299,Aarav,Nair,25,Kolkata,West Bengal,Self-employed,Above 20L,2025-05-05,B022,ATM,2026-10-25 11:38:22,5,0,2026-10-31
+C00300,Rahul,Rao,55,Delhi,Delhi,Retired,Above 20L,2021-07-27,B009,ATM,2026-02-21 04:07:36,251,1,2026-10-31
+C00301,Ananya,Das,22,Kochi,Kerala,Self-employed,6L-10L,2023-04-21,B019,Internet Banking,2026-07-11 00:29:25,111,1,2026-10-31
+C00302,Aarav,Nair,31,Hyderabad,Telangana,Self-employed,Below 3L,2022-03-05,B014,ATM,2026-10-24 07:22:07,6,0,2026-10-31
+C00303,Rahul,Gupta,51,Hyderabad,Telangana,Salaried,6L-10L,2024-07-07,B025,Internet Banking,2026-07-27 09:07:21,95,1,2026-10-31
+C00304,Divya,Kumar,19,Hyderabad,Telangana,Self-employed,Below 3L,2025-01-28,B011,Internet Banking,2026-10-21 17:55:50,9,0,2026-10-31
+C00305,Sneha,Sharma,61,Kolkata,West Bengal,Retired,10L-20L,2023-09-15,B017,Branch,2026-10-27 08:54:56,3,0,2026-10-31
+C00306,Arjun,Rao,57,Delhi,Delhi,Student,10L-20L,2020-02-26,B014,Branch,2026-06-02 22:15:41,150,1,2026-10-31
+C00307,Meera,Patel,55,Kochi,Kerala,Student,Above 20L,2022-09-01,B023,Internet Banking,2026-10-24 12:38:46,6,0,2026-10-31
+C00308,Meera,Reddy,32,Delhi,Delhi,Business owner,10L-20L,2022-07-19,B006,Internet Banking,2026-06-11 08:58:56,141,1,2026-10-31
+C00309,Sneha,Menon,61,Delhi,Delhi,Salaried,Above 20L,2026-04-10,B010,Mobile App,2026-10-27 07:26:57,3,0,2026-10-31
+C00310,Aarav,Rao,70,Mumbai,Maharashtra,Salaried,10L-20L,2025-09-19,B009,ATM,2026-07-28 23:34:59,94,1,2026-10-31
+C00311,Priya,Nair,46,Kolkata,West Bengal,Business owner,Above 20L,2026-06-04,B007,Branch,2026-10-30 07:29:04,0,0,2026-10-31
+C00312,Ananya,Menon,58,Chennai,Tamil Nadu,Student,3L-6L,2019-02-16,B015,ATM,2026-10-30 18:52:26,0,0,2026-10-31
+C00313,Karthik,Gupta,38,Mumbai,Maharashtra,Self-employed,Below 3L,2023-04-25,B022,ATM,2026-10-27 11:53:29,3,0,2026-10-31
+C00314,Meera,Das,45,Mumbai,Maharashtra,Student,6L-10L,2019-06-09,B006,ATM,2026-10-30 17:06:35,0,0,2026-10-31
+C00315,Ananya,Iyer,59,Kolkata,West Bengal,Student,3L-6L,2020-11-25,B014,Internet Banking,2026-10-23 19:08:11,7,0,2026-10-31
+C00316,Ananya,Das,67,Bengaluru,Karnataka,Student,Above 20L,2022-08-14,B017,Branch,2026-10-21 09:49:01,9,0,2026-10-31
+C00317,Aarav,Reddy,22,Delhi,Delhi,Salaried,Below 3L,2025-06-18,B022,Mobile App,2026-10-23 14:21:20,7,0,2026-10-31
+C00318,Aarav,Menon,42,Bengaluru,Karnataka,Retired,3L-6L,2019-11-28,B017,Internet Banking,2026-10-28 12:23:52,2,0,2026-10-31
+C00319,Arjun,Reddy,62,Coimbatore,Tamil Nadu,Business owner,Below 3L,2021-07-27,B024,Branch,2026-09-03 16:56:23,57,0,2026-10-31
+C00320,Ananya,Rao,50,Kochi,Kerala,Business owner,Below 3L,2022-12-19,B005,ATM,2026-04-12 19:56:00,201,1,2026-10-31
+C00321,Vikram,Rao,58,Mumbai,Maharashtra,Student,10L-20L,2021-09-28,B002,Mobile App,2026-10-30 00:50:42,0,0,2026-10-31
+C00322,Vikram,Kumar,26,Delhi,Delhi,Self-employed,Above 20L,2021-09-22,B014,Internet Banking,2026-10-29 15:23:19,1,0,2026-10-31
+C00323,Aarav,Iyer,28,Hyderabad,Telangana,Business owner,Above 20L,2024-01-09,B014,Mobile App,2026-04-09 12:07:05,204,1,2026-10-31
+C00324,Priya,Menon,72,Kochi,Kerala,Salaried,Below 3L,2024-08-01,B010,Internet Banking,2026-10-29 08:36:58,1,0,2026-10-31
+C00325,Sneha,Iyer,36,Delhi,Delhi,Retired,Above 20L,2023-10-06,B015,Internet Banking,2026-05-30 02:42:48,153,1,2026-10-31
+C00326,Vikram,Rao,29,Hyderabad,Telangana,Student,10L-20L,2023-05-30,B003,ATM,2026-04-18 22:22:05,195,1,2026-10-31
+C00327,Ananya,Kumar,62,Kolkata,West Bengal,Business owner,3L-6L,2024-01-13,B012,Internet Banking,2026-10-22 10:29:05,8,0,2026-10-31
+C00328,Vikram,Kumar,43,Mumbai,Maharashtra,Business owner,Above 20L,2019-09-16,B009,Mobile App,2026-08-24 18:53:19,67,0,2026-10-31
+C00329,Sneha,Das,47,Chennai,Tamil Nadu,Retired,10L-20L,2023-01-12,B014,Mobile App,2026-10-20 10:34:06,10,0,2026-10-31
+C00330,Rahul,Gupta,50,Delhi,Delhi,Self-employed,10L-20L,2020-02-08,B012,Mobile App,2026-08-01 20:19:53,90,1,2026-10-31
+C00331,Aarav,Menon,60,Delhi,Delhi,Retired,Below 3L,2021-03-16,B022,Internet Banking,2026-10-28 12:44:47,2,0,2026-10-31
+C00332,Meera,Patel,19,Bengaluru,Karnataka,Business owner,Below 3L,2021-06-11,B016,Internet Banking,2026-10-25 13:07:35,5,0,2026-10-31
+C00333,Sneha,Sharma,72,Pune,Maharashtra,Student,Above 20L,2020-05-30,B022,ATM,2026-09-13 23:01:20,47,0,2026-10-31
+C00334,Ananya,Reddy,70,Pune,Maharashtra,Retired,6L-10L,2021-05-12,B002,Mobile App,2026-03-25 18:28:53,219,1,2026-10-31
+C00335,Vikram,Das,50,Bengaluru,Karnataka,Business owner,10L-20L,2023-09-07,B010,Internet Banking,2026-10-26 15:24:35,4,0,2026-10-31
+C00336,Priya,Menon,63,Hyderabad,Telangana,Business owner,Below 3L,2025-04-26,B007,Branch,2026-10-22 04:48:56,8,0,2026-10-31
+C00337,Priya,Rao,40,Bengaluru,Karnataka,Self-employed,Above 20L,2022-06-29,B004,ATM,2026-10-25 00:36:37,5,0,2026-10-31
+C00338,Aarav,Das,62,Pune,Maharashtra,Retired,10L-20L,2018-09-28,B005,Internet Banking,2026-10-25 02:57:06,5,0,2026-10-31
+C00339,Aarav,Reddy,36,Pune,Maharashtra,Salaried,3L-6L,2022-08-29,B009,Internet Banking,2026-10-28 03:46:36,2,0,2026-10-31
+C00340,Vikram,Reddy,26,Kochi,Kerala,Retired,Below 3L,2025-11-11,B015,Internet Banking,2026-10-16 12:43:34,14,0,2026-10-31
+C00341,Rahul,Kumar,63,Pune,Maharashtra,Self-employed,10L-20L,2019-06-22,B002,ATM,2026-10-20 00:54:14,10,0,2026-10-31
+C00342,Karthik,Iyer,46,Kochi,Kerala,Salaried,3L-6L,2021-08-03,B009,ATM,2026-10-25 07:13:33,5,0,2026-10-31
+C00343,Arjun,Patel,63,Pune,Maharashtra,Business owner,Below 3L,2023-11-27,B005,Internet Banking,2026-04-19 18:46:12,194,1,2026-10-31
+C00344,Rahul,Kumar,50,Bengaluru,Karnataka,Student,Below 3L,2020-08-14,B015,Internet Banking,2026-10-28 04:46:33,2,0,2026-10-31
+C00345,Divya,Rao,40,Kolkata,West Bengal,Self-employed,3L-6L,2020-11-09,B010,Branch,2026-10-14 09:29:37,16,0,2026-10-31
+C00346,Meera,Menon,22,Kochi,Kerala,Salaried,Above 20L,2020-07-28,B006,Mobile App,2026-07-24 15:13:49,98,1,2026-10-31
+C00347,Arjun,Kumar,32,Coimbatore,Tamil Nadu,Salaried,3L-6L,2026-03-16,B003,ATM,2026-10-09 07:48:18,21,0,2026-10-31
+C00348,Arjun,Kumar,23,Kochi,Kerala,Retired,10L-20L,2018-10-28,B014,ATM,2026-10-27 11:32:13,3,0,2026-10-31
+C00349,Priya,Iyer,52,Chennai,Tamil Nadu,Student,3L-6L,2018-10-05,B024,Internet Banking,2026-08-04 22:34:55,87,0,2026-10-31
+C00350,Vikram,Das,45,Kochi,Kerala,Retired,Below 3L,2025-05-26,B017,Internet Banking,2026-10-29 17:20:31,1,0,2026-10-31
+C00351,Priya,Das,27,Delhi,Delhi,Student,3L-6L,2024-08-15,B006,Internet Banking,2026-10-28 05:40:41,2,0,2026-10-31
+C00352,Ananya,Kumar,29,Mumbai,Maharashtra,Student,6L-10L,2021-02-08,B006,Mobile App,2026-10-24 22:14:12,6,0,2026-10-31
+C00353,Divya,Das,70,Kochi,Kerala,Retired,6L-10L,2021-02-14,B009,Internet Banking,2026-07-28 19:56:27,94,1,2026-10-31
+C00354,Priya,Nair,67,Pune,Maharashtra,Student,10L-20L,2022-06-21,B021,Branch,2026-08-28 07:07:05,63,0,2026-10-31
+C00355,Rahul,Das,44,Delhi,Delhi,Salaried,6L-10L,2025-04-22,B004,Mobile App,2026-10-29 10:09:11,1,0,2026-10-31
+C00356,Sneha,Menon,46,Hyderabad,Telangana,Student,Above 20L,2022-01-09,B011,Internet Banking,2026-07-10 08:11:07,112,1,2026-10-31
+C00357,Karthik,Sharma,67,Hyderabad,Telangana,Retired,3L-6L,2026-04-17,B006,Branch,2026-10-24 02:14:59,6,0,2026-10-31
+C00358,Priya,Sharma,42,Kochi,Kerala,Retired,6L-10L,2020-02-08,B017,Branch,2026-07-03 00:15:10,119,1,2026-10-31
+C00359,Sneha,Iyer,65,Coimbatore,Tamil Nadu,Student,Below 3L,2024-11-20,B011,Internet Banking,2026-08-26 06:30:16,65,0,2026-10-31
+C00360,Rahul,Nair,44,Kochi,Kerala,Retired,Above 20L,2026-01-25,B008,Branch,2026-02-04 01:04:58,268,1,2026-10-31
+C00361,Vikram,Iyer,71,Bengaluru,Karnataka,Salaried,Above 20L,2021-10-20,B020,Branch,2026-10-30 20:13:49,0,0,2026-10-31
+C00362,Priya,Patel,70,Bengaluru,Karnataka,Student,10L-20L,2025-01-20,B021,Mobile App,2026-10-10 05:08:05,20,0,2026-10-31
+C00363,Aarav,Iyer,19,Kolkata,West Bengal,Student,10L-20L,2025-01-06,B011,ATM,2026-10-23 22:14:29,7,0,2026-10-31
+C00364,Arjun,Gupta,58,Mumbai,Maharashtra,Business owner,3L-6L,2021-09-26,B021,Mobile App,2026-10-22 18:01:06,8,0,2026-10-31
+C00365,Vikram,Patel,56,Hyderabad,Telangana,Self-employed,6L-10L,2025-02-03,B020,Mobile App,2026-08-25 00:20:19,66,0,2026-10-31
+C00366,Priya,Patel,44,Chennai,Tamil Nadu,Salaried,10L-20L,2021-12-04,B002,Internet Banking,2026-04-15 18:11:13,198,1,2026-10-31
+C00367,Arjun,Nair,50,Coimbatore,Tamil Nadu,Business owner,Below 3L,2024-08-27,B013,Branch,2026-07-02 16:04:02,120,1,2026-10-31
+C00368,Karthik,Iyer,26,Hyderabad,Telangana,Student,6L-10L,2022-02-09,B025,Branch,2026-05-17 21:58:17,166,1,2026-10-31
+C00369,Priya,Das,41,Mumbai,Maharashtra,Retired,10L-20L,2020-07-25,B017,ATM,2026-10-26 11:50:17,4,0,2026-10-31
+C00370,Karthik,Menon,25,Mumbai,Maharashtra,Self-employed,10L-20L,2022-04-17,B004,Internet Banking,2026-10-22 06:04:47,8,0,2026-10-31
+C00371,Karthik,Iyer,72,Kochi,Kerala,Salaried,Above 20L,2021-05-08,B021,Mobile App,2026-03-19 14:15:34,225,1,2026-10-31
+C00372,Meera,Patel,33,Bengaluru,Karnataka,Retired,Above 20L,2022-08-04,B025,Branch,2026-10-28 04:43:19,2,0,2026-10-31
+C00373,Arjun,Nair,23,Mumbai,Maharashtra,Business owner,10L-20L,2025-05-03,B018,Branch,2026-10-18 17:35:19,12,0,2026-10-31
+C00374,Ananya,Rao,65,Kolkata,West Bengal,Self-employed,6L-10L,2023-09-17,B016,Internet Banking,2026-10-26 19:42:21,4,0,2026-10-31
+C00375,Rahul,Rao,71,Mumbai,Maharashtra,Salaried,Below 3L,2023-03-16,B023,Internet Banking,2026-10-28 23:36:47,2,0,2026-10-31
+C00376,Rahul,Reddy,44,Coimbatore,Tamil Nadu,Salaried,Below 3L,2025-06-01,B018,Mobile App,2026-10-28 16:37:34,2,0,2026-10-31
+C00377,Sneha,Sharma,20,Kolkata,West Bengal,Student,10L-20L,2018-08-30,B004,Mobile App,2026-10-24 12:27:12,6,0,2026-10-31
+C00378,Arjun,Gupta,66,Pune,Maharashtra,Retired,3L-6L,2023-03-31,B002,ATM,2026-07-01 23:47:01,121,1,2026-10-31
+C00379,Sneha,Rao,29,Delhi,Delhi,Salaried,Below 3L,2025-04-14,B001,Branch,2026-10-27 09:21:38,3,0,2026-10-31
+C00380,Priya,Gupta,45,Kolkata,West Bengal,Salaried,Above 20L,2018-11-14,B007,Internet Banking,2026-08-16 09:44:12,75,0,2026-10-31
+C00381,Sneha,Das,66,Bengaluru,Karnataka,Student,10L-20L,2019-01-03,B006,Mobile App,2026-10-25 16:47:55,5,0,2026-10-31
+C00382,Karthik,Reddy,48,Kochi,Kerala,Business owner,3L-6L,2020-02-17,B015,Mobile App,2026-10-23 07:19:30,7,0,2026-10-31
+C00383,Rahul,Kumar,52,Kolkata,West Bengal,Student,Below 3L,2024-11-20,B020,Branch,2026-10-22 17:43:20,8,0,2026-10-31
+C00384,Rahul,Nair,21,Chennai,Tamil Nadu,Salaried,Above 20L,2023-07-04,B010,Internet Banking,2026-07-15 12:20:23,107,1,2026-10-31
+C00385,Rahul,Iyer,30,Kochi,Kerala,Retired,6L-10L,2020-07-02,B004,Mobile App,2026-05-25 02:42:28,158,1,2026-10-31
+C00386,Vikram,Gupta,38,Kochi,Kerala,Student,3L-6L,2023-03-19,B025,Branch,2026-10-27 17:51:17,3,0,2026-10-31
+C00387,Vikram,Reddy,59,Chennai,Tamil Nadu,Salaried,10L-20L,2023-06-18,B014,Internet Banking,2026-08-28 18:39:12,63,0,2026-10-31
+C00388,Priya,Das,54,Kochi,Kerala,Salaried,Below 3L,2021-09-15,B007,Branch,2026-10-18 06:20:39,12,0,2026-10-31
+C00389,Aarav,Kumar,25,Bengaluru,Karnataka,Salaried,Above 20L,2026-02-04,B021,Mobile App,2026-10-19 06:27:47,11,0,2026-10-31
+C00390,Divya,Rao,53,Hyderabad,Telangana,Retired,Below 3L,2023-05-18,B020,ATM,2026-10-26 10:38:42,4,0,2026-10-31
+C00391,Sneha,Nair,67,Bengaluru,Karnataka,Retired,Above 20L,2023-05-17,B018,Mobile App,2026-10-25 13:08:50,5,0,2026-10-31
+C00392,Divya,Das,65,Hyderabad,Telangana,Self-employed,10L-20L,2022-12-03,B013,Branch,2026-10-24 13:12:37,6,0,2026-10-31
+C00393,Karthik,Menon,69,Coimbatore,Tamil Nadu,Retired,Above 20L,2019-09-06,B006,Branch,2026-10-28 21:46:55,2,0,2026-10-31
+C00394,Divya,Sharma,30,Delhi,Delhi,Retired,10L-20L,2023-03-01,B004,Internet Banking,2026-06-26 18:39:28,126,1,2026-10-31
+C00395,Meera,Reddy,34,Hyderabad,Telangana,Salaried,Below 3L,2019-05-08,B021,Internet Banking,2026-06-15 23:39:19,137,1,2026-10-31
+C00396,Divya,Patel,75,Mumbai,Maharashtra,Salaried,Below 3L,2019-09-09,B021,Internet Banking,2026-10-25 22:41:18,5,0,2026-10-31
+C00397,Rahul,Reddy,46,Bengaluru,Karnataka,Salaried,Above 20L,2025-01-12,B024,Branch,2026-03-22 12:34:10,222,1,2026-10-31
+C00398,Arjun,Nair,64,Kolkata,West Bengal,Self-employed,10L-20L,2020-03-17,B013,Internet Banking,2026-10-21 03:39:31,9,0,2026-10-31
+C00399,Divya,Sharma,31,Delhi,Delhi,Retired,Below 3L,2025-03-15,B015,Internet Banking,2026-10-30 03:57:56,0,0,2026-10-31
+C00400,Ananya,Kumar,34,Mumbai,Maharashtra,Self-employed,Below 3L,2022-08-18,B006,Mobile App,2026-10-30 18:39:56,0,0,2026-10-31
+C00401,Divya,Patel,64,Chennai,Tamil Nadu,Retired,6L-10L,2024-07-04,B001,Internet Banking,2026-10-28 05:19:13,2,0,2026-10-31
+C00402,Meera,Gupta,43,Kochi,Kerala,Self-employed,6L-10L,2022-10-02,B007,ATM,2026-10-14 13:37:00,16,0,2026-10-31
+C00403,Meera,Iyer,56,Mumbai,Maharashtra,Business owner,10L-20L,2020-01-07,B019,Internet Banking,2026-07-02 18:12:36,120,1,2026-10-31
+C00404,Karthik,Iyer,66,Bengaluru,Karnataka,Salaried,Below 3L,2020-01-05,B007,Internet Banking,2026-10-21 23:02:43,9,0,2026-10-31
+C00405,Sneha,Das,31,Kochi,Kerala,Student,3L-6L,2024-01-19,B023,Branch,2026-10-27 08:49:42,3,0,2026-10-31
+C00406,Arjun,Rao,44,Chennai,Tamil Nadu,Salaried,10L-20L,2019-04-15,B016,Mobile App,2026-10-29 08:55:05,1,0,2026-10-31
+C00407,Ananya,Reddy,25,Hyderabad,Telangana,Student,3L-6L,2023-08-11,B022,ATM,2026-06-27 06:36:28,125,1,2026-10-31
+C00408,Divya,Gupta,67,Bengaluru,Karnataka,Business owner,10L-20L,2020-12-08,B021,ATM,2026-10-24 15:20:56,6,0,2026-10-31
+C00409,Aarav,Nair,48,Kochi,Kerala,Student,10L-20L,2021-01-12,B007,ATM,2026-10-13 19:02:48,17,0,2026-10-31
+C00410,Rahul,Iyer,52,Delhi,Delhi,Business owner,6L-10L,2026-08-01,B009,Internet Banking,2026-10-16 21:34:12,14,0,2026-10-31
+C00411,Aarav,Gupta,71,Mumbai,Maharashtra,Salaried,Above 20L,2024-12-06,B024,Branch,2026-10-28 23:01:33,2,0,2026-10-31
+C00412,Arjun,Menon,41,Chennai,Tamil Nadu,Salaried,3L-6L,2019-12-26,B014,ATM,2026-06-25 06:47:19,127,1,2026-10-31
+C00413,Arjun,Kumar,20,Coimbatore,Tamil Nadu,Student,3L-6L,2023-04-04,B024,Mobile App,2026-07-08 12:23:11,114,1,2026-10-31
+C00414,Vikram,Menon,69,Kolkata,West Bengal,Salaried,Above 20L,2025-10-28,B015,ATM,2026-04-15 13:48:07,198,1,2026-10-31
+C00415,Vikram,Iyer,24,Bengaluru,Karnataka,Business owner,Above 20L,2026-06-12,B023,ATM,2026-06-28 20:42:06,124,1,2026-10-31
+C00416,Priya,Kumar,46,Kochi,Kerala,Retired,Above 20L,2023-05-18,B007,ATM,2026-04-27 12:47:23,186,1,2026-10-31
+C00417,Arjun,Kumar,21,Mumbai,Maharashtra,Salaried,3L-6L,2023-05-15,B004,Internet Banking,2026-10-27 14:32:54,3,0,2026-10-31
+C00418,Vikram,Das,71,Delhi,Delhi,Retired,10L-20L,2022-07-02,B001,Branch,2026-09-18 13:42:22,42,0,2026-10-31
+C00419,Rahul,Das,55,Kochi,Kerala,Retired,3L-6L,2026-02-10,B003,Branch,2026-03-21 18:02:33,223,1,2026-10-31
+C00420,Aarav,Reddy,49,Pune,Maharashtra,Self-employed,Above 20L,2023-04-04,B013,Mobile App,2026-07-18 17:06:47,104,1,2026-10-31
+C00421,Divya,Nair,50,Hyderabad,Telangana,Retired,3L-6L,2023-11-26,B019,Internet Banking,2026-10-28 03:21:11,2,0,2026-10-31
+C00422,Priya,Reddy,65,Kochi,Kerala,Business owner,10L-20L,2024-06-21,B017,ATM,2026-06-05 01:46:48,147,1,2026-10-31
+C00423,Sneha,Rao,52,Bengaluru,Karnataka,Retired,Below 3L,2021-05-18,B012,ATM,2026-09-21 13:18:49,39,0,2026-10-31
+C00424,Vikram,Gupta,75,Delhi,Delhi,Business owner,6L-10L,2026-03-23,B014,Internet Banking,2026-10-30 03:25:26,0,0,2026-10-31
+C00425,Rahul,Menon,35,Chennai,Tamil Nadu,Self-employed,Below 3L,2022-09-30,B002,Branch,2026-10-23 15:02:10,7,0,2026-10-31
+C00426,Rahul,Iyer,45,Bengaluru,Karnataka,Business owner,Above 20L,2024-07-30,B015,Internet Banking,2026-10-27 13:47:42,3,0,2026-10-31
+C00427,Meera,Patel,74,Hyderabad,Telangana,Self-employed,10L-20L,2023-01-28,B001,ATM,2026-10-11 08:22:55,19,0,2026-10-31
+C00428,Karthik,Patel,47,Delhi,Delhi,Salaried,3L-6L,2025-07-08,B010,ATM,2026-10-23 11:18:25,7,0,2026-10-31
+C00429,Ananya,Rao,23,Delhi,Delhi,Retired,3L-6L,2023-12-19,B009,Mobile App,2026-10-17 23:33:45,13,0,2026-10-31
+C00430,Divya,Gupta,27,Kochi,Kerala,Salaried,3L-6L,2023-09-16,B015,Internet Banking,2026-10-25 05:15:26,5,0,2026-10-31
+C00431,Priya,Das,73,Hyderabad,Telangana,Business owner,Above 20L,2018-12-29,B006,Internet Banking,2026-10-24 14:29:35,6,0,2026-10-31
+C00432,Divya,Patel,43,Chennai,Tamil Nadu,Retired,3L-6L,2019-07-12,B012,Branch,2026-04-17 00:26:17,196,1,2026-10-31
+C00433,Vikram,Nair,74,Chennai,Tamil Nadu,Self-employed,Above 20L,2019-01-05,B003,ATM,2026-09-25 16:04:55,35,0,2026-10-31
+C00434,Aarav,Kumar,55,Mumbai,Maharashtra,Salaried,Below 3L,2022-10-21,B025,Branch,2026-05-08 09:34:50,175,1,2026-10-31
+C00435,Rahul,Menon,39,Bengaluru,Karnataka,Business owner,Above 20L,2019-08-03,B018,ATM,2026-08-24 21:33:37,67,0,2026-10-31
+C00436,Ananya,Menon,29,Delhi,Delhi,Business owner,6L-10L,2022-04-07,B009,Branch,2026-10-22 21:01:54,8,0,2026-10-31
+C00437,Vikram,Rao,54,Coimbatore,Tamil Nadu,Business owner,3L-6L,2024-09-09,B007,Branch,2026-03-10 12:21:57,234,1,2026-10-31
+C00438,Aarav,Sharma,24,Delhi,Delhi,Salaried,Above 20L,2019-08-05,B003,ATM,2026-10-27 02:39:54,3,0,2026-10-31
+C00439,Aarav,Iyer,37,Mumbai,Maharashtra,Salaried,3L-6L,2024-12-12,B012,Mobile App,2026-08-06 03:09:56,85,0,2026-10-31
+C00440,Meera,Patel,60,Coimbatore,Tamil Nadu,Student,10L-20L,2026-02-19,B015,ATM,2026-10-25 13:58:26,5,0,2026-10-31
+C00441,Aarav,Das,57,Kolkata,West Bengal,Student,10L-20L,2020-04-04,B023,Mobile App,2026-08-24 19:18:38,67,0,2026-10-31
+C00442,Arjun,Nair,30,Hyderabad,Telangana,Student,6L-10L,2022-05-01,B008,ATM,2026-07-14 01:37:55,108,1,2026-10-31
+C00443,Rahul,Sharma,33,Chennai,Tamil Nadu,Retired,Above 20L,2024-09-06,B010,Mobile App,2026-09-02 03:30:26,58,0,2026-10-31
+C00444,Arjun,Kumar,19,Kolkata,West Bengal,Retired,6L-10L,2019-01-08,B009,Mobile App,2026-10-28 03:36:39,2,0,2026-10-31
+C00445,Arjun,Sharma,71,Chennai,Tamil Nadu,Retired,10L-20L,2019-08-22,B019,ATM,2026-10-29 09:59:27,1,0,2026-10-31
+C00446,Ananya,Kumar,69,Chennai,Tamil Nadu,Salaried,Below 3L,2020-07-08,B003,Internet Banking,2026-10-24 15:56:17,6,0,2026-10-31
+C00447,Vikram,Das,65,Pune,Maharashtra,Retired,Above 20L,2026-05-08,B013,ATM,2026-10-19 12:41:55,11,0,2026-10-31
+C00448,Priya,Menon,32,Mumbai,Maharashtra,Self-employed,Above 20L,2019-03-30,B016,Mobile App,2026-07-28 22:25:01,94,1,2026-10-31
+C00449,Divya,Das,35,Chennai,Tamil Nadu,Retired,3L-6L,2019-07-27,B016,Mobile App,2026-10-24 06:02:10,6,0,2026-10-31
+C00450,Karthik,Menon,38,Coimbatore,Tamil Nadu,Retired,Below 3L,2021-12-16,B017,Branch,2026-01-21 00:50:40,282,1,2026-10-31
+C00451,Rahul,Patel,36,Bengaluru,Karnataka,Retired,Above 20L,2026-05-11,B013,Mobile App,2026-10-29 18:07:12,1,0,2026-10-31
+C00452,Ananya,Patel,43,Chennai,Tamil Nadu,Student,Above 20L,2026-02-01,B002,Internet Banking,2026-07-04 16:36:45,118,1,2026-10-31
+C00453,Divya,Menon,24,Mumbai,Maharashtra,Business owner,Above 20L,2023-06-27,B018,Internet Banking,2026-10-27 08:38:11,3,0,2026-10-31
+C00454,Rahul,Menon,63,Pune,Maharashtra,Retired,3L-6L,2022-03-22,B019,Branch,2026-05-06 18:12:26,177,1,2026-10-31
+C00455,Sneha,Nair,45,Chennai,Tamil Nadu,Self-employed,Below 3L,2022-08-12,B013,ATM,2026-07-17 00:27:55,105,1,2026-10-31
+C00456,Meera,Das,53,Mumbai,Maharashtra,Student,10L-20L,2020-11-25,B012,Branch,2026-10-08 04:35:13,22,0,2026-10-31
+C00457,Ananya,Sharma,26,Chennai,Tamil Nadu,Business owner,6L-10L,2019-11-11,B004,Internet Banking,2026-10-21 01:50:53,9,0,2026-10-31
+C00458,Vikram,Rao,55,Delhi,Delhi,Self-employed,3L-6L,2022-10-22,B012,Branch,2026-10-23 12:25:44,7,0,2026-10-31
+C00459,Rahul,Iyer,34,Hyderabad,Telangana,Retired,10L-20L,2025-05-30,B012,Mobile App,2026-06-14 08:26:53,138,1,2026-10-31
+C00460,Karthik,Rao,68,Pune,Maharashtra,Retired,Above 20L,2020-10-15,B005,Branch,2026-10-27 10:47:58,3,0,2026-10-31
+C00461,Aarav,Reddy,75,Kolkata,West Bengal,Self-employed,3L-6L,2023-11-21,B001,Mobile App,2026-10-26 00:39:37,4,0,2026-10-31
+C00462,Sneha,Menon,23,Kochi,Kerala,Retired,6L-10L,2024-09-24,B001,ATM,2026-07-02 16:24:21,120,1,2026-10-31
+C00463,Divya,Reddy,54,Hyderabad,Telangana,Self-employed,Above 20L,2024-12-18,B009,ATM,2026-10-18 15:19:54,12,0,2026-10-31
+C00464,Priya,Iyer,33,Kolkata,West Bengal,Business owner,3L-6L,2018-11-17,B023,Internet Banking,2026-03-27 07:54:58,217,1,2026-10-31
+C00465,Aarav,Patel,52,Coimbatore,Tamil Nadu,Student,3L-6L,2024-11-15,B022,ATM,2026-10-30 07:09:24,0,0,2026-10-31
+C00466,Divya,Gupta,57,Chennai,Tamil Nadu,Self-employed,3L-6L,2022-12-14,B013,Internet Banking,2026-10-28 06:05:34,2,0,2026-10-31
+C00467,Aarav,Das,23,Pune,Maharashtra,Student,6L-10L,2021-08-19,B010,Mobile App,2026-10-27 03:21:34,3,0,2026-10-31
+C00468,Meera,Rao,25,Delhi,Delhi,Business owner,Below 3L,2024-05-06,B004,Internet Banking,2026-06-28 14:28:10,124,1,2026-10-31
+C00469,Divya,Reddy,58,Chennai,Tamil Nadu,Retired,Above 20L,2022-12-10,B014,Mobile App,2026-10-25 05:22:26,5,0,2026-10-31
+C00470,Priya,Reddy,51,Pune,Maharashtra,Salaried,Above 20L,2021-03-05,B014,Internet Banking,2026-10-30 09:39:10,0,0,2026-10-31
+C00471,Vikram,Menon,28,Delhi,Delhi,Retired,6L-10L,2020-07-09,B009,Branch,2026-10-29 03:43:57,1,0,2026-10-31
+C00472,Arjun,Kumar,20,Mumbai,Maharashtra,Self-employed,3L-6L,2021-09-19,B013,Internet Banking,2026-05-09 20:44:42,174,1,2026-10-31
+C00473,Sneha,Iyer,40,Kochi,Kerala,Business owner,Below 3L,2026-02-17,B021,ATM,2026-10-30 12:43:15,0,0,2026-10-31
+C00474,Vikram,Nair,72,Kolkata,West Bengal,Business owner,Below 3L,2019-11-13,B024,Mobile App,2026-07-26 18:34:48,96,1,2026-10-31
+C00475,Divya,Gupta,63,Coimbatore,Tamil Nadu,Business owner,Above 20L,2021-09-14,B002,ATM,2026-10-24 06:11:13,6,0,2026-10-31
+C00476,Sneha,Nair,42,Pune,Maharashtra,Retired,Above 20L,2020-11-15,B012,ATM,2026-10-07 15:48:05,23,0,2026-10-31
+C00477,Meera,Iyer,25,Delhi,Delhi,Salaried,Below 3L,2021-01-22,B001,Branch,2026-10-30 19:25:57,0,0,2026-10-31
+C00478,Karthik,Iyer,38,Mumbai,Maharashtra,Business owner,6L-10L,2026-04-03,B004,Mobile App,2026-06-23 19:02:27,129,1,2026-10-31
+C00479,Rahul,Rao,51,Hyderabad,Telangana,Business owner,3L-6L,2025-12-31,B020,Branch,2026-08-06 02:07:04,85,0,2026-10-31
+C00480,Karthik,Reddy,19,Bengaluru,Karnataka,Business owner,6L-10L,2026-05-26,B012,Mobile App,2026-10-30 18:38:07,0,0,2026-10-31
+C00481,Ananya,Patel,38,Delhi,Delhi,Retired,6L-10L,2023-03-13,B012,Branch,2026-10-17 15:33:12,13,0,2026-10-31
+C00482,Rahul,Rao,67,Bengaluru,Karnataka,Retired,Below 3L,2020-08-24,B025,ATM,2026-07-11 10:27:37,111,1,2026-10-31
+C00483,Rahul,Reddy,62,Chennai,Tamil Nadu,Business owner,10L-20L,2021-03-19,B013,Mobile App,2026-10-20 05:18:22,10,0,2026-10-31
+C00484,Aarav,Patel,62,Coimbatore,Tamil Nadu,Retired,10L-20L,2022-08-01,B013,Internet Banking,2026-10-26 03:56:55,4,0,2026-10-31
+C00485,Karthik,Menon,51,Delhi,Delhi,Student,Above 20L,2019-11-10,B013,ATM,2026-10-28 17:42:50,2,0,2026-10-31
+C00486,Aarav,Das,61,Hyderabad,Telangana,Self-employed,Above 20L,2026-03-21,B018,ATM,2026-10-30 04:20:32,0,0,2026-10-31
+C00487,Priya,Gupta,53,Coimbatore,Tamil Nadu,Student,10L-20L,2022-06-21,B003,Internet Banking,2026-10-29 18:45:22,1,0,2026-10-31
+C00488,Sneha,Patel,54,Pune,Maharashtra,Self-employed,10L-20L,2019-04-28,B022,Mobile App,2026-08-07 07:14:24,84,0,2026-10-31
+C00489,Priya,Menon,24,Delhi,Delhi,Retired,6L-10L,2020-10-11,B014,Mobile App,2026-10-29 00:55:06,1,0,2026-10-31
+C00490,Arjun,Das,67,Bengaluru,Karnataka,Retired,Below 3L,2021-04-13,B017,Branch,2026-10-27 01:46:46,3,0,2026-10-31
+C00491,Vikram,Gupta,40,Kolkata,West Bengal,Self-employed,Below 3L,2020-04-01,B022,Branch,2026-09-03 12:53:57,57,0,2026-10-31
+C00492,Divya,Menon,42,Hyderabad,Telangana,Salaried,Below 3L,2023-12-24,B022,ATM,2026-02-23 16:15:15,249,1,2026-10-31
+C00493,Karthik,Kumar,44,Mumbai,Maharashtra,Retired,6L-10L,2023-02-28,B006,Internet Banking,2026-03-04 07:04:52,240,1,2026-10-31
+C00494,Priya,Menon,59,Kolkata,West Bengal,Retired,10L-20L,2022-11-02,B009,Mobile App,2026-10-30 12:28:07,0,0,2026-10-31
+C00495,Rahul,Nair,45,Delhi,Delhi,Salaried,Above 20L,2019-07-22,B004,ATM,2026-04-05 15:03:04,208,1,2026-10-31
+C00496,Karthik,Sharma,24,Delhi,Delhi,Retired,Above 20L,2021-04-10,B008,Internet Banking,2026-10-25 18:27:49,5,0,2026-10-31
+C00497,Rahul,Gupta,54,Kochi,Kerala,Business owner,6L-10L,2024-04-14,B025,Internet Banking,2026-10-28 23:57:41,2,0,2026-10-31
+C00498,Sneha,Rao,75,Pune,Maharashtra,Retired,6L-10L,2024-05-13,B010,Branch,2026-09-01 16:21:55,59,0,2026-10-31
+C00499,Vikram,Nair,55,Kolkata,West Bengal,Salaried,3L-6L,2022-04-23,B015,Internet Banking,2026-10-25 12:14:04,5,0,2026-10-31
+C00500,Vikram,Gupta,58,Mumbai,Maharashtra,Salaried,Below 3L,2020-09-10,B009,Branch,2026-10-27 19:21:29,3,0,2026-10-31
+C00501,Rahul,Gupta,72,Delhi,Delhi,Business owner,3L-6L,2024-12-10,B019,ATM,2026-06-04 19:49:48,148,1,2026-10-31
+C00502,Aarav,Das,23,Bengaluru,Karnataka,Student,Below 3L,2025-05-28,B019,Mobile App,2026-09-22 09:27:32,38,0,2026-10-31
+C00503,Sneha,Das,67,Bengaluru,Karnataka,Salaried,10L-20L,2021-01-06,B007,Branch,2026-10-29 20:10:09,1,0,2026-10-31
+C00504,Priya,Patel,73,Kochi,Kerala,Business owner,Below 3L,2023-07-26,B013,ATM,2026-10-30 05:20:39,0,0,2026-10-31
+C00505,Rahul,Nair,58,Chennai,Tamil Nadu,Business owner,3L-6L,2020-03-05,B025,Internet Banking,2026-09-22 00:58:51,38,0,2026-10-31
+C00506,Priya,Nair,23,Delhi,Delhi,Retired,Above 20L,2024-04-30,B006,Mobile App,2026-05-26 13:31:15,157,1,2026-10-31
+C00507,Rahul,Sharma,65,Kolkata,West Bengal,Student,Above 20L,2021-10-27,B008,Mobile App,2026-10-25 02:23:00,5,0,2026-10-31
+C00508,Rahul,Das,24,Chennai,Tamil Nadu,Salaried,10L-20L,2025-09-10,B024,ATM,2026-08-18 05:41:52,73,0,2026-10-31
+C00509,Ananya,Das,44,Kochi,Kerala,Salaried,6L-10L,2026-05-08,B013,Internet Banking,2026-10-23 01:52:39,7,0,2026-10-31
+C00510,Divya,Patel,53,Hyderabad,Telangana,Self-employed,Above 20L,2025-07-01,B005,ATM,2026-03-14 19:21:52,230,1,2026-10-31
+C00511,Arjun,Rao,72,Chennai,Tamil Nadu,Student,Below 3L,2025-08-27,B014,Mobile App,2026-06-28 16:52:20,124,1,2026-10-31
+C00512,Sneha,Rao,44,Pune,Maharashtra,Self-employed,6L-10L,2020-12-24,B018,ATM,2026-10-22 16:02:12,8,0,2026-10-31
+C00513,Karthik,Das,38,Chennai,Tamil Nadu,Salaried,3L-6L,2021-02-27,B017,Mobile App,2026-10-29 16:00:59,1,0,2026-10-31
+C00514,Karthik,Reddy,60,Bengaluru,Karnataka,Salaried,Above 20L,2019-06-04,B013,Mobile App,2026-10-23 12:06:14,7,0,2026-10-31
+C00515,Rahul,Patel,68,Hyderabad,Telangana,Salaried,3L-6L,2022-08-02,B008,ATM,2026-10-17 10:00:48,13,0,2026-10-31
+C00516,Vikram,Sharma,72,Pune,Maharashtra,Retired,6L-10L,2018-10-30,B022,Internet Banking,2026-10-25 04:15:36,5,0,2026-10-31
+C00517,Karthik,Iyer,70,Kolkata,West Bengal,Business owner,10L-20L,2019-08-04,B003,Internet Banking,2026-05-18 22:10:26,165,1,2026-10-31
+C00518,Rahul,Iyer,27,Kochi,Kerala,Student,6L-10L,2026-07-18,B008,ATM,2026-07-14 12:20:03,108,1,2026-10-31
+C00519,Sneha,Nair,23,Hyderabad,Telangana,Salaried,Below 3L,2023-09-23,B019,Internet Banking,2026-10-16 07:44:00,14,0,2026-10-31
+C00520,Ananya,Reddy,51,Kolkata,West Bengal,Business owner,6L-10L,2023-07-05,B023,Mobile App,2026-01-25 05:35:39,278,1,2026-10-31
+C00521,Meera,Patel,60,Chennai,Tamil Nadu,Salaried,Below 3L,2021-03-26,B008,Internet Banking,2026-07-30 01:19:14,92,1,2026-10-31
+C00522,Karthik,Rao,23,Coimbatore,Tamil Nadu,Self-employed,3L-6L,2022-01-09,B013,Mobile App,2026-10-21 23:02:24,9,0,2026-10-31
+C00523,Arjun,Rao,35,Chennai,Tamil Nadu,Self-employed,10L-20L,2018-12-14,B021,Mobile App,2026-06-26 08:17:59,126,1,2026-10-31
+C00524,Ananya,Rao,61,Mumbai,Maharashtra,Business owner,3L-6L,2020-01-28,B019,Internet Banking,2026-08-12 16:11:56,79,0,2026-10-31
+C00525,Priya,Das,29,Hyderabad,Telangana,Self-employed,10L-20L,2022-07-10,B002,Branch,2026-07-10 12:35:37,112,1,2026-10-31
+C00526,Rahul,Das,21,Coimbatore,Tamil Nadu,Salaried,3L-6L,2019-09-13,B014,Branch,2026-10-28 23:13:16,2,0,2026-10-31
+C00527,Meera,Das,19,Delhi,Delhi,Student,Below 3L,2022-12-02,B002,Branch,2026-10-27 04:01:51,3,0,2026-10-31
+C00528,Rahul,Reddy,41,Mumbai,Maharashtra,Retired,3L-6L,2024-09-02,B001,Branch,2026-10-30 07:32:17,0,0,2026-10-31
+C00529,Meera,Rao,38,Mumbai,Maharashtra,Student,3L-6L,2020-11-18,B006,Mobile App,2026-08-28 15:54:30,63,0,2026-10-31
+C00530,Rahul,Nair,49,Mumbai,Maharashtra,Self-employed,3L-6L,2019-05-12,B018,ATM,2026-07-21 23:37:25,101,1,2026-10-31
+C00531,Aarav,Rao,44,Bengaluru,Karnataka,Business owner,Below 3L,2019-11-02,B008,ATM,2026-10-28 17:57:24,2,0,2026-10-31
+C00532,Vikram,Kumar,42,Hyderabad,Telangana,Self-employed,10L-20L,2025-06-09,B021,Branch,2026-10-25 19:15:10,5,0,2026-10-31
+C00533,Vikram,Kumar,26,Bengaluru,Karnataka,Retired,3L-6L,2022-04-01,B003,Mobile App,2026-10-28 14:48:16,2,0,2026-10-31
+C00534,Arjun,Kumar,55,Delhi,Delhi,Self-employed,10L-20L,2023-02-01,B013,Internet Banking,2026-06-22 17:09:04,130,1,2026-10-31
+C00535,Ananya,Nair,45,Pune,Maharashtra,Business owner,6L-10L,2025-07-06,B011,Branch,2026-07-01 09:17:57,121,1,2026-10-31
+C00536,Divya,Kumar,59,Chennai,Tamil Nadu,Retired,Below 3L,2021-06-14,B005,Branch,2026-10-28 22:38:10,2,0,2026-10-31
+C00537,Meera,Iyer,61,Delhi,Delhi,Student,Below 3L,2023-07-15,B012,ATM,2026-10-21 11:23:39,9,0,2026-10-31
+C00538,Rahul,Rao,31,Coimbatore,Tamil Nadu,Self-employed,10L-20L,2021-09-23,B010,Branch,2026-07-10 20:18:19,112,1,2026-10-31
+C00539,Meera,Nair,74,Bengaluru,Karnataka,Retired,10L-20L,2023-10-03,B025,Internet Banking,2026-10-26 04:02:24,4,0,2026-10-31
+C00540,Karthik,Patel,48,Delhi,Delhi,Student,10L-20L,2026-07-31,B001,ATM,2026-08-01 22:27:43,90,1,2026-10-31
+C00541,Vikram,Patel,72,Delhi,Delhi,Self-employed,6L-10L,2019-07-10,B005,Mobile App,2026-10-30 12:00:34,0,0,2026-10-31
+C00542,Arjun,Das,64,Mumbai,Maharashtra,Retired,Above 20L,2018-11-29,B005,Internet Banking,2026-10-21 01:15:15,9,0,2026-10-31
+C00543,Rahul,Gupta,30,Pune,Maharashtra,Retired,3L-6L,2022-05-13,B018,Mobile App,2026-07-10 22:39:41,112,1,2026-10-31
+C00544,Divya,Das,52,Kolkata,West Bengal,Retired,Below 3L,2022-11-26,B001,Branch,2026-10-29 23:56:58,1,0,2026-10-31
+C00545,Karthik,Reddy,40,Kolkata,West Bengal,Salaried,10L-20L,2022-06-19,B002,Mobile App,2026-02-19 03:28:20,253,1,2026-10-31
+C00546,Meera,Das,21,Kochi,Kerala,Salaried,6L-10L,2020-09-15,B025,Mobile App,2026-10-24 04:49:50,6,0,2026-10-31
+C00547,Karthik,Kumar,33,Kolkata,West Bengal,Business owner,6L-10L,2019-09-12,B014,Internet Banking,2026-10-28 19:30:50,2,0,2026-10-31
+C00548,Sneha,Kumar,41,Kolkata,West Bengal,Retired,6L-10L,2020-12-24,B015,Mobile App,2026-10-28 11:23:55,2,0,2026-10-31
+C00549,Karthik,Menon,71,Coimbatore,Tamil Nadu,Self-employed,Above 20L,2025-01-26,B016,ATM,2026-10-17 00:55:43,13,0,2026-10-31
+C00550,Divya,Iyer,23,Hyderabad,Telangana,Retired,3L-6L,2022-05-13,B017,ATM,2026-10-23 01:46:36,7,0,2026-10-31
+C00551,Arjun,Rao,63,Bengaluru,Karnataka,Student,3L-6L,2022-10-09,B011,Branch,2026-06-08 08:06:23,144,1,2026-10-31
+C00552,Rahul,Gupta,35,Bengaluru,Karnataka,Retired,6L-10L,2021-12-14,B002,Branch,2026-10-14 12:33:52,16,0,2026-10-31
+C00553,Priya,Sharma,73,Coimbatore,Tamil Nadu,Retired,3L-6L,2021-07-31,B009,Branch,2026-04-26 02:21:51,187,1,2026-10-31
+C00554,Aarav,Sharma,43,Hyderabad,Telangana,Retired,3L-6L,2022-05-06,B002,ATM,2026-10-23 22:34:04,7,0,2026-10-31
+C00555,Priya,Das,43,Mumbai,Maharashtra,Salaried,3L-6L,2024-05-21,B019,Branch,2026-10-13 15:54:12,17,0,2026-10-31
+C00556,Meera,Gupta,69,Coimbatore,Tamil Nadu,Self-employed,3L-6L,2026-02-04,B017,ATM,2026-01-29 21:31:38,274,1,2026-10-31
+C00557,Meera,Reddy,50,Bengaluru,Karnataka,Business owner,10L-20L,2018-11-26,B016,Internet Banking,2026-10-30 22:50:16,0,0,2026-10-31
+C00558,Priya,Iyer,47,Chennai,Tamil Nadu,Retired,Above 20L,2020-10-21,B016,Internet Banking,2026-10-30 10:20:13,0,0,2026-10-31
+C00559,Karthik,Nair,26,Chennai,Tamil Nadu,Self-employed,Above 20L,2020-11-20,B005,ATM,2026-10-26 21:42:00,4,0,2026-10-31
+C00560,Karthik,Kumar,69,Kolkata,West Bengal,Retired,Below 3L,2024-03-04,B020,Branch,2026-10-30 05:14:51,0,0,2026-10-31
+C00561,Rahul,Iyer,60,Chennai,Tamil Nadu,Salaried,10L-20L,2024-01-04,B003,Internet Banking,2026-06-14 06:19:38,138,1,2026-10-31
+C00562,Aarav,Sharma,48,Kolkata,West Bengal,Self-employed,6L-10L,2021-04-11,B017,Mobile App,2026-10-28 08:53:19,2,0,2026-10-31
+C00563,Vikram,Rao,50,Hyderabad,Telangana,Salaried,10L-20L,2022-08-16,B023,Internet Banking,2026-06-21 23:24:55,131,1,2026-10-31
+C00564,Sneha,Patel,52,Kochi,Kerala,Salaried,Below 3L,2026-07-03,B015,ATM,2026-02-13 17:50:50,259,1,2026-10-31
+C00565,Divya,Das,69,Coimbatore,Tamil Nadu,Student,6L-10L,2018-08-28,B002,Internet Banking,2026-10-28 22:26:06,2,0,2026-10-31
+C00566,Sneha,Rao,29,Mumbai,Maharashtra,Retired,Above 20L,2024-05-25,B013,ATM,2026-10-21 05:04:32,9,0,2026-10-31
+C00567,Aarav,Nair,69,Coimbatore,Tamil Nadu,Salaried,6L-10L,2022-12-19,B013,Internet Banking,2026-08-27 23:02:09,64,0,2026-10-31
+C00568,Karthik,Rao,24,Kochi,Kerala,Retired,Above 20L,2021-03-28,B002,Mobile App,2026-10-20 14:23:55,10,0,2026-10-31
+C00569,Divya,Gupta,72,Delhi,Delhi,Business owner,Below 3L,2024-10-13,B023,Branch,2026-08-10 01:31:44,81,0,2026-10-31
+C00570,Karthik,Patel,74,Kochi,Kerala,Retired,3L-6L,2020-02-12,B024,Internet Banking,2026-10-30 19:49:25,0,0,2026-10-31
+C00571,Aarav,Sharma,38,Mumbai,Maharashtra,Salaried,Above 20L,2025-12-14,B024,Internet Banking,2026-10-08 22:01:16,22,0,2026-10-31
+C00572,Arjun,Nair,21,Bengaluru,Karnataka,Self-employed,Below 3L,2022-12-07,B002,Internet Banking,2026-06-10 15:42:33,142,1,2026-10-31
+C00573,Meera,Patel,44,Chennai,Tamil Nadu,Student,Above 20L,2023-04-16,B002,Mobile App,2026-06-17 11:13:15,135,1,2026-10-31
+C00574,Priya,Gupta,43,Bengaluru,Karnataka,Salaried,6L-10L,2023-04-27,B023,ATM,2026-10-30 02:51:20,0,0,2026-10-31
+C00575,Vikram,Gupta,36,Chennai,Tamil Nadu,Business owner,6L-10L,2025-08-14,B021,Mobile App,2026-10-25 13:14:15,5,0,2026-10-31
+C00576,Vikram,Sharma,58,Bengaluru,Karnataka,Self-employed,6L-10L,2021-04-13,B013,Mobile App,2026-10-26 02:44:04,4,0,2026-10-31
+C00577,Priya,Reddy,19,Kolkata,West Bengal,Self-employed,Below 3L,2022-04-25,B004,Mobile App,2026-10-30 20:36:28,0,0,2026-10-31
+C00578,Vikram,Gupta,33,Kolkata,West Bengal,Business owner,10L-20L,2018-09-23,B001,ATM,2026-07-22 18:54:29,100,1,2026-10-31
+C00579,Rahul,Gupta,72,Hyderabad,Telangana,Self-employed,6L-10L,2025-10-25,B005,Internet Banking,2026-03-04 21:05:37,240,1,2026-10-31
+C00580,Ananya,Sharma,55,Kochi,Kerala,Retired,10L-20L,2024-07-31,B014,ATM,2026-02-03 11:07:47,269,1,2026-10-31
+C00581,Meera,Nair,54,Kochi,Kerala,Retired,Above 20L,2022-10-06,B001,Branch,2026-04-29 09:24:46,184,1,2026-10-31
+C00582,Arjun,Sharma,72,Chennai,Tamil Nadu,Business owner,Above 20L,2024-04-22,B025,Mobile App,2026-10-30 10:29:35,0,0,2026-10-31
+C00583,Ananya,Nair,59,Kolkata,West Bengal,Salaried,3L-6L,2020-09-21,B020,Internet Banking,2026-10-23 16:39:10,7,0,2026-10-31
+C00584,Aarav,Iyer,57,Chennai,Tamil Nadu,Retired,3L-6L,2024-05-22,B004,Internet Banking,2026-01-05 19:41:07,298,1,2026-10-31
+C00585,Priya,Sharma,59,Delhi,Delhi,Student,Below 3L,2021-01-31,B007,ATM,2026-07-11 14:42:56,111,1,2026-10-31
+C00586,Vikram,Kumar,34,Delhi,Delhi,Student,10L-20L,2025-05-13,B004,ATM,2026-08-05 23:31:08,86,0,2026-10-31
+C00587,Priya,Das,30,Mumbai,Maharashtra,Retired,Above 20L,2025-07-10,B012,Internet Banking,2026-10-28 11:47:28,2,0,2026-10-31
+C00588,Priya,Reddy,36,Bengaluru,Karnataka,Business owner,Above 20L,2021-01-24,B018,ATM,2026-10-07 02:46:59,23,0,2026-10-31
+C00589,Sneha,Patel,69,Kochi,Kerala,Salaried,Above 20L,2020-06-27,B020,Internet Banking,2026-10-29 17:40:09,1,0,2026-10-31
+C00590,Meera,Sharma,55,Pune,Maharashtra,Student,Above 20L,2026-06-26,B008,Internet Banking,2026-05-27 11:19:36,156,1,2026-10-31
+C00591,Divya,Rao,47,Bengaluru,Karnataka,Business owner,Above 20L,2019-12-28,B017,ATM,2026-10-14 07:10:21,16,0,2026-10-31
+C00592,Sneha,Rao,61,Hyderabad,Telangana,Student,Below 3L,2023-01-30,B022,Internet Banking,2026-10-23 13:23:36,7,0,2026-10-31
+C00593,Vikram,Iyer,46,Chennai,Tamil Nadu,Salaried,Above 20L,2019-03-29,B018,Mobile App,2026-01-31 10:38:37,272,1,2026-10-31
+C00594,Divya,Reddy,36,Mumbai,Maharashtra,Student,3L-6L,2022-06-26,B011,Mobile App,2026-07-23 23:04:37,99,1,2026-10-31
+C00595,Karthik,Reddy,69,Mumbai,Maharashtra,Self-employed,Above 20L,2021-03-07,B009,Internet Banking,2026-10-29 06:35:18,1,0,2026-10-31
+C00596,Karthik,Nair,21,Pune,Maharashtra,Student,3L-6L,2024-11-14,B001,ATM,2026-08-27 04:59:48,64,0,2026-10-31
+C00597,Arjun,Nair,55,Delhi,Delhi,Salaried,Above 20L,2023-05-11,B023,Internet Banking,2026-10-30 22:03:41,0,0,2026-10-31
+C00598,Meera,Kumar,22,Kochi,Kerala,Business owner,3L-6L,2023-05-06,B009,Mobile App,2026-08-25 05:11:28,66,0,2026-10-31
+C00599,Priya,Iyer,57,Coimbatore,Tamil Nadu,Student,3L-6L,2025-01-08,B014,ATM,2026-10-29 11:13:27,1,0,2026-10-31
+C00600,Priya,Nair,25,Delhi,Delhi,Self-employed,Above 20L,2019-03-19,B012,Mobile App,2026-06-26 20:07:47,126,1,2026-10-31
+C00601,Arjun,Reddy,69,Pune,Maharashtra,Retired,Above 20L,2020-12-24,B020,ATM,2026-10-06 16:33:55,24,0,2026-10-31
+C00602,Karthik,Nair,50,Chennai,Tamil Nadu,Student,3L-6L,2020-01-23,B019,Branch,2026-10-29 16:32:29,1,0,2026-10-31
+C00603,Vikram,Patel,33,Hyderabad,Telangana,Business owner,10L-20L,2020-02-08,B008,ATM,2026-10-29 01:39:28,1,0,2026-10-31
+C00604,Aarav,Rao,73,Coimbatore,Tamil Nadu,Retired,3L-6L,2025-06-30,B011,Branch,2026-08-11 16:48:53,80,0,2026-10-31
+C00605,Sneha,Rao,34,Coimbatore,Tamil Nadu,Salaried,6L-10L,2023-12-05,B006,Branch,2026-10-20 00:52:49,10,0,2026-10-31
+C00606,Ananya,Iyer,60,Bengaluru,Karnataka,Salaried,Above 20L,2019-11-03,B017,Branch,2026-10-19 18:03:46,11,0,2026-10-31
+C00607,Vikram,Patel,58,Kolkata,West Bengal,Salaried,6L-10L,2019-08-27,B014,Internet Banking,2026-10-29 09:45:31,1,0,2026-10-31
+C00608,Divya,Iyer,65,Pune,Maharashtra,Self-employed,Above 20L,2019-07-03,B007,ATM,2026-05-29 00:43:31,154,1,2026-10-31
+C00609,Rahul,Kumar,20,Coimbatore,Tamil Nadu,Salaried,Above 20L,2018-12-31,B005,Mobile App,2026-10-11 17:45:25,19,0,2026-10-31
+C00610,Arjun,Gupta,54,Pune,Maharashtra,Retired,3L-6L,2024-01-24,B013,ATM,2026-08-21 05:59:05,70,0,2026-10-31
+C00611,Karthik,Das,71,Chennai,Tamil Nadu,Salaried,6L-10L,2022-11-22,B013,Branch,2026-10-30 08:38:16,0,0,2026-10-31
+C00612,Priya,Gupta,31,Chennai,Tamil Nadu,Self-employed,Above 20L,2026-05-27,B025,Branch,2026-04-17 18:41:24,196,1,2026-10-31
+C00613,Meera,Nair,39,Mumbai,Maharashtra,Salaried,6L-10L,2026-07-28,B023,Internet Banking,2026-10-26 04:42:59,4,0,2026-10-31
+C00614,Divya,Iyer,27,Pune,Maharashtra,Retired,10L-20L,2026-03-07,B005,ATM,2026-10-26 15:35:05,4,0,2026-10-31
+C00615,Priya,Kumar,28,Bengaluru,Karnataka,Self-employed,3L-6L,2021-08-29,B025,Internet Banking,2026-06-21 18:45:30,131,1,2026-10-31
+C00616,Divya,Iyer,25,Pune,Maharashtra,Salaried,Above 20L,2021-01-31,B019,Mobile App,2026-10-28 14:49:02,2,0,2026-10-31
+C00617,Ananya,Reddy,35,Bengaluru,Karnataka,Retired,6L-10L,2021-07-29,B009,Mobile App,2026-06-03 18:12:03,149,1,2026-10-31
+C00618,Meera,Nair,41,Chennai,Tamil Nadu,Retired,10L-20L,2023-09-18,B004,Mobile App,2026-10-27 16:49:37,3,0,2026-10-31
+C00619,Aarav,Iyer,61,Kochi,Kerala,Retired,Above 20L,2022-02-10,B015,ATM,2026-10-30 08:58:58,0,0,2026-10-31
+C00620,Meera,Menon,50,Kolkata,West Bengal,Self-employed,Below 3L,2026-06-08,B008,Mobile App,2026-10-30 17:48:58,0,0,2026-10-31
+C00621,Arjun,Menon,50,Mumbai,Maharashtra,Business owner,3L-6L,2021-02-20,B005,Internet Banking,2026-10-29 00:37:00,1,0,2026-10-31
+C00622,Arjun,Das,36,Pune,Maharashtra,Self-employed,Above 20L,2023-05-06,B021,Branch,2026-10-24 01:30:49,6,0,2026-10-31
+C00623,Arjun,Patel,64,Bengaluru,Karnataka,Self-employed,6L-10L,2022-09-22,B013,Branch,2026-08-26 10:50:58,65,0,2026-10-31
+C00624,Priya,Das,28,Hyderabad,Telangana,Salaried,Above 20L,2026-07-18,B005,ATM,2026-10-30 20:57:40,0,0,2026-10-31
+C00625,Priya,Patel,45,Kolkata,West Bengal,Business owner,6L-10L,2019-06-15,B020,Internet Banking,2026-07-16 16:20:37,106,1,2026-10-31
+C00626,Aarav,Gupta,22,Bengaluru,Karnataka,Retired,6L-10L,2020-04-29,B016,ATM,2026-10-28 12:43:44,2,0,2026-10-31
+C00627,Meera,Das,57,Pune,Maharashtra,Salaried,Below 3L,2025-03-14,B017,Mobile App,2026-06-27 23:41:12,125,1,2026-10-31
+C00628,Vikram,Sharma,47,Kolkata,West Bengal,Retired,6L-10L,2020-08-17,B007,ATM,2026-10-28 03:35:27,2,0,2026-10-31
+C00629,Ananya,Gupta,67,Chennai,Tamil Nadu,Salaried,6L-10L,2019-11-14,B021,Mobile App,2026-10-27 11:44:27,3,0,2026-10-31
+C00630,Priya,Kumar,38,Delhi,Delhi,Self-employed,Above 20L,2022-10-29,B018,Branch,2026-06-26 05:25:52,126,1,2026-10-31
+C00631,Meera,Nair,43,Kolkata,West Bengal,Business owner,3L-6L,2023-04-12,B017,Mobile App,2026-08-05 04:53:10,86,0,2026-10-31
+C00632,Rahul,Iyer,36,Bengaluru,Karnataka,Salaried,Below 3L,2021-05-01,B010,ATM,2026-10-29 00:52:17,1,0,2026-10-31
+C00633,Arjun,Patel,68,Chennai,Tamil Nadu,Self-employed,3L-6L,2024-10-07,B001,Internet Banking,2026-07-17 08:11:28,105,1,2026-10-31
+C00634,Ananya,Reddy,41,Chennai,Tamil Nadu,Self-employed,3L-6L,2023-10-15,B021,Branch,2026-10-25 12:05:36,5,0,2026-10-31
+C00635,Karthik,Kumar,52,Kochi,Kerala,Retired,3L-6L,2021-01-09,B002,Internet Banking,2026-06-10 12:41:46,142,1,2026-10-31
+C00636,Vikram,Rao,70,Chennai,Tamil Nadu,Student,Below 3L,2020-05-07,B010,Internet Banking,2026-08-10 23:14:45,81,0,2026-10-31
+C00637,Rahul,Reddy,30,Delhi,Delhi,Salaried,6L-10L,2020-12-23,B001,Branch,2026-07-11 04:41:36,111,1,2026-10-31
+C00638,Aarav,Patel,74,Chennai,Tamil Nadu,Self-employed,Below 3L,2020-02-27,B007,Internet Banking,2026-10-18 15:50:28,12,0,2026-10-31
+C00639,Vikram,Gupta,50,Delhi,Delhi,Business owner,Below 3L,2023-06-09,B011,Branch,2026-10-25 20:47:46,5,0,2026-10-31
+C00640,Vikram,Reddy,60,Coimbatore,Tamil Nadu,Self-employed,6L-10L,2026-05-26,B012,Internet Banking,2026-10-28 17:28:43,2,0,2026-10-31
+C00641,Meera,Patel,29,Kochi,Kerala,Self-employed,Below 3L,2018-12-06,B004,Internet Banking,2026-06-23 18:08:49,129,1,2026-10-31
+C00642,Karthik,Rao,69,Bengaluru,Karnataka,Student,Below 3L,2024-01-17,B025,Internet Banking,2026-07-20 17:40:52,102,1,2026-10-31
+C00643,Sneha,Kumar,49,Mumbai,Maharashtra,Salaried,6L-10L,2024-05-02,B018,Mobile App,2026-10-24 23:14:48,6,0,2026-10-31
+C00644,Rahul,Reddy,36,Mumbai,Maharashtra,Business owner,Below 3L,2025-07-19,B014,Mobile App,2026-07-28 16:11:51,94,1,2026-10-31
+C00645,Aarav,Gupta,59,Chennai,Tamil Nadu,Business owner,10L-20L,2025-05-18,B021,Branch,2026-10-30 22:56:24,0,0,2026-10-31
+C00646,Sneha,Sharma,34,Coimbatore,Tamil Nadu,Retired,Above 20L,2025-03-13,B018,Internet Banking,2026-10-29 14:00:19,1,0,2026-10-31
+C00647,Divya,Sharma,60,Coimbatore,Tamil Nadu,Business owner,Above 20L,2025-03-28,B020,Internet Banking,2026-01-10 16:22:06,293,1,2026-10-31
+C00648,Arjun,Rao,67,Hyderabad,Telangana,Business owner,3L-6L,2019-05-27,B007,ATM,2026-07-02 07:22:13,120,1,2026-10-31
+C00649,Sneha,Kumar,63,Hyderabad,Telangana,Business owner,Above 20L,2025-07-03,B006,Mobile App,2026-10-27 12:53:10,3,0,2026-10-31
+C00650,Divya,Menon,26,Kochi,Kerala,Retired,Above 20L,2025-09-11,B007,Branch,2026-05-10 11:21:56,173,1,2026-10-31
+C00651,Meera,Sharma,43,Pune,Maharashtra,Retired,Above 20L,2022-08-25,B023,ATM,2026-10-26 08:59:35,4,0,2026-10-31
+C00652,Arjun,Patel,66,Coimbatore,Tamil Nadu,Business owner,3L-6L,2019-12-30,B014,Mobile App,2026-05-10 14:06:19,173,1,2026-10-31
+C00653,Priya,Nair,44,Hyderabad,Telangana,Business owner,10L-20L,2019-02-13,B017,Branch,2026-10-23 23:37:25,7,0,2026-10-31
+C00654,Ananya,Das,70,Pune,Maharashtra,Salaried,6L-10L,2021-12-11,B018,ATM,2026-08-13 07:51:33,78,0,2026-10-31
+C00655,Meera,Sharma,34,Delhi,Delhi,Student,Below 3L,2020-04-07,B006,Mobile App,2026-08-06 13:09:53,85,0,2026-10-31
+C00656,Ananya,Menon,22,Coimbatore,Tamil Nadu,Student,Below 3L,2023-10-15,B011,Mobile App,2026-07-18 00:55:31,104,1,2026-10-31
+C00657,Arjun,Menon,50,Coimbatore,Tamil Nadu,Student,3L-6L,2025-03-09,B008,ATM,2026-10-23 05:54:54,7,0,2026-10-31
+C00658,Ananya,Gupta,53,Bengaluru,Karnataka,Self-employed,Below 3L,2023-04-07,B013,Internet Banking,2026-04-29 08:33:34,184,1,2026-10-31
+C00659,Divya,Reddy,60,Kolkata,West Bengal,Self-employed,Above 20L,2020-03-10,B021,ATM,2026-10-23 16:53:59,7,0,2026-10-31
+C00660,Priya,Gupta,35,Bengaluru,Karnataka,Retired,Below 3L,2024-12-28,B006,Internet Banking,2026-10-30 10:08:35,0,0,2026-10-31
+C00661,Ananya,Nair,28,Kolkata,West Bengal,Business owner,Above 20L,2023-08-25,B003,Branch,2026-02-28 03:41:10,244,1,2026-10-31
+C00662,Divya,Reddy,48,Pune,Maharashtra,Self-employed,3L-6L,2021-06-04,B014,Internet Banking,2026-10-22 16:38:06,8,0,2026-10-31
+C00663,Priya,Rao,45,Mumbai,Maharashtra,Retired,3L-6L,2021-08-19,B003,Branch,2026-10-28 09:29:30,2,0,2026-10-31
+C00664,Divya,Sharma,58,Bengaluru,Karnataka,Retired,10L-20L,2025-03-01,B025,ATM,2026-10-23 08:47:12,7,0,2026-10-31
+C00665,Karthik,Menon,68,Delhi,Delhi,Retired,3L-6L,2026-01-24,B006,Mobile App,2026-01-23 17:09:47,280,1,2026-10-31
+C00666,Karthik,Patel,30,Pune,Maharashtra,Self-employed,6L-10L,2020-09-30,B006,ATM,2026-10-24 03:40:45,6,0,2026-10-31
+C00667,Vikram,Reddy,26,Pune,Maharashtra,Business owner,10L-20L,2021-04-23,B012,Mobile App,2026-04-28 06:52:14,185,1,2026-10-31
+C00668,Priya,Sharma,55,Bengaluru,Karnataka,Self-employed,3L-6L,2020-10-05,B001,Branch,2026-01-10 15:58:09,293,1,2026-10-31
+C00669,Aarav,Nair,63,Delhi,Delhi,Self-employed,10L-20L,2024-03-04,B012,Branch,2026-05-25 06:52:17,158,1,2026-10-31
+C00670,Priya,Reddy,72,Mumbai,Maharashtra,Student,10L-20L,2023-10-02,B008,Internet Banking,2026-10-30 06:06:35,0,0,2026-10-31
+C00671,Arjun,Kumar,48,Delhi,Delhi,Retired,10L-20L,2023-10-24,B021,Mobile App,2026-08-13 13:01:36,78,0,2026-10-31
+C00672,Rahul,Das,47,Hyderabad,Telangana,Business owner,10L-20L,2019-10-24,B012,Internet Banking,2026-10-28 14:59:50,2,0,2026-10-31
+C00673,Meera,Gupta,49,Kolkata,West Bengal,Salaried,6L-10L,2019-04-18,B019,Internet Banking,2026-10-25 14:45:19,5,0,2026-10-31
+C00674,Karthik,Das,59,Pune,Maharashtra,Student,3L-6L,2023-05-20,B023,ATM,2026-10-24 21:58:22,6,0,2026-10-31
+C00675,Meera,Iyer,64,Chennai,Tamil Nadu,Business owner,6L-10L,2019-02-21,B016,ATM,2026-07-02 07:27:08,120,1,2026-10-31
+C00676,Vikram,Kumar,41,Chennai,Tamil Nadu,Salaried,Above 20L,2021-08-10,B006,Internet Banking,2026-05-06 08:58:26,177,1,2026-10-31
+C00677,Priya,Rao,70,Pune,Maharashtra,Salaried,10L-20L,2023-02-13,B010,Mobile App,2026-10-29 15:09:05,1,0,2026-10-31
+C00678,Ananya,Sharma,29,Delhi,Delhi,Self-employed,10L-20L,2019-07-29,B023,ATM,2026-10-10 22:16:51,20,0,2026-10-31
+C00679,Aarav,Nair,68,Kochi,Kerala,Student,3L-6L,2022-05-18,B001,Branch,2026-04-26 06:58:56,187,1,2026-10-31
+C00680,Meera,Patel,60,Hyderabad,Telangana,Self-employed,Above 20L,2024-03-21,B013,Internet Banking,2026-06-24 06:22:25,128,1,2026-10-31
+C00681,Rahul,Nair,20,Mumbai,Maharashtra,Retired,6L-10L,2020-06-13,B021,Internet Banking,2026-10-26 02:50:21,4,0,2026-10-31
+C00682,Vikram,Menon,51,Pune,Maharashtra,Business owner,Below 3L,2023-07-10,B014,Branch,2026-10-20 00:50:45,10,0,2026-10-31
+C00683,Aarav,Sharma,21,Delhi,Delhi,Salaried,Below 3L,2020-08-10,B005,Branch,2026-10-17 21:14:28,13,0,2026-10-31
+C00684,Ananya,Iyer,69,Coimbatore,Tamil Nadu,Student,3L-6L,2022-01-24,B011,Internet Banking,2026-10-12 09:33:51,18,0,2026-10-31
+C00685,Rahul,Rao,60,Bengaluru,Karnataka,Student,10L-20L,2022-06-11,B006,Internet Banking,2026-10-22 09:48:20,8,0,2026-10-31
+C00686,Divya,Gupta,51,Delhi,Delhi,Retired,Above 20L,2023-02-13,B008,Internet Banking,2026-10-27 02:17:48,3,0,2026-10-31
+C00687,Ananya,Gupta,70,Hyderabad,Telangana,Salaried,Above 20L,2020-12-15,B019,Branch,2026-10-27 06:40:03,3,0,2026-10-31
+C00688,Karthik,Sharma,66,Mumbai,Maharashtra,Business owner,10L-20L,2021-09-19,B025,Internet Banking,2026-10-28 05:22:18,2,0,2026-10-31
+C00689,Rahul,Gupta,67,Hyderabad,Telangana,Self-employed,6L-10L,2020-10-17,B001,ATM,2026-10-06 11:07:45,24,0,2026-10-31
+C00690,Sneha,Gupta,64,Kolkata,West Bengal,Self-employed,3L-6L,2021-11-18,B006,Internet Banking,2026-03-05 01:08:13,239,1,2026-10-31
+C00691,Meera,Nair,60,Pune,Maharashtra,Retired,Below 3L,2018-12-15,B023,Mobile App,2026-03-07 14:05:44,237,1,2026-10-31
+C00692,Meera,Gupta,73,Bengaluru,Karnataka,Retired,10L-20L,2021-04-30,B003,Mobile App,2026-07-18 20:53:07,104,1,2026-10-31
+C00693,Karthik,Sharma,30,Chennai,Tamil Nadu,Business owner,Below 3L,2021-09-11,B011,Mobile App,2026-10-19 23:43:31,11,0,2026-10-31
+C00694,Divya,Gupta,69,Hyderabad,Telangana,Salaried,3L-6L,2024-11-26,B012,ATM,2026-10-25 01:45:39,5,0,2026-10-31
+C00695,Ananya,Reddy,45,Mumbai,Maharashtra,Student,Above 20L,2019-11-16,B016,ATM,2026-08-02 03:24:36,89,0,2026-10-31
+C00696,Rahul,Iyer,31,Kochi,Kerala,Student,10L-20L,2022-11-11,B013,Internet Banking,2026-10-24 18:27:56,6,0,2026-10-31
+C00697,Arjun,Nair,41,Hyderabad,Telangana,Salaried,Above 20L,2018-09-17,B007,Internet Banking,2026-06-15 20:41:11,137,1,2026-10-31
+C00698,Sneha,Kumar,46,Chennai,Tamil Nadu,Business owner,Below 3L,2018-08-23,B004,Internet Banking,2026-04-09 06:32:06,204,1,2026-10-31
+C00699,Rahul,Das,62,Chennai,Tamil Nadu,Self-employed,Below 3L,2021-07-01,B015,ATM,2026-07-10 11:16:40,112,1,2026-10-31
+C00700,Arjun,Menon,45,Kolkata,West Bengal,Self-employed,10L-20L,2019-02-03,B023,Branch,2026-06-16 12:39:03,136,1,2026-10-31
+C00701,Sneha,Das,37,Kolkata,West Bengal,Student,10L-20L,2022-11-22,B018,Mobile App,2026-10-12 14:02:57,18,0,2026-10-31
+C00702,Priya,Iyer,51,Kochi,Kerala,Student,Below 3L,2018-09-25,B012,Branch,2026-10-24 00:18:40,6,0,2026-10-31
+C00703,Sneha,Das,51,Chennai,Tamil Nadu,Self-employed,3L-6L,2020-08-31,B010,ATM,2026-10-30 18:57:54,0,0,2026-10-31
+C00704,Vikram,Nair,29,Coimbatore,Tamil Nadu,Salaried,Above 20L,2026-02-28,B017,Internet Banking,2026-07-11 18:20:59,111,1,2026-10-31
+C00705,Vikram,Nair,55,Mumbai,Maharashtra,Student,10L-20L,2025-06-13,B017,ATM,2026-02-05 05:49:07,267,1,2026-10-31
+C00706,Rahul,Nair,50,Hyderabad,Telangana,Business owner,Below 3L,2026-02-18,B009,Branch,2026-07-31 18:35:54,91,1,2026-10-31
+C00707,Aarav,Reddy,26,Delhi,Delhi,Salaried,Above 20L,2025-05-14,B023,Internet Banking,2026-07-13 13:52:59,109,1,2026-10-31
+C00708,Ananya,Das,43,Bengaluru,Karnataka,Business owner,Below 3L,2024-08-28,B010,Internet Banking,2026-10-30 04:43:04,0,0,2026-10-31
+C00709,Aarav,Sharma,36,Pune,Maharashtra,Student,Above 20L,2023-12-12,B007,ATM,2026-10-26 03:10:54,4,0,2026-10-31
+C00710,Meera,Menon,43,Mumbai,Maharashtra,Salaried,Above 20L,2023-04-20,B014,Internet Banking,2026-10-24 12:23:16,6,0,2026-10-31
+C00711,Meera,Sharma,43,Kolkata,West Bengal,Student,10L-20L,2019-09-20,B018,ATM,2026-07-25 01:44:53,97,1,2026-10-31
+C00712,Sneha,Reddy,63,Bengaluru,Karnataka,Business owner,3L-6L,2026-03-29,B003,ATM,2026-10-24 11:12:08,6,0,2026-10-31
+C00713,Arjun,Nair,67,Bengaluru,Karnataka,Business owner,10L-20L,2019-11-26,B015,ATM,2026-03-02 21:47:43,242,1,2026-10-31
+C00714,Vikram,Menon,26,Bengaluru,Karnataka,Retired,3L-6L,2025-06-07,B021,ATM,2026-10-20 23:24:43,10,0,2026-10-31
+C00715,Meera,Reddy,72,Coimbatore,Tamil Nadu,Salaried,3L-6L,2020-12-19,B003,Branch,2026-02-18 03:08:23,254,1,2026-10-31
+C00716,Priya,Gupta,70,Chennai,Tamil Nadu,Self-employed,6L-10L,2024-03-09,B022,ATM,2026-10-26 17:30:57,4,0,2026-10-31
+C00717,Priya,Gupta,56,Kochi,Kerala,Salaried,10L-20L,2024-05-14,B002,Mobile App,2026-08-08 01:22:28,83,0,2026-10-31
+C00718,Ananya,Das,74,Coimbatore,Tamil Nadu,Self-employed,Above 20L,2020-02-28,B024,Internet Banking,2026-09-06 10:04:32,54,0,2026-10-31
+C00719,Arjun,Patel,47,Coimbatore,Tamil Nadu,Self-employed,6L-10L,2022-11-30,B018,Internet Banking,2026-10-26 02:42:09,4,0,2026-10-31
+C00720,Priya,Patel,36,Kolkata,West Bengal,Self-employed,3L-6L,2025-04-06,B007,Mobile App,2026-10-29 15:35:31,1,0,2026-10-31
+C00721,Priya,Menon,75,Chennai,Tamil Nadu,Self-employed,Below 3L,2021-08-15,B009,Mobile App,2026-10-29 02:55:38,1,0,2026-10-31
+C00722,Ananya,Iyer,56,Kolkata,West Bengal,Retired,Below 3L,2026-04-17,B009,Mobile App,2026-10-04 07:24:41,26,0,2026-10-31
+C00723,Arjun,Nair,52,Pune,Maharashtra,Retired,6L-10L,2025-04-17,B007,Internet Banking,2026-07-07 00:23:55,115,1,2026-10-31
+C00724,Rahul,Rao,72,Mumbai,Maharashtra,Retired,6L-10L,2025-12-15,B016,ATM,2026-10-28 07:52:03,2,0,2026-10-31
+C00725,Aarav,Iyer,57,Chennai,Tamil Nadu,Business owner,Below 3L,2022-11-08,B011,Mobile App,2026-10-26 23:32:26,4,0,2026-10-31
+C00726,Ananya,Reddy,53,Chennai,Tamil Nadu,Student,Below 3L,2018-12-02,B011,ATM,2026-10-27 08:35:57,3,0,2026-10-31
+C00727,Meera,Rao,67,Kolkata,West Bengal,Self-employed,10L-20L,2020-01-10,B010,Mobile App,2026-10-27 03:33:26,3,0,2026-10-31
+C00728,Aarav,Patel,59,Chennai,Tamil Nadu,Salaried,6L-10L,2024-08-24,B002,Internet Banking,2026-07-28 16:39:18,94,1,2026-10-31
+C00729,Sneha,Das,42,Delhi,Delhi,Retired,Above 20L,2023-07-05,B013,Mobile App,2026-01-21 01:53:00,282,1,2026-10-31
+C00730,Arjun,Patel,59,Kochi,Kerala,Student,Above 20L,2020-05-23,B020,ATM,2026-07-21 17:30:47,101,1,2026-10-31
+C00731,Vikram,Gupta,67,Kochi,Kerala,Salaried,3L-6L,2026-04-10,B022,Mobile App,2026-10-20 11:50:47,10,0,2026-10-31
+C00732,Rahul,Sharma,48,Chennai,Tamil Nadu,Salaried,3L-6L,2025-12-04,B010,Branch,2026-04-21 21:08:40,192,1,2026-10-31
+C00733,Rahul,Patel,68,Mumbai,Maharashtra,Student,3L-6L,2024-10-25,B019,Branch,2026-10-27 19:28:42,3,0,2026-10-31
+C00734,Meera,Nair,36,Kolkata,West Bengal,Retired,Above 20L,2021-02-22,B020,Mobile App,2026-10-22 16:09:43,8,0,2026-10-31
+C00735,Rahul,Rao,69,Hyderabad,Telangana,Retired,Above 20L,2023-07-09,B003,ATM,2026-10-24 04:21:49,6,0,2026-10-31
+C00736,Karthik,Iyer,32,Kochi,Kerala,Student,10L-20L,2023-08-22,B018,ATM,2026-10-30 15:23:13,0,0,2026-10-31
+C00737,Ananya,Gupta,42,Pune,Maharashtra,Salaried,6L-10L,2024-10-14,B003,Branch,2026-10-27 21:04:32,3,0,2026-10-31
+C00738,Sneha,Iyer,49,Bengaluru,Karnataka,Self-employed,Above 20L,2020-11-12,B005,Internet Banking,2026-06-30 03:41:12,122,1,2026-10-31
+C00739,Priya,Menon,67,Kolkata,West Bengal,Student,6L-10L,2021-12-10,B002,Mobile App,2026-10-25 20:44:05,5,0,2026-10-31
+C00740,Rahul,Nair,69,Hyderabad,Telangana,Business owner,3L-6L,2022-03-03,B016,ATM,2026-07-06 00:44:39,116,1,2026-10-31
+C00741,Aarav,Kumar,35,Bengaluru,Karnataka,Self-employed,6L-10L,2019-12-27,B018,Internet Banking,2026-10-26 16:02:23,4,0,2026-10-31
+C00742,Meera,Menon,37,Kochi,Kerala,Business owner,6L-10L,2022-06-04,B007,Internet Banking,2026-08-02 09:58:52,89,0,2026-10-31
+C00743,Meera,Gupta,26,Delhi,Delhi,Student,Below 3L,2022-08-19,B025,Internet Banking,2026-10-30 21:49:31,0,0,2026-10-31
+C00744,Karthik,Das,55,Pune,Maharashtra,Self-employed,Above 20L,2024-11-09,B013,Internet Banking,2026-10-27 09:50:28,3,0,2026-10-31
+C00745,Divya,Reddy,72,Kolkata,West Bengal,Salaried,Below 3L,2025-12-26,B023,ATM,2026-03-03 16:44:16,241,1,2026-10-31
+C00746,Sneha,Nair,75,Kolkata,West Bengal,Business owner,10L-20L,2026-02-04,B013,ATM,2026-10-15 01:28:48,15,0,2026-10-31
+C00747,Sneha,Kumar,19,Bengaluru,Karnataka,Retired,Above 20L,2020-02-25,B018,Mobile App,2026-06-24 21:24:38,128,1,2026-10-31
+C00748,Rahul,Sharma,63,Delhi,Delhi,Salaried,10L-20L,2025-10-15,B004,Internet Banking,2026-05-28 13:51:52,155,1,2026-10-31
+C00749,Arjun,Kumar,35,Hyderabad,Telangana,Retired,3L-6L,2023-03-24,B019,Mobile App,2026-10-24 20:22:52,6,0,2026-10-31
+C00750,Meera,Patel,31,Coimbatore,Tamil Nadu,Business owner,3L-6L,2024-08-19,B019,Internet Banking,2026-07-22 05:27:09,100,1,2026-10-31
+C00751,Divya,Iyer,35,Delhi,Delhi,Retired,6L-10L,2022-12-28,B018,ATM,2026-05-15 19:07:26,168,1,2026-10-31
+C00752,Arjun,Rao,29,Hyderabad,Telangana,Retired,Above 20L,2021-10-29,B013,Internet Banking,2026-10-20 03:42:04,10,0,2026-10-31
+C00753,Meera,Das,43,Coimbatore,Tamil Nadu,Business owner,10L-20L,2024-03-31,B022,Branch,2026-07-12 23:01:49,110,1,2026-10-31
+C00754,Sneha,Reddy,32,Hyderabad,Telangana,Business owner,10L-20L,2019-02-15,B018,Internet Banking,2026-08-07 15:14:34,84,0,2026-10-31
+C00755,Divya,Sharma,64,Delhi,Delhi,Salaried,Above 20L,2023-09-21,B024,ATM,2026-10-25 11:00:18,5,0,2026-10-31
+C00756,Divya,Iyer,44,Kolkata,West Bengal,Business owner,Below 3L,2023-05-13,B009,Branch,2026-03-11 17:33:05,233,1,2026-10-31
+C00757,Rahul,Menon,59,Kochi,Kerala,Student,3L-6L,2023-11-18,B016,Branch,2026-04-05 23:04:07,208,1,2026-10-31
+C00758,Karthik,Rao,34,Mumbai,Maharashtra,Salaried,6L-10L,2025-04-11,B002,ATM,2026-08-21 23:34:17,70,0,2026-10-31
+C00759,Meera,Reddy,27,Kochi,Kerala,Student,Below 3L,2020-11-13,B019,Branch,2026-10-14 07:30:17,16,0,2026-10-31
+C00760,Priya,Kumar,54,Bengaluru,Karnataka,Self-employed,Above 20L,2024-07-09,B014,ATM,2026-10-13 16:30:33,17,0,2026-10-31
+C00761,Karthik,Patel,66,Kochi,Kerala,Self-employed,10L-20L,2022-01-19,B007,ATM,2026-10-24 08:45:18,6,0,2026-10-31
+C00762,Vikram,Das,44,Hyderabad,Telangana,Self-employed,3L-6L,2024-12-22,B002,Internet Banking,2026-05-29 19:52:01,154,1,2026-10-31
+C00763,Karthik,Iyer,48,Kochi,Kerala,Self-employed,10L-20L,2021-01-15,B007,Internet Banking,2026-06-23 06:55:14,129,1,2026-10-31
+C00764,Arjun,Iyer,46,Pune,Maharashtra,Student,Below 3L,2024-11-07,B010,ATM,2026-10-26 07:18:26,4,0,2026-10-31
+C00765,Vikram,Menon,21,Kolkata,West Bengal,Student,10L-20L,2021-10-12,B009,Internet Banking,2026-10-13 21:01:48,17,0,2026-10-31
+C00766,Meera,Gupta,52,Coimbatore,Tamil Nadu,Retired,3L-6L,2024-04-09,B008,ATM,2026-10-30 06:03:03,0,0,2026-10-31
+C00767,Sneha,Sharma,71,Chennai,Tamil Nadu,Salaried,3L-6L,2021-07-20,B021,Mobile App,2026-04-19 12:14:58,194,1,2026-10-31
+C00768,Ananya,Reddy,71,Hyderabad,Telangana,Self-employed,Below 3L,2023-07-22,B014,Branch,2026-03-03 23:47:43,241,1,2026-10-31
+C00769,Divya,Patel,66,Hyderabad,Telangana,Self-employed,10L-20L,2024-04-08,B024,Branch,2026-10-23 19:15:03,7,0,2026-10-31
+C00770,Arjun,Iyer,50,Mumbai,Maharashtra,Student,Below 3L,2018-09-14,B009,Internet Banking,2026-10-24 13:20:00,6,0,2026-10-31
+C00771,Ananya,Iyer,43,Delhi,Delhi,Business owner,10L-20L,2019-08-03,B015,Branch,2026-03-16 00:45:57,228,1,2026-10-31
+C00772,Priya,Patel,21,Pune,Maharashtra,Self-employed,6L-10L,2019-07-06,B009,Mobile App,2026-08-02 04:56:36,89,0,2026-10-31
+C00773,Sneha,Reddy,44,Chennai,Tamil Nadu,Self-employed,10L-20L,2022-02-03,B005,Branch,2026-10-29 10:39:05,1,0,2026-10-31
+C00774,Priya,Nair,61,Delhi,Delhi,Self-employed,3L-6L,2025-08-22,B006,Mobile App,2026-10-24 20:36:52,6,0,2026-10-31
+C00775,Divya,Patel,43,Pune,Maharashtra,Retired,Below 3L,2022-10-11,B020,Internet Banking,2026-10-29 07:56:16,1,0,2026-10-31
+C00776,Vikram,Kumar,51,Pune,Maharashtra,Student,10L-20L,2024-07-09,B023,Internet Banking,2026-03-07 09:32:42,237,1,2026-10-31
+C00777,Arjun,Menon,67,Mumbai,Maharashtra,Student,10L-20L,2019-11-24,B020,ATM,2026-10-30 07:10:54,0,0,2026-10-31
+C00778,Meera,Nair,22,Chennai,Tamil Nadu,Retired,Above 20L,2020-11-22,B018,Internet Banking,2026-10-21 03:32:29,9,0,2026-10-31
+C00779,Divya,Sharma,49,Coimbatore,Tamil Nadu,Self-employed,Above 20L,2023-12-18,B023,Branch,2026-02-05 18:04:48,267,1,2026-10-31
+C00780,Vikram,Iyer,35,Coimbatore,Tamil Nadu,Self-employed,6L-10L,2025-02-07,B013,Internet Banking,2026-10-23 21:06:36,7,0,2026-10-31
+C00781,Aarav,Das,37,Chennai,Tamil Nadu,Salaried,3L-6L,2023-10-21,B001,ATM,2026-10-27 10:25:31,3,0,2026-10-31
+C00782,Rahul,Sharma,23,Hyderabad,Telangana,Business owner,10L-20L,2024-11-24,B006,Internet Banking,2026-08-13 22:13:53,78,0,2026-10-31
+C00783,Ananya,Das,24,Delhi,Delhi,Self-employed,3L-6L,2025-05-02,B020,ATM,2026-05-14 19:10:46,169,1,2026-10-31
+C00784,Divya,Reddy,27,Coimbatore,Tamil Nadu,Business owner,6L-10L,2025-02-07,B024,ATM,2026-10-22 09:32:07,8,0,2026-10-31
+C00785,Karthik,Nair,26,Kolkata,West Bengal,Salaried,Above 20L,2022-05-10,B023,Mobile App,2026-04-26 23:01:32,187,1,2026-10-31
+C00786,Priya,Sharma,72,Bengaluru,Karnataka,Salaried,3L-6L,2025-12-20,B009,Branch,2026-08-03 13:19:10,88,0,2026-10-31
+C00787,Priya,Reddy,45,Mumbai,Maharashtra,Business owner,Above 20L,2021-11-15,B009,Branch,2026-10-24 15:57:23,6,0,2026-10-31
+C00788,Rahul,Reddy,51,Bengaluru,Karnataka,Self-employed,3L-6L,2018-09-22,B021,ATM,2026-07-13 12:44:15,109,1,2026-10-31
+C00789,Vikram,Reddy,31,Mumbai,Maharashtra,Retired,6L-10L,2024-07-04,B009,Internet Banking,2026-10-16 21:00:59,14,0,2026-10-31
+C00790,Priya,Reddy,72,Chennai,Tamil Nadu,Retired,3L-6L,2026-07-06,B013,Internet Banking,2026-10-21 07:48:49,9,0,2026-10-31
+C00791,Sneha,Kumar,64,Delhi,Delhi,Student,6L-10L,2025-06-20,B011,ATM,2026-05-24 12:55:52,159,1,2026-10-31
+C00792,Vikram,Gupta,32,Hyderabad,Telangana,Retired,6L-10L,2023-08-28,B016,Branch,2026-10-27 14:17:18,3,0,2026-10-31
+C00793,Ananya,Patel,35,Mumbai,Maharashtra,Student,6L-10L,2023-10-28,B002,Mobile App,2026-10-28 14:26:49,2,0,2026-10-31
+C00794,Vikram,Nair,37,Bengaluru,Karnataka,Salaried,3L-6L,2021-08-16,B010,ATM,2026-10-20 02:17:46,10,0,2026-10-31
+C00795,Ananya,Sharma,30,Pune,Maharashtra,Salaried,6L-10L,2026-03-23,B019,ATM,2026-10-24 22:23:04,6,0,2026-10-31
+C00796,Vikram,Iyer,72,Bengaluru,Karnataka,Retired,Below 3L,2020-03-31,B011,Branch,2026-03-24 05:16:16,220,1,2026-10-31
+C00797,Vikram,Menon,61,Pune,Maharashtra,Salaried,6L-10L,2023-09-11,B013,ATM,2026-05-12 06:24:45,171,1,2026-10-31
+C00798,Aarav,Iyer,29,Chennai,Tamil Nadu,Self-employed,Below 3L,2026-03-05,B001,Internet Banking,2026-10-27 06:43:47,3,0,2026-10-31
+C00799,Vikram,Rao,53,Coimbatore,Tamil Nadu,Business owner,3L-6L,2020-05-26,B011,ATM,2026-10-17 21:57:02,13,0,2026-10-31
+C00800,Meera,Sharma,68,Coimbatore,Tamil Nadu,Retired,Below 3L,2022-12-29,B008,ATM,2026-10-25 00:08:27,5,0,2026-10-31
+C00801,Divya,Patel,62,Pune,Maharashtra,Retired,10L-20L,2021-03-31,B001,Mobile App,2026-08-22 08:52:59,69,0,2026-10-31
+C00802,Arjun,Reddy,61,Coimbatore,Tamil Nadu,Student,6L-10L,2021-05-07,B003,Branch,2026-01-07 04:36:55,296,1,2026-10-31
+C00803,Meera,Menon,24,Coimbatore,Tamil Nadu,Student,Above 20L,2025-07-06,B016,Mobile App,2026-07-13 07:21:39,109,1,2026-10-31
+C00804,Sneha,Kumar,45,Coimbatore,Tamil Nadu,Salaried,Above 20L,2023-03-22,B004,ATM,2026-10-27 01:28:01,3,0,2026-10-31
+C00805,Aarav,Rao,62,Chennai,Tamil Nadu,Retired,Above 20L,2023-03-23,B023,Internet Banking,2026-10-21 10:43:24,9,0,2026-10-31
+C00806,Meera,Iyer,71,Pune,Maharashtra,Business owner,3L-6L,2018-09-17,B002,Branch,2026-01-28 12:15:43,275,1,2026-10-31
+C00807,Divya,Iyer,56,Chennai,Tamil Nadu,Retired,Above 20L,2022-10-17,B002,Mobile App,2026-10-28 09:51:34,2,0,2026-10-31
+C00808,Karthik,Menon,42,Bengaluru,Karnataka,Retired,Below 3L,2025-06-26,B024,Mobile App,2026-10-30 18:24:58,0,0,2026-10-31
+C00809,Aarav,Patel,29,Pune,Maharashtra,Self-employed,Below 3L,2018-09-21,B002,Internet Banking,2026-10-13 14:12:19,17,0,2026-10-31
+C00810,Divya,Menon,39,Kolkata,West Bengal,Self-employed,Below 3L,2022-03-18,B014,ATM,2026-08-18 08:38:12,73,0,2026-10-31
+C00811,Aarav,Menon,51,Hyderabad,Telangana,Student,Below 3L,2020-05-01,B001,ATM,2026-10-26 05:18:08,4,0,2026-10-31
+C00812,Arjun,Rao,22,Hyderabad,Telangana,Self-employed,3L-6L,2019-12-18,B024,ATM,2026-03-12 11:00:26,232,1,2026-10-31
+C00813,Arjun,Patel,61,Delhi,Delhi,Business owner,6L-10L,2021-09-13,B013,Internet Banking,2026-10-17 16:53:49,13,0,2026-10-31
+C00814,Divya,Iyer,30,Coimbatore,Tamil Nadu,Retired,10L-20L,2022-08-16,B016,Mobile App,2026-06-24 15:17:15,128,1,2026-10-31
+C00815,Karthik,Gupta,28,Delhi,Delhi,Retired,Below 3L,2018-10-19,B018,Internet Banking,2026-10-30 23:55:21,0,0,2026-10-31
+C00816,Arjun,Iyer,31,Mumbai,Maharashtra,Retired,6L-10L,2023-02-10,B012,ATM,2026-10-19 19:25:22,11,0,2026-10-31
+C00817,Rahul,Gupta,56,Delhi,Delhi,Retired,10L-20L,2023-11-01,B009,ATM,2026-09-03 11:59:11,57,0,2026-10-31
+C00818,Meera,Iyer,63,Hyderabad,Telangana,Student,3L-6L,2019-01-09,B019,Internet Banking,2026-10-20 00:37:18,10,0,2026-10-31
+C00819,Sneha,Menon,59,Coimbatore,Tamil Nadu,Business owner,10L-20L,2019-12-19,B006,Internet Banking,2026-06-28 04:22:48,124,1,2026-10-31
+C00820,Meera,Das,67,Coimbatore,Tamil Nadu,Retired,Above 20L,2021-06-18,B024,Internet Banking,2026-07-19 02:28:33,103,1,2026-10-31
+C00821,Rahul,Sharma,29,Coimbatore,Tamil Nadu,Self-employed,10L-20L,2019-08-22,B011,Mobile App,2026-06-24 17:21:41,128,1,2026-10-31
+C00822,Arjun,Patel,20,Chennai,Tamil Nadu,Business owner,6L-10L,2022-08-28,B001,Mobile App,2026-07-08 21:34:48,114,1,2026-10-31
+C00823,Arjun,Iyer,56,Hyderabad,Telangana,Student,10L-20L,2025-10-29,B010,Branch,2026-10-15 08:21:14,15,0,2026-10-31
+C00824,Aarav,Rao,57,Mumbai,Maharashtra,Student,3L-6L,2018-09-14,B008,Branch,2026-07-31 09:03:07,91,1,2026-10-31
+C00825,Priya,Sharma,71,Hyderabad,Telangana,Business owner,6L-10L,2022-03-12,B010,ATM,2026-10-27 20:19:01,3,0,2026-10-31
+C00826,Rahul,Menon,42,Bengaluru,Karnataka,Salaried,3L-6L,2021-08-14,B007,Internet Banking,2026-06-25 07:33:47,127,1,2026-10-31
+C00827,Ananya,Das,56,Mumbai,Maharashtra,Retired,Below 3L,2022-07-08,B009,Mobile App,2026-09-21 22:28:42,39,0,2026-10-31
+C00828,Arjun,Iyer,19,Mumbai,Maharashtra,Student,Below 3L,2025-04-30,B013,Internet Banking,2026-10-29 04:29:21,1,0,2026-10-31
+C00829,Meera,Menon,44,Delhi,Delhi,Student,Below 3L,2020-05-14,B012,ATM,2026-10-23 03:16:22,7,0,2026-10-31
+C00830,Rahul,Iyer,57,Delhi,Delhi,Retired,Above 20L,2020-03-26,B004,ATM,2026-02-28 11:09:03,244,1,2026-10-31
+C00831,Karthik,Patel,59,Mumbai,Maharashtra,Self-employed,3L-6L,2024-03-29,B021,Internet Banking,2026-09-08 05:49:53,52,0,2026-10-31
+C00832,Arjun,Kumar,44,Chennai,Tamil Nadu,Retired,Below 3L,2021-03-18,B014,Branch,2026-10-30 10:33:32,0,0,2026-10-31
+C00833,Arjun,Reddy,52,Delhi,Delhi,Business owner,Above 20L,2022-03-06,B015,Internet Banking,2026-10-29 02:31:52,1,0,2026-10-31
+C00834,Ananya,Das,23,Delhi,Delhi,Student,6L-10L,2019-02-19,B016,Mobile App,2026-10-19 07:18:13,11,0,2026-10-31
+C00835,Vikram,Sharma,39,Bengaluru,Karnataka,Student,3L-6L,2018-09-23,B022,Branch,2026-08-11 19:06:14,80,0,2026-10-31
+C00836,Aarav,Nair,58,Coimbatore,Tamil Nadu,Business owner,10L-20L,2023-02-05,B017,Internet Banking,2026-10-29 22:12:44,1,0,2026-10-31
+C00837,Priya,Kumar,70,Delhi,Delhi,Business owner,10L-20L,2024-08-03,B021,Branch,2026-10-16 17:22:35,14,0,2026-10-31
+C00838,Sneha,Rao,50,Kochi,Kerala,Retired,Below 3L,2023-05-14,B013,ATM,2026-10-30 19:19:38,0,0,2026-10-31
+C00839,Ananya,Rao,40,Hyderabad,Telangana,Salaried,6L-10L,2020-09-26,B018,Internet Banking,2026-07-07 22:39:55,115,1,2026-10-31
+C00840,Aarav,Nair,46,Bengaluru,Karnataka,Student,6L-10L,2019-03-28,B017,Internet Banking,2026-10-22 16:07:52,8,0,2026-10-31
+C00841,Priya,Menon,43,Delhi,Delhi,Self-employed,Below 3L,2021-02-11,B016,ATM,2026-10-24 17:35:04,6,0,2026-10-31
+C00842,Divya,Gupta,66,Kochi,Kerala,Salaried,Below 3L,2021-10-28,B021,Branch,2026-10-26 21:06:04,4,0,2026-10-31
+C00843,Divya,Reddy,33,Delhi,Delhi,Business owner,3L-6L,2022-03-22,B007,ATM,2026-07-21 06:45:36,101,1,2026-10-31
+C00844,Divya,Kumar,65,Kochi,Kerala,Salaried,10L-20L,2024-05-03,B020,Internet Banking,2026-10-25 17:54:27,5,0,2026-10-31
+C00845,Ananya,Sharma,30,Pune,Maharashtra,Self-employed,Above 20L,2025-05-18,B017,Branch,2026-06-29 16:04:28,123,1,2026-10-31
+C00846,Aarav,Sharma,25,Kolkata,West Bengal,Business owner,10L-20L,2021-02-24,B004,ATM,2026-10-27 05:07:48,3,0,2026-10-31
+C00847,Divya,Patel,45,Mumbai,Maharashtra,Retired,10L-20L,2020-10-11,B001,Mobile App,2026-03-20 11:13:55,224,1,2026-10-31
+C00848,Priya,Reddy,58,Mumbai,Maharashtra,Salaried,6L-10L,2020-02-26,B011,ATM,2026-06-23 14:11:51,129,1,2026-10-31
+C00849,Rahul,Nair,38,Hyderabad,Telangana,Business owner,10L-20L,2022-03-13,B001,Branch,2026-02-16 10:47:02,256,1,2026-10-31
+C00850,Ananya,Sharma,35,Chennai,Tamil Nadu,Retired,10L-20L,2022-08-23,B018,ATM,2026-10-28 16:11:19,2,0,2026-10-31
+C00851,Arjun,Gupta,70,Pune,Maharashtra,Self-employed,10L-20L,2020-08-12,B009,Branch,2026-10-24 13:09:50,6,0,2026-10-31
+C00852,Sneha,Nair,73,Delhi,Delhi,Self-employed,Above 20L,2020-01-21,B003,Mobile App,2026-10-28 22:25:52,2,0,2026-10-31
+C00853,Ananya,Patel,51,Kolkata,West Bengal,Salaried,6L-10L,2020-11-18,B020,Branch,2026-01-18 09:55:18,285,1,2026-10-31
+C00854,Aarav,Patel,66,Pune,Maharashtra,Retired,3L-6L,2020-08-30,B001,ATM,2026-09-04 04:29:08,56,0,2026-10-31
+C00855,Vikram,Patel,46,Chennai,Tamil Nadu,Salaried,Above 20L,2025-03-07,B002,Mobile App,2026-10-26 21:39:21,4,0,2026-10-31
+C00856,Priya,Patel,20,Kolkata,West Bengal,Retired,6L-10L,2023-06-12,B018,Mobile App,2026-10-29 23:21:23,1,0,2026-10-31
+C00857,Divya,Rao,42,Hyderabad,Telangana,Retired,3L-6L,2025-12-21,B008,ATM,2026-10-28 04:41:35,2,0,2026-10-31
+C00858,Karthik,Menon,29,Hyderabad,Telangana,Retired,3L-6L,2024-06-06,B018,Branch,2026-10-27 22:50:19,3,0,2026-10-31
+C00859,Sneha,Nair,66,Kochi,Kerala,Business owner,Below 3L,2024-08-24,B002,ATM,2026-10-29 22:49:09,1,0,2026-10-31
+C00860,Aarav,Nair,31,Coimbatore,Tamil Nadu,Self-employed,3L-6L,2022-06-06,B003,Internet Banking,2026-10-12 03:11:59,18,0,2026-10-31
+C00861,Aarav,Nair,21,Hyderabad,Telangana,Business owner,3L-6L,2023-10-13,B009,Mobile App,2026-09-03 22:21:47,57,0,2026-10-31
+C00862,Karthik,Das,64,Kochi,Kerala,Retired,Above 20L,2020-07-03,B009,Branch,2026-08-28 11:26:38,63,0,2026-10-31
+C00863,Meera,Rao,75,Pune,Maharashtra,Retired,6L-10L,2018-12-20,B025,Branch,2026-10-26 15:29:19,4,0,2026-10-31
+C00864,Meera,Kumar,63,Chennai,Tamil Nadu,Self-employed,10L-20L,2023-09-27,B006,Branch,2026-10-27 13:47:10,3,0,2026-10-31
+C00865,Karthik,Kumar,26,Chennai,Tamil Nadu,Business owner,3L-6L,2021-01-07,B013,Branch,2026-10-26 23:01:27,4,0,2026-10-31
+C00866,Sneha,Reddy,31,Kolkata,West Bengal,Salaried,10L-20L,2019-07-09,B021,ATM,2026-10-29 11:06:32,1,0,2026-10-31
+C00867,Rahul,Reddy,32,Pune,Maharashtra,Retired,Above 20L,2024-04-10,B016,Mobile App,2026-10-21 20:23:46,9,0,2026-10-31
+C00868,Divya,Kumar,72,Hyderabad,Telangana,Retired,Below 3L,2025-02-18,B003,Branch,2026-10-30 03:07:24,0,0,2026-10-31
+C00869,Arjun,Sharma,60,Hyderabad,Telangana,Student,10L-20L,2023-02-17,B025,ATM,2026-10-27 16:16:07,3,0,2026-10-31
+C00870,Arjun,Nair,45,Coimbatore,Tamil Nadu,Business owner,10L-20L,2023-04-10,B024,Mobile App,2026-01-10 02:19:14,293,1,2026-10-31
+C00871,Sneha,Reddy,44,Kochi,Kerala,Student,3L-6L,2021-07-25,B007,ATM,2026-10-25 08:53:13,5,0,2026-10-31
+C00872,Vikram,Gupta,61,Kolkata,West Bengal,Salaried,Above 20L,2020-04-29,B004,Mobile App,2026-10-27 23:32:26,3,0,2026-10-31
+C00873,Divya,Rao,34,Hyderabad,Telangana,Student,6L-10L,2019-07-15,B009,ATM,2026-10-24 06:12:08,6,0,2026-10-31
+C00874,Priya,Menon,43,Kochi,Kerala,Business owner,Above 20L,2020-05-21,B014,Branch,2026-10-30 00:05:28,0,0,2026-10-31
+C00875,Vikram,Gupta,24,Mumbai,Maharashtra,Business owner,10L-20L,2022-06-29,B008,Mobile App,2026-04-27 20:59:19,186,1,2026-10-31
+C00876,Divya,Kumar,19,Coimbatore,Tamil Nadu,Retired,10L-20L,2023-09-30,B014,Branch,2026-04-01 04:33:54,212,1,2026-10-31
+C00877,Arjun,Reddy,28,Kolkata,West Bengal,Salaried,6L-10L,2022-07-07,B022,Branch,2026-10-18 19:28:41,12,0,2026-10-31
+C00878,Priya,Patel,37,Hyderabad,Telangana,Business owner,3L-6L,2019-09-08,B009,Mobile App,2026-10-30 23:48:15,0,0,2026-10-31
+C00879,Vikram,Kumar,61,Delhi,Delhi,Student,Below 3L,2021-12-11,B007,ATM,2026-08-09 08:30:40,82,0,2026-10-31
+C00880,Rahul,Reddy,20,Bengaluru,Karnataka,Business owner,3L-6L,2025-07-03,B013,ATM,2026-10-19 22:45:53,11,0,2026-10-31
+C00881,Sneha,Kumar,19,Hyderabad,Telangana,Self-employed,Below 3L,2021-05-31,B013,Branch,2026-07-07 23:03:02,115,1,2026-10-31
+C00882,Priya,Kumar,26,Bengaluru,Karnataka,Salaried,Below 3L,2020-01-04,B022,ATM,2026-10-28 03:11:55,2,0,2026-10-31
+C00883,Divya,Kumar,60,Kolkata,West Bengal,Business owner,10L-20L,2023-06-27,B008,ATM,2026-05-17 20:16:53,166,1,2026-10-31
+C00884,Meera,Menon,64,Mumbai,Maharashtra,Business owner,Above 20L,2020-12-26,B011,Mobile App,2026-10-23 16:08:22,7,0,2026-10-31
+C00885,Priya,Nair,71,Chennai,Tamil Nadu,Business owner,Above 20L,2021-08-15,B018,Internet Banking,2026-10-18 22:06:43,12,0,2026-10-31
+C00886,Meera,Patel,60,Pune,Maharashtra,Business owner,10L-20L,2025-12-14,B003,Mobile App,2026-10-27 15:52:52,3,0,2026-10-31
+C00887,Arjun,Menon,48,Chennai,Tamil Nadu,Salaried,Below 3L,2020-06-26,B017,ATM,2026-05-30 11:14:04,153,1,2026-10-31
+C00888,Rahul,Gupta,49,Bengaluru,Karnataka,Student,3L-6L,2025-08-06,B013,ATM,2026-10-30 06:45:47,0,0,2026-10-31
+C00889,Karthik,Patel,35,Hyderabad,Telangana,Retired,Above 20L,2023-11-22,B011,ATM,2026-08-25 18:15:50,66,0,2026-10-31
+C00890,Priya,Patel,75,Coimbatore,Tamil Nadu,Salaried,6L-10L,2019-08-11,B023,Mobile App,2026-06-08 04:55:05,144,1,2026-10-31
+C00891,Aarav,Gupta,24,Pune,Maharashtra,Business owner,Above 20L,2018-08-27,B018,Internet Banking,2026-07-23 16:57:58,99,1,2026-10-31
+C00892,Rahul,Das,25,Mumbai,Maharashtra,Business owner,10L-20L,2023-11-20,B002,Mobile App,2026-10-23 07:09:10,7,0,2026-10-31
+C00893,Ananya,Sharma,57,Coimbatore,Tamil Nadu,Retired,6L-10L,2024-06-10,B010,ATM,2026-08-29 04:30:21,62,0,2026-10-31
+C00894,Ananya,Das,45,Delhi,Delhi,Student,Below 3L,2019-01-27,B013,Internet Banking,2026-10-29 03:17:13,1,0,2026-10-31
+C00895,Aarav,Gupta,51,Coimbatore,Tamil Nadu,Retired,Above 20L,2022-08-09,B022,Internet Banking,2026-10-28 17:58:32,2,0,2026-10-31
+C00896,Aarav,Kumar,35,Kochi,Kerala,Salaried,3L-6L,2023-06-18,B021,Internet Banking,2026-10-26 21:16:57,4,0,2026-10-31
+C00897,Arjun,Kumar,51,Hyderabad,Telangana,Student,Below 3L,2024-03-06,B007,ATM,2026-10-30 20:40:04,0,0,2026-10-31
+C00898,Ananya,Kumar,34,Kolkata,West Bengal,Business owner,10L-20L,2021-04-17,B010,Mobile App,2026-07-23 19:13:44,99,1,2026-10-31
+C00899,Aarav,Gupta,31,Bengaluru,Karnataka,Retired,6L-10L,2019-11-02,B007,Internet Banking,2026-09-11 15:06:36,49,0,2026-10-31
+C00900,Rahul,Iyer,66,Mumbai,Maharashtra,Student,3L-6L,2026-01-06,B024,Mobile App,2026-10-30 12:18:34,0,0,2026-10-31
+C00901,Vikram,Menon,67,Pune,Maharashtra,Business owner,Above 20L,2025-11-05,B006,Internet Banking,2026-06-29 12:45:43,123,1,2026-10-31
+C00902,Arjun,Patel,39,Kolkata,West Bengal,Salaried,Above 20L,2024-12-29,B013,Internet Banking,2026-10-25 10:03:04,5,0,2026-10-31
+C00903,Divya,Kumar,41,Kochi,Kerala,Salaried,10L-20L,2022-08-08,B021,Mobile App,2026-10-18 03:56:02,12,0,2026-10-31
+C00904,Sneha,Kumar,44,Delhi,Delhi,Salaried,6L-10L,2021-01-17,B025,Internet Banking,2026-10-27 08:10:23,3,0,2026-10-31
+C00905,Sneha,Gupta,48,Mumbai,Maharashtra,Self-employed,10L-20L,2020-01-27,B016,Branch,2026-10-27 20:22:01,3,0,2026-10-31
+C00906,Aarav,Das,53,Kolkata,West Bengal,Retired,3L-6L,2021-01-06,B002,Mobile App,2026-10-27 07:29:55,3,0,2026-10-31
+C00907,Vikram,Reddy,73,Kochi,Kerala,Student,Below 3L,2020-12-22,B016,Internet Banking,2026-05-28 04:42:18,155,1,2026-10-31
+C00908,Rahul,Nair,47,Kolkata,West Bengal,Retired,6L-10L,2022-12-27,B007,Branch,2026-10-29 23:37:27,1,0,2026-10-31
+C00909,Rahul,Rao,23,Mumbai,Maharashtra,Salaried,Above 20L,2023-09-17,B009,ATM,2026-07-08 11:35:37,114,1,2026-10-31
+C00910,Rahul,Kumar,46,Chennai,Tamil Nadu,Self-employed,Above 20L,2018-10-16,B015,Internet Banking,2026-06-29 14:32:08,123,1,2026-10-31
+C00911,Karthik,Das,27,Kochi,Kerala,Retired,3L-6L,2025-10-05,B012,Branch,2026-09-12 13:35:42,48,0,2026-10-31
+C00912,Aarav,Nair,68,Coimbatore,Tamil Nadu,Salaried,3L-6L,2021-07-01,B019,Mobile App,2026-03-19 01:37:51,225,1,2026-10-31
+C00913,Karthik,Gupta,22,Coimbatore,Tamil Nadu,Business owner,10L-20L,2023-09-24,B001,Branch,2026-10-28 12:57:23,2,0,2026-10-31
+C00914,Meera,Menon,37,Delhi,Delhi,Retired,Below 3L,2023-11-08,B021,Mobile App,2026-10-30 10:19:27,0,0,2026-10-31
+C00915,Vikram,Patel,67,Chennai,Tamil Nadu,Salaried,Below 3L,2022-01-19,B013,Internet Banking,2026-10-27 23:01:50,3,0,2026-10-31
+C00916,Ananya,Menon,24,Kolkata,West Bengal,Business owner,Above 20L,2025-12-16,B005,Internet Banking,2026-10-22 04:25:55,8,0,2026-10-31
+C00917,Rahul,Kumar,68,Kolkata,West Bengal,Business owner,Below 3L,2020-10-19,B014,Branch,2026-10-08 14:29:52,22,0,2026-10-31
+C00918,Priya,Sharma,31,Hyderabad,Telangana,Student,6L-10L,2021-06-05,B012,ATM,2026-10-27 15:51:27,3,0,2026-10-31
+C00919,Rahul,Sharma,71,Chennai,Tamil Nadu,Student,3L-6L,2024-07-20,B013,Mobile App,2026-10-30 18:38:47,0,0,2026-10-31
+C00920,Rahul,Das,46,Pune,Maharashtra,Student,6L-10L,2020-05-09,B001,Mobile App,2026-10-24 13:04:12,6,0,2026-10-31
+C00921,Aarav,Das,52,Pune,Maharashtra,Retired,3L-6L,2024-12-08,B011,Internet Banking,2026-10-29 15:10:31,1,0,2026-10-31
+C00922,Divya,Sharma,58,Coimbatore,Tamil Nadu,Self-employed,6L-10L,2022-02-05,B025,Internet Banking,2026-10-30 12:12:25,0,0,2026-10-31
+C00923,Vikram,Kumar,21,Kochi,Kerala,Student,Below 3L,2022-09-24,B021,Internet Banking,2026-10-28 18:21:41,2,0,2026-10-31
+C00924,Rahul,Gupta,47,Hyderabad,Telangana,Salaried,Below 3L,2022-10-07,B019,Mobile App,2026-07-19 06:35:19,103,1,2026-10-31
+C00925,Meera,Kumar,30,Mumbai,Maharashtra,Self-employed,Above 20L,2019-08-20,B022,ATM,2026-10-21 06:22:46,9,0,2026-10-31
+C00926,Divya,Iyer,35,Pune,Maharashtra,Retired,Below 3L,2022-01-20,B008,ATM,2026-07-13 16:57:36,109,1,2026-10-31
+C00927,Ananya,Das,33,Coimbatore,Tamil Nadu,Self-employed,10L-20L,2024-10-23,B007,Branch,2026-10-27 14:22:32,3,0,2026-10-31
+C00928,Divya,Sharma,43,Bengaluru,Karnataka,Self-employed,3L-6L,2026-01-19,B004,ATM,2026-03-12 16:09:23,232,1,2026-10-31
+C00929,Ananya,Sharma,39,Mumbai,Maharashtra,Salaried,Above 20L,2019-03-04,B015,ATM,2026-10-26 01:19:23,4,0,2026-10-31
+C00930,Ananya,Kumar,47,Coimbatore,Tamil Nadu,Retired,3L-6L,2018-09-18,B015,ATM,2026-10-21 16:30:26,9,0,2026-10-31
+C00931,Karthik,Sharma,21,Hyderabad,Telangana,Salaried,10L-20L,2021-06-09,B002,Mobile App,2026-10-29 21:58:49,1,0,2026-10-31
+C00932,Aarav,Patel,30,Coimbatore,Tamil Nadu,Business owner,Above 20L,2022-03-17,B020,Internet Banking,2026-07-15 23:07:50,107,1,2026-10-31
+C00933,Meera,Rao,37,Pune,Maharashtra,Student,10L-20L,2024-10-23,B002,Internet Banking,2026-10-28 03:15:28,2,0,2026-10-31
+C00934,Meera,Sharma,37,Hyderabad,Telangana,Self-employed,Below 3L,2020-06-28,B023,Branch,2026-02-03 13:53:52,269,1,2026-10-31
+C00935,Karthik,Nair,26,Delhi,Delhi,Business owner,Above 20L,2019-09-18,B018,Mobile App,2026-10-28 14:15:20,2,0,2026-10-31
+C00936,Vikram,Menon,32,Pune,Maharashtra,Self-employed,Below 3L,2025-04-19,B015,Internet Banking,2026-10-30 00:37:56,0,0,2026-10-31
+C00937,Vikram,Nair,75,Bengaluru,Karnataka,Retired,10L-20L,2023-05-31,B003,ATM,2026-10-30 20:01:28,0,0,2026-10-31
+C00938,Karthik,Patel,54,Pune,Maharashtra,Salaried,Above 20L,2020-01-29,B012,Internet Banking,2026-05-15 07:33:38,168,1,2026-10-31
+C00939,Aarav,Rao,65,Kochi,Kerala,Salaried,Above 20L,2019-07-06,B023,ATM,2026-08-27 06:49:51,64,0,2026-10-31
+C00940,Meera,Nair,60,Bengaluru,Karnataka,Retired,6L-10L,2020-12-19,B014,Mobile App,2026-10-28 23:06:18,2,0,2026-10-31
+C00941,Arjun,Nair,69,Hyderabad,Telangana,Retired,10L-20L,2021-03-14,B014,Mobile App,2026-08-31 08:51:18,60,0,2026-10-31
+C00942,Vikram,Reddy,25,Chennai,Tamil Nadu,Salaried,10L-20L,2023-01-27,B003,ATM,2026-10-29 21:14:25,1,0,2026-10-31
+C00943,Karthik,Patel,57,Chennai,Tamil Nadu,Self-employed,Above 20L,2023-07-01,B010,Branch,2026-10-28 11:38:15,2,0,2026-10-31
+C00944,Arjun,Patel,65,Delhi,Delhi,Self-employed,Below 3L,2023-09-22,B012,Branch,2026-09-03 11:15:04,57,0,2026-10-31
+C00945,Karthik,Das,25,Delhi,Delhi,Student,Below 3L,2025-01-06,B015,Branch,2026-07-22 23:39:35,100,1,2026-10-31
+C00946,Aarav,Nair,21,Chennai,Tamil Nadu,Student,Below 3L,2020-06-23,B015,Branch,2026-06-04 07:41:05,148,1,2026-10-31
+C00947,Meera,Das,50,Bengaluru,Karnataka,Business owner,Above 20L,2021-12-06,B024,Branch,2026-06-20 01:26:40,132,1,2026-10-31
+C00948,Divya,Nair,19,Pune,Maharashtra,Retired,3L-6L,2021-07-08,B014,Internet Banking,2026-10-29 16:20:43,1,0,2026-10-31
+C00949,Aarav,Menon,66,Coimbatore,Tamil Nadu,Retired,Above 20L,2025-02-07,B002,Mobile App,2026-06-25 20:29:48,127,1,2026-10-31
+C00950,Ananya,Patel,47,Chennai,Tamil Nadu,Student,10L-20L,2026-01-25,B001,ATM,2026-10-28 03:03:52,2,0,2026-10-31
+C00951,Meera,Kumar,43,Kochi,Kerala,Business owner,10L-20L,2022-05-25,B001,Internet Banking,2026-06-23 09:09:32,129,1,2026-10-31
+C00952,Meera,Iyer,24,Pune,Maharashtra,Business owner,3L-6L,2023-02-13,B010,Branch,2026-06-07 18:16:07,145,1,2026-10-31
+C00953,Aarav,Nair,53,Coimbatore,Tamil Nadu,Retired,6L-10L,2024-04-27,B004,Mobile App,2026-06-27 23:43:04,125,1,2026-10-31
+C00954,Vikram,Reddy,70,Kolkata,West Bengal,Retired,3L-6L,2026-06-05,B020,Internet Banking,2026-10-27 17:53:57,3,0,2026-10-31
+C00955,Sneha,Gupta,55,Hyderabad,Telangana,Salaried,Above 20L,2023-06-15,B019,Branch,2026-10-24 01:42:56,6,0,2026-10-31
+C00956,Meera,Kumar,20,Kochi,Kerala,Business owner,Above 20L,2019-10-29,B022,Branch,2026-10-29 09:11:52,1,0,2026-10-31
+C00957,Karthik,Kumar,47,Hyderabad,Telangana,Retired,Below 3L,2020-05-08,B008,Mobile App,2026-08-06 09:44:53,85,0,2026-10-31
+C00958,Aarav,Das,43,Kolkata,West Bengal,Self-employed,6L-10L,2026-02-25,B011,Internet Banking,2026-10-23 08:57:19,7,0,2026-10-31
+C00959,Karthik,Nair,59,Coimbatore,Tamil Nadu,Retired,Above 20L,2019-04-29,B021,Mobile App,2026-03-06 21:53:13,238,1,2026-10-31
+C00960,Arjun,Das,28,Hyderabad,Telangana,Salaried,6L-10L,2024-08-24,B019,ATM,2026-10-30 12:46:00,0,0,2026-10-31
+C00961,Arjun,Sharma,24,Kochi,Kerala,Self-employed,3L-6L,2018-10-29,B015,Branch,2026-03-24 20:20:09,220,1,2026-10-31
+C00962,Arjun,Das,42,Hyderabad,Telangana,Business owner,6L-10L,2020-03-14,B011,Branch,2026-10-30 21:01:18,0,0,2026-10-31
+C00963,Meera,Sharma,55,Delhi,Delhi,Retired,3L-6L,2019-12-31,B022,Branch,2026-08-18 12:56:08,73,0,2026-10-31
+C00964,Sneha,Menon,45,Bengaluru,Karnataka,Retired,Above 20L,2024-10-02,B003,Internet Banking,2026-07-02 02:17:07,120,1,2026-10-31
+C00965,Sneha,Patel,44,Mumbai,Maharashtra,Retired,Below 3L,2024-01-11,B013,Branch,2026-10-30 17:15:47,0,0,2026-10-31
+C00966,Sneha,Patel,65,Pune,Maharashtra,Business owner,3L-6L,2021-12-10,B001,Internet Banking,2026-10-20 14:51:41,10,0,2026-10-31
+C00967,Vikram,Sharma,62,Coimbatore,Tamil Nadu,Self-employed,Below 3L,2021-12-26,B023,ATM,2026-09-16 17:21:31,44,0,2026-10-31
+C00968,Divya,Nair,28,Delhi,Delhi,Retired,Below 3L,2018-09-01,B006,ATM,2026-07-03 23:39:53,119,1,2026-10-31
+C00969,Ananya,Rao,41,Chennai,Tamil Nadu,Business owner,Below 3L,2022-03-05,B016,Branch,2026-10-28 03:16:56,2,0,2026-10-31
+C00970,Priya,Rao,52,Coimbatore,Tamil Nadu,Salaried,10L-20L,2024-05-24,B008,Mobile App,2026-10-29 11:45:49,1,0,2026-10-31
+C00971,Ananya,Menon,40,Coimbatore,Tamil Nadu,Student,3L-6L,2024-05-22,B022,ATM,2026-08-17 21:50:41,74,0,2026-10-31
+C00972,Karthik,Nair,57,Kolkata,West Bengal,Student,Above 20L,2023-10-03,B008,Mobile App,2026-10-30 18:01:04,0,0,2026-10-31
+C00973,Priya,Rao,26,Hyderabad,Telangana,Business owner,10L-20L,2023-12-06,B005,Branch,2026-10-29 04:10:37,1,0,2026-10-31
+C00974,Meera,Nair,24,Chennai,Tamil Nadu,Business owner,6L-10L,2026-04-24,B018,ATM,2026-10-27 01:58:37,3,0,2026-10-31
+C00975,Rahul,Gupta,72,Pune,Maharashtra,Self-employed,Below 3L,2021-12-22,B015,Mobile App,2026-10-29 23:37:13,1,0,2026-10-31
+C00976,Divya,Kumar,45,Delhi,Delhi,Self-employed,Below 3L,2024-09-30,B024,Internet Banking,2026-09-21 00:01:53,39,0,2026-10-31
+C00977,Vikram,Patel,29,Kolkata,West Bengal,Self-employed,6L-10L,2022-11-10,B010,Branch,2026-04-14 21:18:39,199,1,2026-10-31
+C00978,Divya,Patel,24,Hyderabad,Telangana,Retired,3L-6L,2023-11-27,B005,Internet Banking,2026-10-24 02:02:39,6,0,2026-10-31
+C00979,Karthik,Das,50,Kolkata,West Bengal,Student,10L-20L,2019-11-15,B005,Mobile App,2026-10-22 18:22:10,8,0,2026-10-31
+C00980,Rahul,Kumar,43,Coimbatore,Tamil Nadu,Business owner,3L-6L,2025-02-23,B024,Internet Banking,2026-06-27 22:08:17,125,1,2026-10-31
+C00981,Divya,Reddy,30,Coimbatore,Tamil Nadu,Salaried,6L-10L,2023-10-12,B021,ATM,2026-02-23 19:20:59,249,1,2026-10-31
+C00982,Divya,Kumar,50,Kochi,Kerala,Student,Below 3L,2022-06-10,B007,Internet Banking,2026-10-20 19:12:36,10,0,2026-10-31
+C00983,Ananya,Kumar,48,Delhi,Delhi,Student,Above 20L,2024-12-29,B019,ATM,2026-10-30 21:10:24,0,0,2026-10-31
+C00984,Vikram,Menon,19,Delhi,Delhi,Retired,3L-6L,2019-12-18,B021,Mobile App,2026-10-22 09:08:02,8,0,2026-10-31
+C00985,Divya,Rao,42,Delhi,Delhi,Self-employed,Above 20L,2021-10-03,B017,Internet Banking,2026-06-11 17:59:02,141,1,2026-10-31
+C00986,Meera,Rao,42,Bengaluru,Karnataka,Self-employed,6L-10L,2021-06-27,B002,ATM,2026-10-28 18:52:24,2,0,2026-10-31
+C00987,Priya,Rao,36,Pune,Maharashtra,Self-employed,Below 3L,2021-11-29,B002,Internet Banking,2026-10-20 02:09:28,10,0,2026-10-31
+C00988,Karthik,Rao,48,Chennai,Tamil Nadu,Self-employed,10L-20L,2019-10-18,B001,Internet Banking,2026-10-24 07:53:49,6,0,2026-10-31
+C00989,Ananya,Nair,35,Kochi,Kerala,Student,Below 3L,2023-03-07,B008,ATM,2026-07-31 11:29:15,91,1,2026-10-31
+C00990,Rahul,Gupta,41,Kolkata,West Bengal,Student,3L-6L,2025-09-14,B008,Branch,2026-10-27 20:45:03,3,0,2026-10-31
+C00991,Vikram,Kumar,28,Chennai,Tamil Nadu,Business owner,Below 3L,2021-08-31,B006,ATM,2026-10-27 08:52:40,3,0,2026-10-31
+C00992,Divya,Menon,55,Coimbatore,Tamil Nadu,Retired,3L-6L,2021-04-18,B008,Branch,2026-01-25 05:50:03,278,1,2026-10-31
+C00993,Ananya,Das,25,Coimbatore,Tamil Nadu,Retired,6L-10L,2021-02-01,B022,ATM,2026-10-22 05:00:06,8,0,2026-10-31
+C00994,Sneha,Menon,34,Mumbai,Maharashtra,Salaried,3L-6L,2022-10-12,B016,Internet Banking,2026-10-23 19:52:23,7,0,2026-10-31
+C00995,Vikram,Das,38,Kochi,Kerala,Salaried,10L-20L,2022-01-12,B003,Branch,2026-10-27 12:27:45,3,0,2026-10-31
+C00996,Aarav,Nair,25,Kochi,Kerala,Salaried,Below 3L,2019-05-10,B020,ATM,2026-06-03 23:36:42,149,1,2026-10-31
+C00997,Divya,Iyer,51,Pune,Maharashtra,Retired,10L-20L,2021-06-26,B017,Branch,2026-09-17 02:07:43,43,0,2026-10-31
+C00998,Priya,Rao,32,Kolkata,West Bengal,Business owner,Below 3L,2025-03-31,B017,ATM,2026-08-08 18:49:55,83,0,2026-10-31
+C00999,Meera,Sharma,58,Coimbatore,Tamil Nadu,Retired,Above 20L,2023-11-27,B021,Internet Banking,2026-10-30 00:54:57,0,0,2026-10-31
+C01000,Karthik,Rao,35,Bengaluru,Karnataka,Business owner,6L-10L,2021-06-17,B023,ATM,2026-01-31 05:23:25,272,1,2026-10-31

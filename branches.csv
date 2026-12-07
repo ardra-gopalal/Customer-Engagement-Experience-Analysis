@@ -1,0 +1,26 @@
+branch_id,branch_name,city,state,branch_type,staff_count
+B001,Chennai Branch,Chennai,Tamil Nadu,Semi-Urban,11
+B002,Coimbatore Branch,Coimbatore,Tamil Nadu,Semi-Urban,13
+B003,Bengaluru Branch,Bengaluru,Karnataka,Urban,9
+B004,Hyderabad Branch,Hyderabad,Telangana,Urban,15
+B005,Mumbai Branch,Mumbai,Maharashtra,Urban,31
+B006,Pune Branch,Pune,Maharashtra,Semi-Urban,30
+B007,Kochi Branch,Kochi,Kerala,Urban,29
+B008,Delhi Branch,Delhi,Delhi,Semi-Urban,17
+B009,Kolkata Branch,Kolkata,West Bengal,Urban,33
+B010,Chennai Branch,Chennai,Tamil Nadu,Semi-Urban,44
+B011,Coimbatore Branch,Coimbatore,Tamil Nadu,Urban,32
+B012,Bengaluru Branch,Bengaluru,Karnataka,Semi-Urban,28
+B013,Hyderabad Branch,Hyderabad,Telangana,Urban,33
+B014,Mumbai Branch,Mumbai,Maharashtra,Urban,14
+B015,Pune Branch,Pune,Maharashtra,Urban,23
+B016,Kochi Branch,Kochi,Kerala,Urban,28
+B017,Delhi Branch,Delhi,Delhi,Rural,16
+B018,Kolkata Branch,Kolkata,West Bengal,Urban,38
+B019,Chennai Branch,Chennai,Tamil Nadu,Urban,17
+B020,Coimbatore Branch,Coimbatore,Tamil Nadu,Rural,21
+B021,Bengaluru Branch,Bengaluru,Karnataka,Urban,39
+B022,Hyderabad Branch,Hyderabad,Telangana,Semi-Urban,44
+B023,Mumbai Branch,Mumbai,Maharashtra,Urban,13
+B024,Pune Branch,Pune,Maharashtra,Semi-Urban,32
+B025,Kochi Branch,Kochi,Kerala,Urban,38
