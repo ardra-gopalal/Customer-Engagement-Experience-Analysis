@@ -77,11 +77,11 @@ The Power BI dashboards provide insights into customer engagement, customer segm
 **Dashboard Screenshots**
 
 
-![Executive Dashboard]("BCI-Executive_Overview.png")
+![Executive Dashboard](BCI-Executive_Overview.png)
 
-![Customer Retention Analysis]("BCI-Customer_Retention_Analysis.png")
+![Customer Retention Analysis](BCI-Customer_Retention_Analysis.png)
 
-![Branch & Customer Experience]("BCI-Branch&Customer_Experience.png")
+![Branch & Customer Experience](BCI-Branch&Customer_Experience.png)
 
 
 ## 8. Business Recommendations
